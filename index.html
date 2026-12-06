@@ -2491,6 +2491,10 @@ $("#rpSave").addEventListener("click",()=>{const cl=$("#rpBody").cloneNode(true)
   saveFile(name,`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(name)}</title><style>${style}
 /* 내려받은 보고서는 스크립트 없이 열리므로 등장 효과를 끈 상태로 둠 */
 .rv{opacity:1!important;transform:none!important;filter:none!important}.sec::before{width:72px!important}section.hero h1 .w{opacity:1!important;transform:none!important}
+
+/* 즉시 수정(21:05): 휴대폰 라벨 한 줄, 할 일 버튼 정렬 */
+.todo-l button{text-align:left}
+@media (max-width:640px){.yk dt,.kpi dt{letter-spacing:-.03em;word-break:keep-all}}
 </style></head><body style="padding:24px"><div class="wrap"><article class="report">${body}</article></div></body></html>`,"text/html")});
 
 /* ───────────── 이벤트 ───────────── */
@@ -2510,14 +2514,14 @@ load();
 <script>
 /* 3라운드 디자인 B — 표지 사진·탭별 장 오프너 (표현 전용, 기능 로직 무관). 사진 설명은 data.json 해당 항목(im)의 날짜·제목을 그대로 씀 */
 (function(){
-  const COVER={im:"g_222823",pos:"50% 46%"};
+  const COVER={im:"g_222823",pos:"50% 30%"};
   const OP={
     perf:   {im:"g_222404",pos:"50% 62%",no:"02",en:"Press Performance",h:"보도성과",d:"보도자료 한 건이 몇 곳의 매체에 실렸는지, 어떤 유형이 많이 실렸는지 봅니다."},
     dept:   {im:"g_222299",pos:"50% 38%",no:"03",en:"Departments & Researchers",h:"학과·연구자",d:"어느 학과와 연구자의 이야기가 보도자료로 나갔는지 봅니다."},
     report: {im:"g_224432",pos:"62% 16%",no:"04",en:"Monthly Report",h:"월간 보고",d:"한 달의 발행·보도·반응을 한 장의 보고서로 정리합니다."},
     archive:{im:"g_224776",pos:"50% 58%",no:"05",en:"Archive",h:"아카이브",d:"홈페이지·유튜브·블로그·네이버 뉴스에 올린 모든 홍보를 한곳에서 찾습니다."},
     ask:    {im:"g_224089",pos:"50% 40%",no:"06",en:"Ask AI",h:"AI에게 묻기",d:"홍보 기록에 대해 묻고, 근거가 된 기록을 함께 봅니다."},
-    plan:   {im:"g_224761",pos:"50% 55%",no:"07",en:"Planning Assistant",h:"기획 도우미",d:"새 보도자료를 배포하기 전에 비슷한 지난 기록을 찾아 봅니다."}
+    plan:   {im:"g_224761",pos:"50% 55%",no:(window.__SITE?"06":"07"),en:"Planning Assistant",h:"기획 도우미",d:"새 보도자료를 배포하기 전에 비슷한 지난 기록을 찾아 봅니다."}
   };
   const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const find=im=>(typeof DATA!=="undefined"&&DATA&&DATA.items||[]).find(x=>x.im===im);
