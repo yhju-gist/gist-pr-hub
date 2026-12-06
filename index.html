@@ -1416,13 +1416,16 @@ html.intro-on body{overflow:hidden}
 /* G9 */.dl-fail .pre-busy{display:none}
 /* G10 '2026년 한눈에' 바탕: 등고선 대신 실제 캠퍼스 항공사진 띠 */
 section.hero .facts{--band:132px;position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:0 24px 48px -36px rgba(17,20,24,.35);padding:calc(var(--band) + 26px) 40px 30px}
-section.hero .facts::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--band);background:linear-gradient(90deg,rgba(14,17,21,.80) 0%,rgba(14,17,21,.55) 45%,rgba(14,17,21,.12) 100%),url(img/md/g_224900.webp) 50% 58%/cover no-repeat}
+section.hero .facts::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--band);background:linear-gradient(90deg,rgba(14,17,21,.80) 0%,rgba(14,17,21,.55) 45%,rgba(14,17,21,.12) 100%),url(img/md/g_224900.webp) 50% 24%/cover no-repeat}
 section.hero .facts::after{content:"";position:absolute;left:0;right:0;top:var(--band);height:3px;background:var(--red)}
 section.hero .facts h2{position:absolute;left:40px;right:40px;top:calc(var(--band) - 56px);margin:0;color:#fff;font-size:22px;line-height:1.3;z-index:1}
 section.hero .facts h2 span{color:rgba(255,255,255,.82)}
 :root[data-theme="dark"] section.hero .facts{background:var(--paper)}
 @media (max-width:640px){section.hero .facts{--band:104px;padding:calc(var(--band) + 18px) 18px 22px;border-radius:6px}section.hero .facts h2{left:18px;right:18px;top:auto;bottom:calc(100% - var(--band) + 14px);font-size:18px}section.hero .facts h2 .fx-dot{display:none}section.hero .facts h2 span{display:block;font-size:13px;font-weight:600;margin-top:2px}}
 section.hero .facts h2 .fx-dot{font-style:normal}
+.kpis:empty{display:none}
+html,body{overflow-x:clip}
+@media (max-width:640px){section.hero .facts h2 span{color:#fff}}
 </style>
 
 <script>function josa(w,a,b){const c=(w||"").replace(/[^가-힣0-9A-Za-z]+$/,"").slice(-1);if(!c)return w+a;const k=c.charCodeAt(0);let jong;if(k>=0xAC00&&k<=0xD7A3)jong=(k-0xAC00)%28!==0;else jong=/[013678LMNRlmnr]/.test(c);return w+(jong?a:b);}</script>
@@ -1454,7 +1457,7 @@ section.hero .facts h2 .fx-dot{font-style:normal}
           <p class="big a" style="--d:120"><span data-i="total">–</span><small>건</small></p>
           <p class="rng a" style="--d:260"><span data-i="yrs2">–</span>의 홍보 기록 · <span class="nw">기준일 <span data-i="basis">–</span></span></p>
           <div class="facts3 a" style="--d:380">
-            <div><b data-i="dept">–</b><span>소속(학과·연구소&nbsp;등)별로 묶은&nbsp;기록</span></div>
+            <div><b data-i="dept">–</b><span>학과·연구소 등 소속별로 묶은&nbsp;기록</span></div>
             <div><b data-i="perf">–</b><span>언론 게재를 센 <span data-i="perfFrom">2024년</span> 이후 보도자료</span></div>
             <div><b>7종</b><span>채널(<span class="nw">보도자료 3종</span>·<span class="nw">언론·유튜브</span>·<span class="nw">블로그·갤러리)</span></span></div>
           </div>
@@ -1532,11 +1535,11 @@ function sched(){clearTimeout(tm);X.querySelector(".i-stage").setAttribute("aria
 function setPause(v){paused=v;X.classList.toggle("paused",v);var b=q("pause");b.setAttribute("aria-label",v?"자동 넘김 다시 켜기":"자동 넘김 멈추기");b.innerHTML=v?'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>':'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="3.6" height="14" rx="1"/><rect x="13.9" y="5" width="3.6" height="14" rx="1"/></svg>';if(v){clearTimeout(tm);var o=P[cur];if(o&&o.classList.contains("on")){}}else{var o2=P[cur];if(o2&&DUR[cur]){o2.className="";void o2.offsetWidth;o2.className="on"}sched()}}
 var sib=[];
 function inert(on){if(on){sib=[].slice.call(document.body.children).filter(function(e){return e!==X&&e.tagName!=="SCRIPT"&&!e.inert});sib.forEach(function(e){e.inert=true})}else{sib.forEach(function(e){e.inert=false});sib=[]}}
-function close(){if(closing||!open)return;closing=true;window.__introPast=1;if(window.__introGate){var gg=window.__introGate;window.__introGate=null;setTimeout(gg,400)}clearTimeout(tm);try{sessionStorage.setItem("prhubIntro","1")}catch(e){}
+function close(){if(closing||!open)return;closing=true;window.__introPast=1;if(window.__introGate){var gg=window.__introGate;window.__introGate=null;setTimeout(function(){requestAnimationFrame(function(){requestAnimationFrame(gg)})},RM?0:1100)}clearTimeout(tm);try{sessionStorage.setItem("prhubIntro","1")}catch(e){}
  var h=(location.hash||"").slice(1),sq=location.search.replace(/([?&])intro\b(=[^&]*)?&?/,"$1").replace(/[?&]$/,"");if(h==="intro"||sq!==location.search)history.replaceState(null,"",location.pathname+sq+(h==="intro"?"#"+(prevH&&prevH!=="intro"?prevH:"overview"):location.hash));prevH="";
- scrollTo(0,0);inert(false);var hero=document.querySelector("section.hero");if(hero){hero.classList.remove("in");void hero.offsetWidth}
- X.classList.add("out");setTimeout(function(){if(hero)hero.classList.add("in")},380);
- var done=function(){R.classList.remove("intro-on");X.classList.remove("out");open=false;closing=false;if(opener&&opener.classList&&opener.classList.contains("intro-again")&&document.contains(opener))opener.focus({preventScroll:true});else{var t=document.getElementById("heroTitle");if(t)t.focus({preventScroll:true})}};setTimeout(done,RM?50:1050)}
+ scrollTo(0,0);inert(false);var hero=document.querySelector("section.hero");if(hero&&!hero.classList.contains("in"))hero.classList.add("in");
+ X.classList.add("out");
+ var done=function(){R.classList.remove("intro-on");X.classList.remove("out");open=false;closing=false;if(opener&&opener.classList&&opener.classList.contains("intro-again")&&document.contains(opener))opener.focus({preventScroll:true});else{var t=document.querySelector(".view.on h2")&&(location.hash||"#overview").slice(1).split("?")[0]!=="overview"?document.querySelector(".view.on h2"):document.getElementById("heroTitle");if(t){if(!t.hasAttribute("tabindex"))t.setAttribute("tabindex","-1");t.focus({preventScroll:true})}}};setTimeout(done,RM?50:1050)}
 var opener=null;function start(){if(open)return;opener=document.activeElement;open=true;closing=false;R.classList.add("intro-on");inert(true);setPause(RM);
  if(!CV)CV=getCV();var cv=q("cover");if(!cv.getAttribute("src")){var hi=document.querySelector("#cover img");if(hi&&(hi.currentSrc||hi.src))cv.src=hi.currentSrc||hi.src;else if(CV)cv.src="img/md/"+CV+".webp"}
  if(RM)paused=true;getData();go(0);if(RM)setPause(true);setTimeout(function(){X.focus({preventScroll:true})},60)}
@@ -1697,7 +1700,7 @@ window.addEventListener("hashchange",function(){if(document.documentElement.clas
         <div class="panel"><h3>채널 구성</h3><div class="sub" id="ovMixSub"></div><div class="sharebar" id="ovMix" style="margin:8px 0"></div><div class="legend" id="ovMixLegend"></div></div>
         <div class="g2" style="margin-top:12px">
           <div class="panel"><h3>연도별 발행량</h3><div class="sub">채널별로 쌓은 막대&nbsp;· 색은 위 채널 구성과 같음&nbsp;· 빗금 막대 = <span class="nw">진행 중인 해</span></div><div class="chart" id="chYear"></div></div>
-          <div class="panel"><h3>월별 히트맵</h3><div class="sub">연 × 월 발행 건수 · 진할수록 많음 · 빨강은 가장 많은 달 · 점선 칸은 진행 중인 달</div><div class="chart" id="chHeat"></div></div>
+          <div class="panel"><h3>월별 발행 달력</h3><div class="sub">연 × 월 발행 건수 · 진할수록 많음 · 빨강은 가장 많은 달 · 점선 칸은 진행 중인 달</div><div class="chart" id="chHeat"></div></div>
         </div>
         <div class="panel" style="margin-top:12px"><h3>최근 12개월 추이</h3><div class="sub">끝난 달만 표시&nbsp;· 빈 달은 0&nbsp;· 진한 선 3개에만 채널 이름&nbsp;· 선을 누르거나 올리면 그달 숫자</div><div class="chart" id="chTrend" style="height:280px"></div></div>
       </div>
@@ -1722,7 +1725,7 @@ window.addEventListener("hashchange",function(){if(document.documentElement.clas
       </div>
       <div class="sec">
         <div class="k">어떤 보도자료가 많이 실렸나</div><h2 id="pfDimTitle">–</h2>
-        <p class="d">분류별 평균 보도 매체 수입니다. 함께 나타난 경향이며 원인을 뜻하지는 않습니다. 흐린 막대는 표본 5건 미만입니다.</p>
+        <p class="d">분류별 평균 보도 매체 수입니다. 함께 나타난 경향이며 원인을 뜻하지는 않습니다. 흐린 막대는 보도자료 5건 미만이라 참고만 하세요.</p>
         <div class="toolbar no-print"><div class="left"><div class="seg" id="pfAxis" role="group" aria-label="분류 기준">
           <button type="button" data-ax="type" aria-pressed="true">보도 유형</button>
           <button type="button" data-ax="college" aria-pressed="false">단과대학</button>
@@ -1742,7 +1745,7 @@ window.addEventListener("hashchange",function(){if(document.documentElement.clas
       </div>
       <div class="sec">
         <div class="k">홈페이지에 직접 올린 언론보도</div><h2 id="mdTitle">–</h2>
-        <p class="d">홈페이지 「In the Media」 게시판에 GIST가 직접 골라 올린 기사입니다. 자동 수집과 달리 사람이 고른 주요 보도라 지면·방송 기사도 들어 있습니다.</p>
+        <p class="d">홈페이지 「In the Media」 게시판에 GIST가 직접 골라 올린 기사입니다. 자동 수집과 달리 사람이 고른 주요 보도라 종이신문·방송 기사도 들어 있습니다.</p>
         <div class="g2">
           <div class="panel"><h3>최근 언론보도</h3><div class="sub">필터 반영 · 최신순 12건</div><ul class="rank" id="mdList"></ul></div>
           <div class="panel"><h3>매체별 게재 수</h3><div class="sub" id="mdSub">필터 반영 · 상위 12곳</div><div class="chart" id="chMd" style="height:380px"></div></div>
@@ -1799,13 +1802,13 @@ window.addEventListener("hashchange",function(){if(document.documentElement.clas
       </div>
       <div class="sec">
         <div class="k">주간 보고 문안</div><h2 id="wkTitle">처장회의·주간보고에 붙일 개조식 문안</h2>
-        <p class="d">한 주(월~일)를 고르면 그 주의 보도자료·언론보도·유튜브·블로그를 개조식으로 정리합니다. 위 학과 필터를 걸면 그 학과 것만 모읍니다.</p>
+        <p class="d">한 주(월~일)를 고르면 그 주의 보도자료·언론보도·유튜브·블로그를 개조식으로 정리합니다. 위에서 학과를 고르면 그 학과 것만 모읍니다.</p>
         <div class="toolbar no-print"><div class="left"><select class="small" id="wkPick" aria-label="주 선택"></select></div><div class="right"><button class="btn" type="button" id="wkTxt">문안 내려받기(.txt)</button></div></div>
         <pre class="wk" id="wkOut"></pre>
       </div>
       <div class="sec">
         <div class="k">평가 실적표</div><h2 id="evTitle">두 해를 고르면 기관평가용 비교표가 나옵니다</h2>
-        <p class="d">공개 기록에서 계산할 수 있는 항목만 넣었습니다. 실린 매체 중앙값은 배포 30일이 지난 보도자료 기준이고, 조회수는 기준일 누적값입니다. 위 학과 필터가 적용됩니다.</p>
+        <p class="d">공개 기록에서 계산할 수 있는 항목만 넣었습니다. 실린 매체 중앙값은 배포 30일이 지난 보도자료 기준이고, 조회수는 기준일 누적값입니다. 위에서 고른 학과만 셉니다.</p>
         <div class="toolbar no-print"><div class="left"><select class="small" id="evA" aria-label="비교 연도 1"></select><span style="color:var(--mute)">대</span><select class="small" id="evB" aria-label="비교 연도 2"></select></div><div class="right"><button class="btn" type="button" id="evCsv">실적표 내려받기(CSV)</button></div></div>
         <div class="tablewrap"><table class="t" id="evTable"></table></div>
       </div>
@@ -1869,20 +1872,20 @@ window.addEventListener("hashchange",function(){if(document.documentElement.clas
         <div class="g2" id="ckOut" style="margin-top:14px"></div>
         <div class="panel" id="ckAiOut" hidden style="margin-top:12px"></div>
       </div>
-      <div class="sec" id="flSec"><div class="k">배포 뒤 30일</div><h2 id="flTitle">–</h2><p class="d">최근 45일 보도자료마다 연합뉴스·뉴시스·뉴스1 게재, GIST 이름이 들어간 기사, In the Media 게시, 블로그·유튜브로 다시 소개했는지를 자동으로 대조했습니다. In the Media 게시 여부는 30일 안 게시물과 제목 낱말이 2개 이상 겹치는지로 판정한 것이라 틀릴 수 있습니다. 위 학과 필터가 적용됩니다.</p><div class="tablewrap"><table class="t" id="flTable"></table></div><div class="toolbar no-print" style="margin-top:12px"><div class="left"></div><div class="right"><button class="btn" type="button" id="flCsv">점검표 내려받기(CSV)</button></div></div></div>
+      <div class="sec" id="flSec"><div class="k">배포 뒤 30일</div><h2 id="flTitle">–</h2><p class="d">최근 45일 보도자료마다 연합뉴스·뉴시스·뉴스1 게재, GIST 이름이 들어간 기사, In the Media 게시, 블로그·유튜브로 다시 소개했는지를 자동으로 대조했습니다. In the Media 게시 여부는 30일 안 게시물과 제목 낱말이 2개 이상 겹치는지로 판정한 것이라 틀릴 수 있습니다. 위에서 고른 학과만 셉니다.</p><div class="tablewrap"><table class="t" id="flTable"></table></div><div class="toolbar no-print" style="margin-top:12px"><div class="left"></div><div class="right"><button class="btn" type="button" id="flCsv">점검표 내려받기(CSV)</button></div></div></div>
       <div class="sec">
         <div class="k">주제별 매체 지도</div><h2 id="tpTitle">–</h2>
-        <p class="d">주제를 고르면, 그 주제 보도를 실어 준 매체를 '늘 실어 주는 곳'과 '이 주제에 특히 강한 곳'으로 나눠 보여 줍니다. 특화도 = (그 주제 보도 중 실은 비율) ÷ (전체 보도 중 실은 비율).</p>
+        <p class="d">주제를 고르면, 그 주제 보도를 실어 준 매체를 '늘 실어 주는 곳'과 '이 주제에 특히 강한 곳'으로 나눠 보여 줍니다. '평소 대비'는 그 주제 보도를 실은 비율이 전체 보도를 실은 비율보다 몇 배인지입니다.</p>
         <div class="quick" id="tpChips" style="margin:0 0 12px"></div>
         <div class="g2"><div class="panel"><h3>늘 실어 주는 곳</h3><div class="sub">이 주제 보도의 절반 이상을 실어 준 매체</div><ul class="rank" id="tpCore"></ul></div>
-        <div class="panel"><h3>이 주제에 특히 강한 곳</h3><div class="sub">특화도 1.8배 이상 · 3건 이상</div><ul class="rank" id="tpSpec"></ul></div></div>
+        <div class="panel"><h3>이 주제에 특히 강한 곳</h3><div class="sub">평소보다 1.8배 이상 자주 실음 · 3건 이상</div><ul class="rank" id="tpSpec"></ul></div></div>
         <div class="toolbar no-print" style="margin-top:12px"><div class="left"></div><div class="right"><button class="btn" type="button" id="tpCsv">매체 목록 내려받기(CSV)</button></div></div>
       </div>
       <div class="sec">
         <div class="k">매체 관계 변화</div><h2 id="msTitle">–</h2>
         <p class="d">최근 1년과 그 전 1년, 우리 보도자료(배포 30일 지난 건)&#8288;를 실어 준 비율을 매체별로 비교했습니다. 보도자료 수가 해마다 달라서 건수가 아니라 비율로 봅니다. 기자 교체·매체 사정은 이 데이터에 없으니 연락 전에 확인해 주세요.</p>
-        <div class="g2"><div class="panel"><h3>멀어진 매체</h3><div class="sub" id="msDownSub">그 전 1년 동안 8건 이상 실은 매체 중 게재율이 절반 아래로 준 곳</div><ul class="rank" id="msDown"></ul></div>
-        <div class="panel"><h3>새로 가까워진 매체</h3><div class="sub" id="msUpSub">최근 1년 8건 이상 · 게재율 두 배 이상</div><ul class="rank" id="msUp"></ul></div></div>
+        <div class="g2"><div class="panel"><h3>멀어진 매체</h3><div class="sub" id="msDownSub">그 전 1년 동안 8건 이상 실은 매체 중 실어 준 비율이 절반 아래로 준 곳</div><ul class="rank" id="msDown"></ul></div>
+        <div class="panel"><h3>새로 가까워진 매체</h3><div class="sub" id="msUpSub">최근 1년 8건 이상 · 실어 준 비율이 두 배 이상</div><ul class="rank" id="msUp"></ul></div></div>
         <div class="toolbar no-print" style="margin-top:12px"><div class="left"></div><div class="right"><button class="btn" type="button" id="msCsv">매체 변화표 내려받기(CSV)</button></div></div>
       </div>
       <div class="sec" id="plGapSec">
@@ -1891,7 +1894,7 @@ window.addEventListener("hashchange",function(){if(document.documentElement.clas
         <div class="cards" id="plGaps"></div>
       </div>
       <div class="sec">
-        <div class="k">원소스 멀티유즈</div><h2 id="plOsmuTitle">–</h2>
+        <div class="k">블로그·유튜브로 한 번 더 알리기</div><h2 id="plOsmuTitle">–</h2>
         <p class="d">연구성과 보도자료가 60일 안에 블로그나 유튜브로 다시 소개됐는지 제목 낱말이 겹치는 정도로 찾았습니다. 아직 다시 쓰지 않은 최근 보도 중 매체에 많이 실린 것부터 블로그·쇼츠 후보로 올립니다.</p>
         <div class="g2" style="align-items:start">
           <div class="panel"><h3>연도별 다시 소개 비율</h3><div class="sub">연구성과 보도자료 중 블로그·유튜브로 이어진 비율</div><div class="chart" id="chOsmu" style="height:280px"></div></div>
@@ -2172,9 +2175,9 @@ function renderHero(){
 const medTxt=v=>v==null?"-":(v===Math.floor(v)?String(v):String(Math.round(v*10)/10));/* G3 중앙값 x.5 는 그대로 7.5 */
 function insightCands(st){const C=[];
   const add=(key,ax,a,b,txt,ev)=>{if(a.length>=30&&b.length>=30){const ma=median(a.map(x=>x.np)),mb=median(b.map(x=>x.np));if(mb>0&&ma/mb>=1.3)C.push({key,ax,r:ma/mb,ma,mb,na:a.length,nb:b.length,txt,ev})}};
-  add("wire","wire",st.filter(hasWire),st.filter(x=>!hasWire(x)),(ma,mb)=>`연합뉴스·뉴시스·뉴스1에 실린 보도자료는 보통 <em>${medTxt(ma)}곳</em>, 세 곳에 안 실린 보도자료는 보통 ${medTxt(mb)}곳에 실렸습니다`,"세 곳은 다른 신문·방송에 기사를 나눠 주는 뉴스 통신사입니다(한 곳 이상에 실리면 '실림')");
+  add("wire","wire",st.filter(hasWire),st.filter(x=>!hasWire(x)),(ma,mb)=>`연합뉴스·뉴시스·뉴스1에 실린 보도자료는 보통 <em>${medTxt(ma)}곳</em>, 세\u00a0곳에 안 실린 보도자료는 보통 ${medTxt(mb)}곳에 실렸습니다`,"연합뉴스·뉴시스·뉴스1은 다른 신문·방송에 기사를 나눠 주는 곳입니다(세 곳 중 한 곳 이상에 실리면 '실림')");
   add("type","type",st.filter(x=>x.c==="R"),st.filter(x=>x.c==="E"),(ma,mb)=>`연구성과 보도자료는 보통 <em>${medTxt(ma)}곳</em>, 행사 보도자료는 보통 ${medTxt(mb)}곳에 실렸습니다`,"보도 유형별");
-  add("rb","type",st.filter(x=>x.c==="R"&&x.rb),st.filter(x=>x.c==="R"&&!x.rb),(ma,mb)=>`블로그·유튜브로 다시 소개한 연구성과는 보통 <em>${medTxt(ma)}곳</em>, <span class="nw">안 한</span> 것은 보통 ${medTxt(mb)}곳에 실렸습니다`,"다시 소개 = 60일 안 블로그·유튜브");
+  add("rb","type",st.filter(x=>x.c==="R"&&x.rb),st.filter(x=>x.c==="R"&&!x.rb),(ma,mb)=>`블로그·유튜브로 다시 소개한 연구성과는 보통 <em>${medTxt(ma)}곳</em>, 안\u00a0한 것은 보통 ${medTxt(mb)}곳에 실렸습니다`,"다시 소개 = 60일 안 블로그·유튜브");
   return C.sort((p,q)=>q.r-p.r)}
 function renderInsight(){const box=$("#lede");if(!box)return;
   const st=ITEMS.filter(x=>PRESS.includes(x.c)&&settled(x));const C=insightCands(st);if(!st.length||!C.length){box.hidden=true;return}
@@ -2183,11 +2186,11 @@ function renderInsight(){const box=$("#lede");if(!box)return;
   const bd=[...g].map(([k,a])=>({k,n:a.length,m:mean(a)})).filter(r=>r.n>=10).sort((a,b)=>b.m-a.m)[0];
   const z=st.filter(x=>x.np===0).length;
   $("#ledeH").innerHTML=`${m.txt(m.ma,m.mb)} <span class="lede-x">(<em>${m.r.toFixed(1)}배</em>)</span>`;try{adLedeViz(m,{wire:["연합뉴스 등에 실린 보도자료","연합뉴스 등에 안 실린 보도자료"],type:["연구성과 보도자료","행사 보도자료"],rb:["블로그·유튜브로 다시 소개","다시 소개하지 않음"]}[m.key])}catch(e){console.error(e)}
-  $("#ledeEv").innerHTML=[...rest.map(r=>[esc(plain(r.txt(r.ma,r.mb)))+` <small>(중앙값 · ${fmt(r.na)}건 대 ${fmt(r.nb)}건)</small>`,r.r.toFixed(1)+"<small>배</small>"]),
+  $("#ledeEv").innerHTML=[...rest.map(r=>[esc(plain(r.txt(r.ma,r.mb)))+` <small>(보통 값 · ${fmt(r.na)}건 대 ${fmt(r.nb)}건)</small>`,r.r.toFixed(1)+"<small>배</small>"]),
     bd?[`보도자료 1건당 평균 매체 수 1위 학과는 ${esc(bd.k)} (보도자료 ${bd.n}건 기준)`,bd.m.toFixed(1)+"<small>곳</small>"]:null,
     (()=>{const b=brandShare(st.filter(x=>x.c==="R"));return b.p!=null?[`연구성과 기사 중 제목에 GIST 이름이 빠진 기사 (${fmt(b.a-b.b)}건)`,(100-b.p)+"<small>%</small>"]:null})(),
     [`한 곳에도 안 실린 보도자료 (${Math.round(z/st.length*100)}%)`,fmt(z)+"<small>건</small>"]].filter(Boolean).map(([l,v])=>`<div><dt>${l}</dt><dd>${v}</dd></div>`).join("");
-  $("#ledeSrc").innerHTML=`중앙값 · 배포 30일 지난 보도자료 ${fmt(st.length)}건을 네이버 뉴스와 한 건씩 대조(${fmt(m.na)}건 대 ${fmt(m.nb)}건) · ${esc(m.ev)} · 함께 나타난 경향이며 원인을 뜻하지 않습니다 <a class="lede-go" href="#perf" data-ax="${m.ax}">근거 보기 →</a>`;
+  $("#ledeSrc").innerHTML=`보통 값(가운데 값) · 배포 30일 지난 보도자료 ${fmt(st.length)}건을 네이버 뉴스와 한 건씩 대조(${fmt(m.na)}건 대 ${fmt(m.nb)}건) · ${esc(m.ev)} · 함께 나타난 경향이며 원인을 뜻하지 않습니다 <a class="lede-go" href="#perf" data-ax="${m.ax}">근거 보기 →</a>`;
   box.querySelector("a[data-ax]").addEventListener("click",e=>{state.pfAxis=e.currentTarget.dataset.ax});
   box.hidden=false;if(typeof IntersectionObserver==="undefined"||matchMedia("(prefers-reduced-motion: reduce)").matches)box.classList.add("in")}
 function countUp(el,to){
@@ -2202,17 +2205,18 @@ const VIEWS=["overview","perf","dept","report","archive","ask","plan"];
 let current="overview";
 function stateToHash(){const p=new URLSearchParams();if(state.q)p.set("q",state.q);if(YEARS.length&&state.y1!==YEARS[0])p.set("y1",state.y1);if(YEARS.length&&state.y2!==YEARS[YEARS.length-1])p.set("y2",state.y2);if(state.dept)p.set("dp",state.dept);if(current==="archive"){if(state.arF&&state.arF!=="all")p.set("f",state.arF);if(state.arSort!=="new")p.set("s",state.arSort);if(state.arCh.size<CHS.length)p.set("ch",CHS.filter(c=>state.arCh.has(c)).join(""));if(state.arView!=="list")p.set("v",state.arView)}const s=p.toString();return "#"+current+(s?"?"+s:"")}
 /* G5 기능16: 화면 이동 주소에 지금 필터(q·기간·학과)를 싣고, 주소에 없는 값은 기본값으로 되돌린다(뒤로가기 복원) */
-function navHash(v){const p=new URLSearchParams();if(state.q)p.set("q",state.q);if(YEARS.length&&state.y1!==YEARS[0])p.set("y1",state.y1);if(YEARS.length&&state.y2!==YEARS[YEARS.length-1])p.set("y2",state.y2);if(state.dept)p.set("dp",state.dept);const s=p.toString();return "#"+v+(s?"?"+s:"")}
+function navHash(v){const p=new URLSearchParams();if(state.q)p.set("q",state.q);if(YEARS.length&&state.y1!==YEARS[0])p.set("y1",state.y1);if(YEARS.length&&state.y2!==YEARS[YEARS.length-1])p.set("y2",state.y2);if(state.dept)p.set("dp",state.dept);if(v==="archive"){if(state.arF&&state.arF!=="all")p.set("f",state.arF);if(state.arSort!=="new")p.set("s",state.arSort);if(state.arCh.size<CHS.length)p.set("ch",CHS.filter(c=>state.arCh.has(c)).join(""));if(state.arView!=="list")p.set("v",state.arView)}const s=p.toString();return "#"+v+(s?"?"+s:"")}
 document.addEventListener("click",e=>{if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||!document.documentElement.classList.contains("dl"))return;const m=/^#(overview|perf|dept|report|archive|plan)(\?|$)/.exec(a.getAttribute("href"));if(!m)return;const h=navHash(m[1]);if(h!==a.getAttribute("href")){e.preventDefault();location.hash=h}},true);
 function syncNav(){$$('#tabs a, a.brand').forEach(a=>{const v=a.getAttribute("href").slice(1).split("?")[0];if(/^(overview|perf|dept|report|archive|plan)$/.test(v))a.setAttribute("href",navHash(v))})}
 function hashToState(){const [v,qs]=(location.hash||"#overview").slice(1).split("?");const p=new URLSearchParams(qs||"");
   state.q=p.get("q")||"";$("#fq").value=state.q;
   if(p.has("y1")||p.has("y2")){const a=parseInt(p.get("y1"),10),b=parseInt(p.get("y2"),10);setYears(isNaN(a)?YEARS[0]:a,isNaN(b)?YEARS[YEARS.length-1]:b)}else if(YEARS.length)setYears(YEARS[0],YEARS[YEARS.length-1]);
   {const d=p.get("dp")||"";state.dept=d&&[...$("#fdept").options].some(o=>o.value===d)?d:"";$("#fdept").value=state.dept}
-  if(/^(all|hi|zero|rb|ph|top)$/.test(p.get("f")||""))state.arF=p.get("f");
-  if(/^(new|old|view|media)$/.test(p.get("s")||""))state.arSort=p.get("s");
-  if(p.has("ch")){const c=[...new Set((p.get("ch")||"").split(""))].filter(k=>CHS.includes(k));if(c.length)state.arCh=new Set(c)}
-  if(/^(list|tile)$/.test(p.get("v")||""))state.arView=p.get("v");
+  if(v==="archive"){/* G10 기능: 주소에 없으면 기본값 — 공유 링크가 누구에게나 같은 결과 */
+  state.arF=/^(all|hi|zero|rb|ph|top)$/.test(p.get("f")||"")?p.get("f"):"all";
+  state.arSort=/^(new|old|view|media)$/.test(p.get("s")||"")?p.get("s"):"new";
+  {const c=[...new Set((p.get("ch")||"").split(""))].filter(k=>CHS.includes(k));state.arCh=c.length?new Set(c):new Set(CHS)}
+  state.arView=/^(list|tile)$/.test(p.get("v")||"")?p.get("v"):"list";}
   return v||"overview"}
 function route(){
   $$(".pre-busy").forEach(e=>e.remove());$$(".view[aria-busy]").forEach(v=>v.removeAttribute("aria-busy"));
@@ -2275,7 +2279,7 @@ const catAxis=()=>Object.assign(axisStyle(),{axisLine:{show:true,lineStyle:{colo
 window.addEventListener("resize",()=>Object.values(charts).forEach(c=>c&&!c.isDisposed()&&c.getDom().offsetParent&&c.resize()));
 
 /* ───────────── 공통 조각 ───────────── */
-const kpi=(l,v,u,s,o={})=>{if(s)s=String(s).replace(/([가-힣]) (?=[\d])/g,"$1\u00a0");/* G4 타이포: 이름표와 숫자가 갈라지지 않게 */return `<div class="kpi${o.feature?" feature":""}"><div class="l">${l}</div><div class="v">${v}${u?`<small>${u}</small>`:""}</div>${s?`<div class="s">${s}</div>`:""}${o.spark?spark(o.spark):""}</div>`};
+const kpi=(l,v,u,s,o={})=>{if(s)s=String(s).replace(/([가-힣]) (?=[\d])/g,"$1\u00a0");/* G4 타이포: 이름표와 숫자가 갈라지지 않게 */return `<div class="kpi${o.feature?" feature":""}"><div class="l">${l}</div><div class="v">${v}${u&&v!=="-"&&v!=null?`<small>${u}</small>`:""}</div>${s?`<div class="s">${s}</div>`:""}${o.spark?spark(o.spark):""}</div>`};
 function spark(arr){const w=90,h=28,mx=Math.max(1,...arr);const pts=arr.map((v,i)=>[i*(w/(arr.length-1)),h-2-(v/mx)*(h-6)]);const d="M"+pts.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join("L");const last=pts[pts.length-1];
   return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="${d}L${w},${h}L0,${h}Z" fill="${css("--red")}" opacity=".12"/><path d="${d}" fill="none" stroke="${css("--red")}" stroke-width="1.6"/><circle cx="${last[0]}" cy="${last[1]}" r="2.6" fill="${css("--red")}"/></svg>`}
 const chTag=c=>`<span class="tag ch" style="--cc:${chColor(c)}">${CH[c].n}</span>`;
@@ -2350,7 +2354,7 @@ function renderOverview(){
     yAxis:{type:"category",data:hy.map(String),axisLine:{show:false},axisTick:{show:false},axisLabel:{color:css("--mute"),fontSize:10}},
     visualMap:{show:false,min:0,max:Math.max(1,(()=>{const v=hd.map(d=>d[2]).sort((a,b)=>a-b);return v[Math.floor(v.length*.95)]||1})()),inRange:{color:document.documentElement.dataset.theme!=="dark"?[css("--soft"),"#E3E6E9","#B9BFC5","#7D868E","#3F474F"]:["#161B21","#262D35","#3B444E","#5C6772","#8A96A2","#C4CDD5"]}},
     series:[{type:"heatmap",data:(()=>{const mx=Math.max(0,...hd.map(d=>d[2]));return hd.map(d=>+hy[d[1]]===NOW.getFullYear()&&d[0]===NOW.getMonth()?{value:d,itemStyle:{color:"transparent",borderColor:css("--mute"),borderType:"dashed",borderWidth:1}}:mx>0&&d[2]===mx?{value:d,itemStyle:{color:css("--red")}}:d)})(),itemStyle:{borderColor:css("--paper"),borderWidth:2,borderRadius:0}}]});
-  {const el=document.getElementById("chHeat");if(el&&!el.hasAttribute("data-empty")){let mx=null,tot=0;hd.forEach(v=>{tot+=v[2];if(!mx||v[2]>mx[2])mx=v});if(mx&&hy.length)el.setAttribute("aria-label",`월별 히트맵 — ${hy[0]}~${hy[hy.length-1]}년 합계 ${fmt(tot)}건, 가장 많은 달 ${hy[mx[1]]}년 ${mx[0]+1}월 ${fmt(mx[2])}건(빨강)`)}}/* G4 접근성: 차트 요약 */
+  {const el=document.getElementById("chHeat");if(el&&!el.hasAttribute("data-empty")){let mx=null,tot=0;hd.forEach(v=>{tot+=v[2];if(!mx||v[2]>mx[2])mx=v});if(mx&&hy.length)el.setAttribute("aria-label",`월별 발행 달력 — ${hy[0]}~${hy[hy.length-1]}년 합계 ${fmt(tot)}건, 가장 많은 달 ${hy[mx[1]]}년 ${mx[0]+1}월 ${fmt(mx[2])}건(빨강)`)}}/* G4 접근성: 차트 요약 */
   await y();if(tok!==window.__ovTok)return;
   // 12개월
   const tr=CHS.filter(c=>cnt[c]).map(c=>({name:CH[c].n,type:"line",symbol:"circle",symbolSize:5,lineStyle:{width:2},itemStyle:{color:chColor(c)},
@@ -2496,7 +2500,7 @@ function renderPerfTable(pn){
   const mx=Math.max(1,...rows.map(x=>x.np||0));
   const head=[["d","배포일",1],["t","제목"],["c","유형"],["dp","학과"],["np","매체 수",1],["v","조회",1],["","매체"]];
   $("#pfTable").innerHTML=`<thead><tr>${head.map(([k,l,n])=>`<th scope="col" class="${n?"n ":""}${s.k===k?(s.dir>0?"asc":"desc"):""}"${k?` aria-sort="${s.k===k?(s.dir>0?"ascending":"descending"):"none"}"`:""}>${k?`<button type="button" class="thb" data-sort="${k}">${l}</button>`:l}</th>`).join("")}</tr></thead><tbody>${
-    rows.slice(0,state.pfN).map(x=>`<tr><td class="n">${esc(x.d)}</td><td><a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${hi(x.t)}</a>${!settled(x)?` <span class="tag warn">집계 중 · D+${dday(x)}</span>`:""}</td><td>${chTag(x.c)}</td><td>${esc(x.dp||"")}</td><td class="n"><div class="meter">${x.np>0?`<i style="width:${Math.max(2,x.np/mx*90)}px"></i>`:""}${x.np===0&&settled(x)?'<span class="tag soft">기사 못 찾음</span> ':""}${x.np===0&&!settled(x)?`<span style="color:var(--mute)">0곳</span>`:fmt(x.np)+"곳"}${(p=>p&&p.top<=10?` <span class="tag ok">상위 ${p.top}%</span>`:"")(pctRank(x))}</div></td><td class="n">${fmt(x.v)}</td><td style="font-size:12px;color:var(--mute);min-width:150px">${esc((x.no||[]).slice(0,4).join(", "))}${(x.no||[]).length>4?"\u00a0외":""} <button type="button" class="openbtn" data-open="${x.i}">${x.np>0?"기사 보기":"상세 보기"}</button></td></tr>`).join("")||'<tr><td colspan="7" class="empty">조건에 맞는 보도자료가 없습니다.</td></tr>'}</tbody>`;
+    rows.slice(0,state.pfN).map(x=>`<tr><td class="n">${esc(x.d)}</td><td><a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${hi(x.t)}</a>${!settled(x)?` <span class="tag warn">집계 중 · 배포 ${dday(x)}일째</span>`:""}</td><td>${chTag(x.c)}</td><td>${esc(x.dp||"")}</td><td class="n"><div class="meter">${x.np>0?`<i style="width:${Math.max(2,x.np/mx*90)}px"></i>`:""}${x.np===0&&settled(x)?'<span class="tag soft">기사 못 찾음</span> ':""}${x.np===0&&!settled(x)?`<span style="color:var(--mute)">0곳</span>`:fmt(x.np)+"곳"}${(p=>p&&p.top<=10?` <span class="tag ok">상위 ${p.top}%</span>`:"")(pctRank(x))}</div></td><td class="n">${fmt(x.v)}</td><td style="font-size:12px;color:var(--mute);min-width:150px">${esc((x.no||[]).slice(0,4).join(", "))}${(x.no||[]).length>4?"\u00a0외":""} <button type="button" class="openbtn" data-open="${x.i}">${x.np>0?"기사 보기":"상세 보기"}</button></td></tr>`).join("")||'<tr><td colspan="7" class="empty">조건에 맞는 보도자료가 없습니다.</td></tr>'}</tbody>`;
   {const sm=$("#pfSortM");if(sm){sm.value=["d","np","v"].includes(s.k)?s.k:"d";sm.onchange=()=>{state.pfSort={k:sm.value,dir:-1};renderPerfTable(pn)}}}
   $$("#pfTable .thb").forEach(th=>th.addEventListener("click",()=>{const k=th.dataset.sort;state.pfSort={k,dir:state.pfSort.k===k?-state.pfSort.dir:(k==="t"||k==="dp"?1:-1)};renderPerfTable(pn);const f=$(`#pfTable .thb[data-sort="${k}"]`);if(f)f.focus()}));
   const more=$("#pfMore");more.hidden=rows.length<=state.pfN;more.textContent=`더 보기 (${fmt(rows.length-state.pfN)}건 남음)`;
@@ -2562,7 +2566,7 @@ function renderDeptCard(f){
   const mine=wd.filter(x=>x.dp===state.dept),profs=new Set(mine.flatMap(x=>x.pf||[]));
   const top=mine.filter(settled).sort((a,b)=>b.np-a.np).slice(0,3);
   $("#dcTitle").textContent=`${josa(state.dept,"은","는")} ${per} 보도자료 수 ${list.length}개 학과·기관 중 ${rN}위입니다`;
-  $("#dcKpis").innerHTML=[kpi("보도자료",fmt(me.n),"건",`${list.length}곳 중 ${rN}위`,{feature:true}),kpi("매체 게재 합계",fmt(me.a),"건",`${DATA.meta.perfFrom||"2024년"} 이후 보도자료 ${fmt(me.mn)}건 기준 · 같은 매체는 1건`),kpi("1건당 매체 중앙값",me.m??"-","곳",`학과 찾은 전체 ${kv("중앙값",(allMed??"-")+"곳")}${rM?` · ${elig.length}곳 중 ${rM}위`:" · 표본 5건 미만"}`),kpi("보도된 연구자",fmt(profs.size),"명","이름이 나온 교수 수")].join("");
+  $("#dcKpis").innerHTML=[kpi("보도자료",fmt(me.n),"건",`${list.length}곳 중 ${rN}위`,{feature:true}),kpi("매체 게재 합계",fmt(me.a),"건",`${DATA.meta.perfFrom||"2024년"} 이후 보도자료 ${fmt(me.mn)}건 기준 · 같은 매체는 1건`),kpi("1건당 매체 중앙값",me.m??"-","곳",`학과 찾은 전체 ${kv("중앙값",(allMed??"-")+"곳")}${rM?` · ${elig.length}곳 중 ${rM}위`:" · 보도자료 5건 미만이라 순위 없음"}`),kpi("보도된 연구자",fmt(profs.size),"명","이름이 나온 교수 수")].join("");
   $("#dcTop").innerHTML=top.map((x,i)=>`<li><span class="i">${i+1}</span><button type="button" class="lk" data-open="${x.i}">${dispEsc(x.t)}</button><span class="m">${x.np}곳</span></li>`).join("")||'<li class="empty">집계 끝난 보도가 없습니다.</li>';
   $("#dcTxt").onclick=()=>saveFile(`GIST_${state.dept}_홍보성적표_${per}.txt`,[`[${state.dept} 홍보 실적] ${per} · 기준일 ${DATA.meta.basis}`,`○ 보도자료 ${me.n}건(학과를 찾은 ${list.length}곳 중 ${rN}위), 실린 매체 합계 ${me.a}건(네이버 집계가 있는 ${DATA.meta.perfFrom||"2024년"} 이후 ${me.mn}건 기준)`,`○ 1건당 실린 매체 중앙값 ${me.m??"-"}곳(학과 찾은 전체 ${allMed??"-"}곳)`,`○ 보도된 연구자 ${profs.size}명`,"○ 많이 실린 보도",...top.map(x=>`  - ${x.d.replace(/-/g,".")}. ${x.t} (${x.np}곳)`),"※ 학과는 보도자료 첫 문단 기준, 일부 교수 이름으로 추정 포함"].join("\r\n"),"text/plain;charset=utf-8");
 }
@@ -2615,12 +2619,12 @@ function buildReport(mode,p,inProgress){
   const topB=cur.filter(x=>x.c==="B"&&x.k).sort((a,b)=>b.k-a.k)[0];if(topB)good.push({t:`블로그 공감 1위 「${short(topB.t)}」 공감 ${fmt(topB.k)}개`,i:topB.i});
   // 시사점: 연합뉴스 등 게재(전체 기간)
   const wA=allSt.filter(hasWire),wB=allSt.filter(x=>!hasWire(x));
-  if(wA.length>=30&&wB.length>=30){const a=median(wA.map(x=>x.np)),b=median(wB.map(x=>x.np));ins.push(`전체 기간 연합뉴스·뉴시스·뉴스1에 실린 보도자료는 중앙값 ${a}곳, 없는 보도자료는 ${b}곳(${wA.length}·${wB.length}건). ${stCur.length?`이번 기간 배포 30일 지난 ${stCur.length}건 중 ${stCur.filter(hasWire).length}건이 연합뉴스·뉴시스·뉴스1에 실림`:"이번 기간은 배포 30일이 지난 보도자료가 아직 없음"}`)}
+  if(wA.length>=30&&wB.length>=30){const a=median(wA.map(x=>x.np)),b=median(wB.map(x=>x.np));ins.push(`전체 기간 연합뉴스·뉴시스·뉴스1에 실린 보도자료 ${fmt(wA.length)}건은 보통 ${a}곳, 안 실린 ${fmt(wB.length)}건은 보통 ${b}곳에 실림. ${stCur.length?`이번 기간 배포 30일 지난 ${stCur.length}건 중 ${stCur.filter(hasWire).length}건이 연합뉴스·뉴시스·뉴스1에 실림`:"이번 기간은 배포 30일이 지난 보도자료가 아직 없음"}`)}
   {const b=brandShare(stCur);if(b.p!=null)ins.push(`기사 제목에 GIST 이름이 들어간 비율 ${b.p}% (기사 ${fmt(b.a)}건 중 ${fmt(b.b)}건 · 이번 기간 배포 30일 지난 보도자료 ${fmt(stCur.length)}건 기준)`)}
   const typeAvg=PRESS.map(c=>({c,m:mean(allSt.filter(x=>x.c===c).map(x=>x.np))})).filter(r=>r.m!=null).sort((a,b)=>b.m-a.m);
   if(typeAvg.length>=2)ins.push(`유형별 평균 매체 수는 ${typeAvg.map(r=>kv(CH[r.c].n,r.m.toFixed(1)+"곳")).join(" > ")} 순(전체 기간)`);
   const wd=["일","월","화","수","목","금","토"];const byW=wd.map((w,i)=>({w,m:mean(allSt.filter(x=>x.dt.getDay()===i).map(x=>x.np)),n:allSt.filter(x=>x.dt.getDay()===i).length})).filter(r=>r.n>=15&&r.m!=null).sort((a,b)=>b.m-a.m);
-  if(byW.length>=3)ins.push(`배포 요일별로는 ${byW[0].w}요일 배포가 평균 ${byW[0].m.toFixed(1)}곳으로 가장 많이, ${byW[byW.length-1].w}요일이 ${byW[byW.length-1].m.toFixed(1)}곳으로 가장 적게 실림(표본 15건 이상 요일만)`);
+  if(byW.length>=3)ins.push(`배포 요일별로는 ${byW[0].w}요일 배포가 평균 ${byW[0].m.toFixed(1)}곳으로 가장 많이, ${byW[byW.length-1].w}요일이 ${byW[byW.length-1].m.toFixed(1)}곳으로 가장 적게 실림(평균 · 보도자료 15건 이상인 요일만)`);
   // 개선점
   const lowSt=stCur.filter(x=>q25!=null&&x.np<=q25);
   if(lowSt.length)act.push(`적게 실린 보도 ${lowSt.length}건은 첫 사진과 제목에 ‘눈에 보이는 장면’을 앞세워 블로그·쇼츠로 다시 소개할 후보`);
@@ -2628,7 +2632,7 @@ function buildReport(mode,p,inProgress){
   const topPr=pr.filter(x=>x.v&&!/^\s*\[(인사|부고)\]/.test(x.t)).sort((a,b)=>b.v-a.v)[0];if(topPr)act.push({t:`홈페이지 조회 1위 「${short(topPr.t)}」(${fmt(topPr.v)}회)의 주제를 다음 기간 후속 콘텐츠 후보로`,i:topPr.i});
   if(inProgress)act.push(`진행 중인 기간 — ${DATA.meta.basis}까지의 데이터. 배포 30일이 안 된 보도자료는 매체 수가 더 늘 수 있음`);
   const list=(cls,icon,title,a,empty)=>`<div class="verdict ${cls}"><b>${icon} ${title}</b><ul>${(a.length?a:[empty]).map(s=>typeof s==="string"?`<li>${esc(s)}</li>`:`<li>${esc(s.t)} <button type="button" class="openbtn no-print" data-open="${s.i}">보기</button></li>`).join("")}</ul></div>`;
-  const rowsPr=pr.sort((a,b)=>(a.d||"").localeCompare(b.d||"")).map(x=>`<tr><td class="n">${esc(x.d.slice(5).replace("-","."))}</td><td><button type="button" class="lk" data-open="${x.i}" data-u="${esc(safeUrl(x.u))}">${dispEsc(x.t)}</button>${x.np!=null&&!settled(x)?` <span class="tag warn">집계 중 · D+${dday(x)}</span>`:""}</td><td>${CH[x.c].n}</td><td>${esc(x.dp||"")}</td><td class="n">${x.np!=null?x.np+"곳":"-"}</td><td class="n">${x.np!=null?(hasWire(x)?"●":"–"):""}</td><td class="n">${fmt(x.v)}</td></tr>`).join("");
+  const rowsPr=pr.sort((a,b)=>(a.d||"").localeCompare(b.d||"")).map(x=>`<tr><td class="n">${esc(x.d.slice(5).replace("-","."))}</td><td><button type="button" class="lk" data-open="${x.i}" data-u="${esc(safeUrl(x.u))}">${dispEsc(x.t)}</button>${x.np!=null&&!settled(x)?` <span class="tag warn">집계 중 · 배포 ${dday(x)}일째</span>`:""}</td><td>${CH[x.c].n}</td><td>${esc(x.dp||"")}</td><td class="n">${x.np!=null?x.np+"곳":"-"}</td><td class="n">${x.np!=null?(hasWire(x)?"●":"–"):""}</td><td class="n">${fmt(x.v)}</td></tr>`).join("");
   const topList=(chs,metric,unit)=>{const a=cur.filter(x=>chs.includes(x.c)&&metric(x)&&!/^\s*\[(인사|부고)\]/.test(x.t)).sort((a,b)=>metric(b)-metric(a)).slice(0,3);return a.length?a.map(x=>`<li>${dispEsc(short(x.t,40))}<span class="nw">&nbsp;·&nbsp;<b class="num">${fmt(metric(x))}</b>${unit}</span></li>`).join(""):"<li>해당 없음</li>"};
   return `<header><div><div class="eyebrow">GIST · ${mode==="year"?"Annual":"Monthly"} PR Report${dept?" · "+esc(dept):""}</div><h3>${label} 홍보 ${mode==="year"?"연간":"월간"} 보고서</h3></div><div class="st">${inProgress?'<span class="tag warn">진행 중</span> ':'<span class="tag ok">마감</span> '}기준일 ${esc(DATA.meta.basis)} · 규칙 기반 자동 작성</div></header>
   <div class="cards">${kpi("콘텐츠 발행",fmt(cur.length),"건",kv(prevLabel,fmt(prev.length)+"건"))}${kpi("보도자료",fmt(pr.length),"건",kv("매체 게재 합계",fmt(prN.reduce((a,b)=>a+(b.np||0),0))+"건"))}${kpi("보도 매체(중앙값)",median(stCur.map(x=>x.np))??"-",stCur.length?"곳":"",(stCur.length?"집계 끝난 "+fmt(stCur.length)+"건 기준 · ":"")+kv("전체 중앙값",(medAll??"-")+"곳"))}${kpi("이번 기간 게시물 조회",fmtK(views),"회","홈페이지·유튜브 누적")}</div>
@@ -2639,7 +2643,7 @@ function buildReport(mode,p,inProgress){
   <h4><span class="no">03</span>반응 상위</h4>
   <div class="g3"><div class="panel"><h3>보도자료 조회 <small style="font-weight:400;color:var(--mute)">인사·부고 제외</small></h3><ol class="note" style="padding-left:18px">${topList(PRESS,x=>x.v,"회")}</ol></div><div class="panel"><h3>유튜브 조회</h3><ol class="note" style="padding-left:18px">${topList(["Y"],x=>x.v,"회")}</ol></div><div class="panel"><h3>블로그 공감</h3><ol class="note" style="padding-left:18px">${topList(["B"],x=>x.k,"개")}</ol></div></div>
   <h4><span class="no">04</span>평가</h4>
-  ${list("good","▲","잘된 점",good,"기준을 넘은 항목이 없습니다.")}${list("bad","▼","아쉬운 점",bad,"기준에 걸린 항목이 없습니다.")}${list("ins","◆","시사점",ins,"표본이 부족합니다.")}${list("act","→","개선점",act,"제안할 항목이 없습니다.")}
+  ${list("good","▲","잘된 점",good,"기준을 넘은 항목이 없습니다.")}${list("bad","▼","아쉬운 점",bad,"기준에 걸린 항목이 없습니다.")}${list("ins","◆","시사점",ins,"보도자료가 적어 판단하기 어렵습니다.")}${list("act","→","개선점",act,"제안할 항목이 없습니다.")}
   <p class="rule">판정 기준 — 잘된 점: 채널 발행이 평균의 120% 이상 · 보도자료가 전체 중앙값의 1.3배 이상 매체에 실림 · 유튜브 조회·블로그 공감 1위. 아쉬운 점: 평균 2건 이상 채널이 평균의 절반 이하 · 배포 30일 지난 보도자료가 전체 하위 25% 이하. 시사점은 전체 기간 비교이며 원인이 아닌 함께 나타난 경향입니다. 조회·공감은 기준일 누적값입니다.</p>`;
 }
 const short=(t,n=34)=>t.length>n?t.slice(0,n)+"…":t;
@@ -2736,7 +2740,7 @@ async function makeCard(){
   const pr=cur.filter(x=>PRESS.includes(x.c)),prN=pr.filter(x=>x.np!=null),st=prN.filter(settled);
   const arts=prN.reduce((a,b)=>a+(b.np||0),0),med=median(st.map(x=>x.np));
   try{await document.fonts.ready}catch(e){}
-  const W=1200,H=1580,S=2,cv=document.createElement("canvas");cv.width=W*S;cv.height=H*S;const g=cv.getContext("2d");g.scale(S,S);
+  const topPre=prN.filter(x=>!inProg||(settled(x)&&x.np>0)).length,W=1200,H=topPre?1580:1230,S=2,cv=document.createElement("canvas");cv.width=W*S;cv.height=H*S;const g=cv.getContext("2d");g.scale(S,S);
   const F='"Pretendard GIST","Pretendard","Noto Sans KR","Apple SD Gothic Neo",sans-serif',N='"Inter Tight","Pretendard GIST","Pretendard",sans-serif';
   const RED="#DC2715",INK="#111418",GRAY="#4F5B54",MUTE="#6B747C",LINE="#E1E4E7",SOFT="#F4F5F6";
   const rr=(x,y,w,h,r)=>{g.beginPath();g.roundRect(x,y,w,h,r)};
@@ -2748,19 +2752,19 @@ async function makeCard(){
   txt(`${label} 홍보 한눈에`,64,140,48,900);
   txt(`${state.dept?state.dept+" · ":""}기준일 ${DATA.meta.basis} · 홈페이지·유튜브·블로그·네이버 뉴스 집계`,64,180,18,400,MUTE);
   // KPI 4
-  const k=[["콘텐츠 발행",fmt(cur.length),"건",inProg?`${mode==="year"?"전년":"전월"} 같은 기간 ${fmt(prev.length)}건`:`이전 ${fmt(prev.length)}건`],["보도자료",fmt(pr.length),"건",`연구성과 ${pr.filter(x=>x.c==="R").length}건`],["실린 기사",prN.length?fmt(arts):"-","건","네이버 뉴스 · 매체 기준"],["매체 중앙값",med!=null?String(med):"-","곳",`집계 끝난 ${st.length}건 기준`]];
+  const k=[["콘텐츠 발행",fmt(cur.length),"건",inProg?`${mode==="year"?"전년":"전월"} 같은 기간 ${fmt(prev.length)}건`:`${mode==="year"?(+p-1)+"년":"전월"} ${fmt(prev.length)}건`],["보도자료",fmt(pr.length),"건",`연구성과 ${pr.filter(x=>x.c==="R").length}건`],["매체 게재 합계",prN.length?fmt(arts):"-","건",inProg&&prN.length>st.length?`집계 중 ${prN.length-st.length}건 포함`:"보도자료마다 같은 매체는 1건"],["매체 중앙값",med!=null?String(med):"-","곳",`집계 끝난 ${st.length}건 기준`]];
   k.forEach(([l,v,u,sub],i)=>{const x=64+i*272,y=220;rr(x,y,252,170,20);g.fillStyle=i===0?"#FDECEA":SOFT;g.fill();txt(l,x+22,y+40,18,700,GRAY);txt(v,x+22,y+112,58,800,i===0?RED:INK,N);g.font=`800 58px ${N}`;const vw=g.measureText(v).width;if(v!=="-")txt(u,x+28+vw,y+112,20,700,GRAY);txt(sub,x+22,y+148,15,400,MUTE)});
   // 채널 막대
   txt("채널별 발행",64,452,24,800);txt(inProg?"이번 기간 ■  지난 같은 기간 □":"이번 기간 ■  이전 기간 □",W-64,452,15,400,MUTE,F,"right");
   const chs=CHS.map(c=>[c,cur.filter(x=>x.c===c).length,prev.filter(x=>x.c===c).length]);const mx=Math.max(1,...chs.flatMap(r=>[r[1],r[2]]));
-  chs.forEach(([c,a,b],i)=>{const y=480+i*44;txt(CH[c].n,64,y+22,17,600,INK);const x0=210,w=760;rr(x0,y+4,Math.max(4,w*b/mx),26,6);g.strokeStyle=LINE;g.lineWidth=2;g.stroke();rr(x0,y+4,Math.max(4,w*a/mx),26,6);g.fillStyle=chColor(c);g.fill();txt(`${a}건`,W-64,y+24,18,800,INK,N,"right");txt(`이전 ${b}`,W-140,y+24,14,400,MUTE,F,"right")});
+  chs.forEach(([c,a,b],i)=>{const y=480+i*44;txt(CH[c].n,64,y+22,17,600,INK);const x0=210,w=760;rr(x0,y+4,Math.max(4,w*b/mx),26,6);g.strokeStyle=LINE;g.lineWidth=2;g.stroke();rr(x0,y+4,Math.max(4,w*a/mx),26,6);g.fillStyle=chColor(c);g.fill();txt(`${a}건`,W-64,y+24,18,800,INK,N,"right");txt(`${inProg?"지난":"이전"} ${b}`,W-140,y+24,14,400,MUTE,F,"right")});
   // 많이 실린 보도 Top 5
   let y=840;txt("많이 실린 보도자료",64,y,24,800);txt("네이버 뉴스 · 배포 전날~30일 · 매체 수",W-64,y,15,400,MUTE,F,"right");
   const top=[...prN].filter(x=>!inProg||(settled(x)&&x.np>0)).sort((a,b)=>b.np-a.np||(b.v||0)-(a.v||0)).slice(0,5);
   if(!top.length)txt(inProg?"아직 집계 중입니다(배포 30일 전).":"이 기간에는 집계된 보도자료가 없습니다.",64,y+50,18,400,MUTE);
   top.forEach((x,i)=>{const yy=y+30+i*74;rr(64,yy,W-128,62,14);g.fillStyle=SOFT;g.fill();txt(String(i+1),92,yy+40,24,800,RED,N);txt(fit(x.t,W-128-260,19,700),132,yy+28,19,700);txt(`${x.d.replace(/-/g,".")} · ${x.dp||CH[x.c].n}${(x.no||[]).length?" · "+x.no.slice(0,4).join(", "):""}`.slice(0,90),132,yy+51,14,400,MUTE);txt(`${x.np}곳`,W-92,yy+40,26,800,INK,N,"right")});
   // 반응 상위
-  y=1300;txt("반응이 좋았던 콘텐츠",64,y,24,800);
+  y=topPre?1300:950;txt("반응이 좋았던 콘텐츠",64,y,24,800);
   const yt=cur.filter(x=>x.c==="Y"&&x.v!=null).sort((a,b)=>b.v-a.v)[0],bl=cur.filter(x=>x.c==="B").sort((a,b)=>(b.k||0)-(a.k||0))[0],hp=pr.filter(x=>x.v!=null&&!/^\s*\[(인사|부고)\]/.test(x.t)).sort((a,b)=>b.v-a.v)[0];
   [["홈페이지 조회 1위",hp,hp&&("조회 "+fmt(hp.v))],["유튜브 조회 1위",yt,yt&&("조회 "+fmt(yt.v))],["블로그 공감 1위",bl,bl&&("공감 "+fmt(bl.k||0))]].forEach(([l,x,m],i)=>{const xx=64+i*362,yy=y+24;rr(xx,yy,342,120,16);g.strokeStyle=LINE;g.lineWidth=2;g.stroke();txt(l,xx+20,yy+34,15,700,RED);if(x){g.font=`700 17px ${F}`;const t=x.t;let l1=fit(t,302,17,700);txt(l1,xx+20,yy+64,17,700);txt(m,xx+20,yy+98,16,800,INK,N)}else txt("해당 없음",xx+20,yy+70,16,400,MUTE)});
   g.fillStyle=LINE;g.fillRect(64,H-70,W-128,1);
@@ -2793,7 +2797,7 @@ function renderChecker(){
   const S=ckStats(),inp=$("#ckTitle"),t=(inp.value||"").trim();
   const wdRows=[1,2,3,4,5,6,0].filter(w=>(S.byWd[w]||[]).length>0).map(w=>({w,n:(S.byWd[w]||[]).length,m:median(S.byWd[w]||[])}));
   const mx=Math.max(1,...wdRows.map(r=>r.m||0)),best=Math.max(...wdRows.filter(r=>r.n>=20).map(r=>r.m||0));
-  const wdHtml=`<div class="panel"><h3>요일별로 보면</h3><div class="sub">배포 요일별 실린 매체 중앙값 · 배포 30일 지난 ${fmt(S.st.length)}건</div>${wdRows.map(r=>`<div class="wdbar"><span>${WD[r.w]}요일</span><i class="${r.m===best&&r.n>=20?"hi":""}" style="width:${(r.m||0)/mx*100}%"></i><span class="num">${r.m??"-"}곳 <small style="color:var(--mute)">${r.n}건</small></span></div>`).join("")}<p class="note" style="margin-top:8px">20건 미만인 요일은 표본이 작아 강조하지 않았습니다.</p></div>`;
+  const wdHtml=`<div class="panel"><h3>요일별로 보면</h3><div class="sub">배포 요일별 실린 매체 중앙값 · 배포 30일 지난 ${fmt(S.st.length)}건</div>${wdRows.map(r=>`<div class="wdbar"><span>${WD[r.w]}요일</span><i class="${r.m===best&&r.n>=20?"hi":""}" style="width:${(r.m||0)/mx*100}%"></i><span class="num">${r.m??"-"}곳 <small style="color:var(--mute)">${r.n}건</small></span></div>`).join("")}<p class="note" style="margin-top:8px">보도자료 20건 미만인 요일은 강조하지 않았습니다.</p></div>`;
   const allMean=mean(S.st.map(x=>x.np));
   const ws=t.length>=4?[...new Set(tokens(t))].map(w=>({w,a:S.wNp.get(w)||[]})).filter(o=>o.a.length>=8).map(o=>({...o,m:mean(o.a)})).sort((p,q)=>q.m-p.m):[];
   const pc=(a,b)=>b?Math.round(a/b*100):0;
@@ -2816,7 +2820,7 @@ function renderChecker(){
   const ms=Object.entries(S.byMon).map(([m,a])=>({m:+m,n:a.length,md:median(a)})).filter(r=>r.n>=30);
   const lo=ms.slice().sort((a,b)=>a.md-b.md)[0],hiM=ms.slice().sort((a,b)=>b.md-a.md)[0];
   const same=new Set(cr.filter(r=>r.n>=20).map(r=>r.m)).size===1;
-  const timeHtml=`<div class="panel"><h3>한꺼번에 내면 덜 실릴까</h3><div class="sub">앞뒤 하루 안에 나온 다른 보도자료 수에 따른 실린 매체 중앙값</div>${cr.map(r=>`<div class="wdbar"><span>${r.k===3?"3건 이상":r.k+"건"}</span><i style="width:${(r.m||0)/crMx*100}%"></i><span class="num">${r.m??"-"}곳 <small style="color:var(--mute)">${r.n}건</small></span></div>`).join("")}<p class="note">${same?"지난 기록에서는 같은 시기에 몰아 내도 실린 매체 수가 줄지 않았습니다.":"겹친 정도에 따라 차이가 있습니다. 표본 수를 함께 보세요."} ${lo&&hiM?`월별 중앙값은 ${lo.m}월 ${lo.md}곳 ~ ${hiM.m}월 ${hiM.md}곳으로 ${hiM.md-lo.md<=2?"차이가 작습니다":"차이가 있습니다"}(30건 이상인 달).`:"월별 표본이 적습니다."}</p></div>`;
+  const timeHtml=`<div class="panel"><h3>한꺼번에 내면 덜 실릴까</h3><div class="sub">앞뒤 하루 안에 나온 다른 보도자료 수에 따른 실린 매체 중앙값</div>${cr.map(r=>`<div class="wdbar"><span>${r.k===3?"3건 이상":r.k+"건"}</span><i style="width:${(r.m||0)/crMx*100}%"></i><span class="num">${r.m??"-"}곳 <small style="color:var(--mute)">${r.n}건</small></span></div>`).join("")}<p class="note">${same?"지난 기록에서는 같은 시기에 몰아 내도 실린 매체 수가 줄지 않았습니다.":"겹친 정도에 따라 차이가 있습니다. 건수를 함께 보세요."} ${lo&&hiM?`월별 중앙값은 ${lo.m}월 ${lo.md}곳 ~ ${hiM.m}월 ${hiM.md}곳으로 ${hiM.md-lo.md<=2?"차이가 작습니다":"차이가 있습니다"}(30건 이상인 달).`:"달마다 보도자료가 적어 비교하기 어렵습니다."}</p></div>`;
   $("#ckOut").innerHTML=simHtml+pitchHtml+rwHtml+wdHtml+timeHtml;
   {const pb=$("#ckPitchCsv");if(pb){const P=CK_PITCH,N=CK_PDONE;pb.onclick=()=>saveCsv(`GIST_연락매체_${DATA.meta.basis}.csv`,["매체","비슷한 보도 중 실은 건","비슷한 보도 수","실은 비율(%)","전체 평균 대비(배)","마지막 게재일","기준 제목"],P.map(z=>[z.o,z.n,N,Math.round(z.r*100),z.lift.toFixed(1),z.last,t]))}}
   if(!CK_INIT){CK_INIT=true;let tm;inp.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(renderChecker,250)});const ai=$("#ckAi");if(ai)ai.addEventListener("click",ckAsk)}
@@ -2847,7 +2851,7 @@ function renderTopics(){
   $("#tpTitle").innerHTML=T.length?`${nbr("‘"+name+"’")} ${nbr("보도 "+fmt(T.length)+"건 ·")} ${spec[0]?`매체 ${nbr("‘"+spec[0].o+"’"+josa(spec[0].o,"은","는").slice(spec[0].o.length))} ${nbr("이 주제를")} 평소보다 ${spec[0].sp.toFixed(1)}배 자주 실었습니다`:"이 주제에 특히 강한 매체는 아직 없습니다"}`:`${nbr("‘"+name+"’")} 보도가 집계 범위에 없습니다`;
   $("#tpCore").innerHTML=core.map((r,i)=>`<li><span class="i">${i+1}</span><span>${esc(r.o)}</span><span class="m">${Math.round(r.pT*100)}% · ${r.n}건</span></li>`).join("")||'<li class="empty">해당 매체가 없습니다.</li>';
   $("#tpSpec").innerHTML=spec.map((r,i)=>`<li><span class="i">${i+1}</span><span>${esc(r.o)}</span><span class="m">${r.sp.toFixed(1)}배 · ${r.n}건</span></li>`).join("")||'<li class="empty">3건 이상 실은 특화 매체가 없습니다.</li>';
-  $("#tpCsv").onclick=()=>saveCsv(`GIST_주제별매체_${name}_${DATA.meta.basis}.csv`,["주제","매체","이 주제 보도를 실은 건수","이 주제 보도 중 비율(%)","특화도(배)","전체 보도 중 실은 건수"],rows.sort((a,b)=>b.n-a.n).map(r=>[name,r.o,r.n,Math.round(r.pT*1000)/10,Math.round(r.sp*100)/100,cAll.get(r.o)||0]));
+  $("#tpCsv").onclick=()=>saveCsv(`GIST_주제별매체_${name}_${DATA.meta.basis}.csv`,["주제","매체","이 주제 보도를 실은 건수","이 주제 보도 중 비율(%)","평소 대비(배)","전체 보도 중 실은 건수"],rows.sort((a,b)=>b.n-a.n).map(r=>[name,r.o,r.n,Math.round(r.pT*1000)/10,Math.round(r.sp*100)/100,cAll.get(r.o)||0]));
 }
 function renderMediaShift(){
   const st=ITEMS.filter(x=>PRESS.includes(x.c)&&settled(x)),age=x=>(NOW-x.dt)/864e5;
@@ -2858,13 +2862,13 @@ function renderMediaShift(){
   const down=rows.filter(r=>r.b>=8&&r.ra<r.rb*.5).sort((p,q)=>(q.rb-q.ra)-(p.rb-p.ra)).slice(0,8);
   const up=rows.filter(r=>r.a>=8&&r.ra>r.rb*2).sort((p,q)=>(q.ra-q.rb)-(p.ra-p.rb)).slice(0,8);
   const pc=v=>{const p=v*100;return (p<10&&p>0?(Math.round(p*10)/10).toFixed(1):Math.round(p))+"%"};
-  $("#msTitle").innerHTML=down.length?`${esc(down[0].o)}의 게재율이 ${nbr(pc(down[0].rb)+"에서")} ${nbr(pc(down[0].ra)+"로")} 줄었습니다`:"게재율이 크게 줄어든 매체가 없습니다";
-  $("#msDownSub").textContent=`그 전 1년(보도자료 ${fmt(B.length)}건) 동안 8건 이상 실은 매체 중 게재율이 절반 아래로 준 곳`;
-  $("#msUpSub").textContent=`최근 1년(보도자료 ${fmt(A.length)}건) 8건 이상 실은 매체 중 게재율 두 배 이상`;
+  $("#msTitle").innerHTML=down.length?`${esc(down[0].o)}이(가) 우리 보도자료를 실어 준 비율이 ${nbr(pc(down[0].rb)+"에서")} ${nbr(pc(down[0].ra)+"로")} 줄었습니다`:"실어 준 비율이 크게 줄어든 매체가 없습니다";
+  $("#msDownSub").textContent=`그 전 1년(보도자료 ${fmt(B.length)}건) 동안 8건 이상 실은 매체 중 실어 준 비율이 절반 아래로 준 곳`;
+  $("#msUpSub").textContent=`최근 1년(보도자료 ${fmt(A.length)}건) 8건 이상 실은 매체 중 실어 준 비율이 두 배 이상`;
   const li=(r,i)=>`<li><span class="i">${i+1}</span><span>${esc(r.o)}</span><span class="m">${pc(r.rb)} → <b>${pc(r.ra)}</b> · ${r.b}→${r.a}건</span></li>`;
   $("#msDown").innerHTML=down.map(li).join("")||'<li class="empty">해당 매체가 없습니다.</li>';
   $("#msUp").innerHTML=up.map(li).join("")||'<li class="empty">해당 매체가 없습니다.</li>';
-  $("#msCsv").onclick=()=>saveCsv(`GIST_매체관계변화_${DATA.meta.basis}.csv`,["매체","그 전 1년 실은 건수","그 전 1년 게재율(%)","최근 1년 실은 건수","최근 1년 게재율(%)","최근 1년 보도자료 수","그 전 1년 보도자료 수"],rows.slice().sort((p,q)=>q.a+q.b-p.a-p.b).map(r=>[r.o,r.b,Math.round(r.rb*1000)/10,r.a,Math.round(r.ra*1000)/10,A.length,B.length]));
+  $("#msCsv").onclick=()=>saveCsv(`GIST_매체관계변화_${DATA.meta.basis}.csv`,["매체","그 전 1년 실은 건수","그 전 1년 실어 준 비율(%)","최근 1년 실은 건수","최근 1년 실어 준 비율(%)","최근 1년 보도자료 수","그 전 1년 보도자료 수"],rows.slice().sort((p,q)=>q.a+q.b-p.a-p.b).map(r=>[r.o,r.b,Math.round(r.rb*1000)/10,r.a,Math.round(r.ra*1000)/10,A.length,B.length]));
 }
 function dormantRows(dept){
   const wd=ITEMS.filter(x=>PRESS.includes(x.c)&&x.dp&&(!dept||x.dp===dept));
@@ -2893,8 +2897,8 @@ function renderWeekly(){
   const by=c=>f.filter(x=>x.c===c).sort((p,q)=>p.dt-q.dt);
   const L=[`□ GIST 홍보 주간 실적 (${md(a)}~${md(b)})${state.dept?" · "+state.dept:""}`,`○ 보도자료 ${by("R").length+by("E").length+by("P").length}건(연구성과 ${by("R").length}, 행사·소식 ${by("E").length}, 인물·수상 ${by("P").length}), 언론보도 게시 ${by("M").length}건, 유튜브 ${by("Y").length}편, 블로그 ${by("B").length}건, 갤러리·영상 ${by("G").length}건`];
   const sect=(h,arr,fn)=>{if(!arr.length)return;L.push("",h);arr.forEach(x=>L.push("   - "+fn(x)))};
-  sect("○ 연구성과",by("R"),x=>`${md(x.dt)} ${x.t}${x.dp?" ("+x.dp+(x.pf&&x.pf.length?" "+x.pf.join("·")+" 교수":"")+")":""}${x.np!=null&&x.np>0?` — 언론 ${x.np}곳 보도`:""}`);
-  sect("○ 행사·소식",by("E"),x=>`${md(x.dt)} ${x.t}${x.np>0?` — 언론 ${x.np}곳`:""}`);
+  sect("○ 연구성과",by("R"),x=>`${md(x.dt)} ${x.t}${x.dp?" ("+x.dp+(x.pf&&x.pf.length?" "+x.pf.join("·")+" 교수":"")+")":""}${x.np!=null&&x.np>0?` — 언론 ${x.np}곳 보도${settled(x)?"":"(집계 중)"}`:""}`);
+  sect("○ 행사·소식",by("E"),x=>`${md(x.dt)} ${x.t}${x.np>0?` — 언론 ${x.np}곳 보도${settled(x)?"":"(집계 중)"}`:""}`);
   sect("○ 인물·수상",by("P"),x=>`${md(x.dt)} ${x.t}`);
   sect("○ 언론보도(홈페이지 게시)",by("M"),x=>`${md(x.dt)} [${x.o||"언론"}] ${x.t}`);
   sect("○ 유튜브·블로그·갤러리",[...by("Y"),...by("B"),...by("G")].sort((p,q)=>p.dt-q.dt),x=>`${md(x.dt)} [${CH[x.c].n}] ${x.t}`);
@@ -2931,7 +2935,7 @@ function armReveal(root=document){
   if(!rvIO)rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add("in");rvIO.unobserve(el);el.addEventListener("transitionend",function f(ev){if(ev.target!==el||ev.propertyName!=="opacity")return;el.removeEventListener("transitionend",f);el.classList.remove("rv");el.style.transitionDelay=""});const v=el.querySelector&&el.querySelector(".kpi .v,.v");if(el.classList.contains("kpi"))countKpi(el)}}),{rootMargin:"0px 0px -8% 0px",threshold:0});
   root.querySelectorAll(RV_SEL).forEach((el,i)=>{if(el.dataset.rv)return;el.dataset.rv=1;el.classList.add("rv");const sib=el.parentElement?[...el.parentElement.children].indexOf(el):0;el.style.transitionDelay=Math.min(sib,5)*60+"ms";rvIO.observe(el)});
 }
-function countKpi(el){const v=el.querySelector(".v");if(!v||v.dataset.c)return;v.dataset.c=1;const tn=[...v.childNodes].find(n=>n.nodeType===3&&/[\d]/.test(n.textContent));if(!tn)return;const raw=tn.textContent,m=raw.match(/^([\d,]+)(\.\d+)?$/);if(!m)return;const to=parseFloat(raw.replace(/,/g,"")),dec=(m[2]||"").length-1>0?(m[2].length-1):0;const t0=performance.now(),D=700;const f=t=>{const p=Math.min(1,(t-t0)/D),e=p>=1?1:1-Math.pow(2,-10*p),val=to*(.82+.18*e);tn.textContent=dec?val.toFixed(dec):Math.round(val).toLocaleString("ko-KR");if(p<1)requestAnimationFrame(f);else tn.textContent=raw};requestAnimationFrame(f)}
+function countKpi(el){const v=el.querySelector(".v");if(!v||v.dataset.c)return;v.dataset.c=1;const tn=[...v.childNodes].find(n=>n.nodeType===3&&/[\d]/.test(n.textContent));if(!tn)return;const raw=tn.textContent,m=raw.match(/^([\d,]+)(\.\d+)?$/);if(!m)return;v.dataset.raw=raw;const to=parseFloat(raw.replace(/,/g,"")),dec=(m[2]||"").length-1>0?(m[2].length-1):0;const t0=performance.now(),D=700;const f=t=>{const p=Math.min(1,(t-t0)/D),e=p>=1?1:1-Math.pow(2,-10*p),val=to*(.82+.18*e);tn.textContent=dec?val.toFixed(dec):Math.round(val).toLocaleString("ko-KR");if(p<1)requestAnimationFrame(f);else tn.textContent=raw};requestAnimationFrame(f)}
 function heroIntro(){const h=$("section.hero h1");if(h&&!h.dataset.w){h.dataset.w=1;let n=0;h.innerHTML=h.innerHTML.split(/(<br>)/).map(seg=>seg==="<br>"?seg:seg.split(" ").map(w=>w?`<span class="w" style="transition-delay:${(n++)*90}ms">${w}</span>`:"").join(" ")).join("")}requestAnimationFrame(()=>setTimeout(()=>$("section.hero").classList.add("in"),60))}
 new MutationObserver(()=>armReveal()).observe(document.getElementById("main")||document.body,{childList:true,subtree:true});
 /* ───────────── 상세 서랍 ───────────── */
@@ -2966,7 +2970,7 @@ function openDrawer(i){
    <div class="acts"><a class="btn" href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">원문 열기 ↗</a><button class="btn" type="button" data-cartadd="${x.i}" aria-pressed="${cartHas(x.i)}">${cartHas(x.i)?"바구니에서 빼기":"근거 바구니에 담기"}</button></div>
    ${pr_?`<p class="note">${x.y}년 ${CH[x.c].n} 보도자료 ${pr_.n}건 중 상위 ${pr_.top}% · 그해 중앙값 ${pr_.med}곳 (배포 30일 지난 건끼리 비교)</p>`:""}
    ${(()=>{try{return diagHtml(x)}catch(e){console.error(e);return ""}})()}
-   ${x.np!=null?`<h4>실린 기사 <small>네이버 뉴스 · 배포 전날~30일 뒤${st?"":" · 집계 중"}</small></h4>${na.length?`<ol>${na.map(([u,t,o])=>`<li><span class="o">${esc(o)}</span><a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${dispEsc(t)}</a></li>`).join("")}</ol><p class="note">매체마다 기사 1건만 보여 줍니다. 제목·요약에 보도자료 핵심어가 들어간 기사만 셌습니다.</p>`:`<p class="note">찾은 기사가 없습니다. 네이버 뉴스에 기사를 올리지 않는 언론사와 신문 지면에만 실린 기사는 빠지므로 실제로 안 실렸다는 뜻은 아닐 수 있습니다.</p>`}`:""}
+   ${x.np!=null?`<h4>실린 기사 <small>네이버 뉴스 · 배포 전날~30일 뒤${st?"":" · 집계 중"}</small></h4>${na.length?`<ol>${na.map(([u,t,o])=>`<li><span class="o">${esc(o)}</span><a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${dispEsc(t)}</a></li>`).join("")}</ol><p class="note">매체마다 기사 1건만 보여 줍니다. 제목·요약에 보도자료 핵심어가 들어간 기사만 셌습니다.</p>`:`<p class="note">찾은 기사가 없습니다. 네이버 뉴스에 기사를 올리지 않는 언론사와 종이신문에만 실린 기사는 빠지므로 실제로 안 실렸다는 뜻은 아닐 수 있습니다.</p>`}`:""}
    ${(x.rl||[]).length?`<h4>다시 소개한 콘텐츠 <small>60일 안 블로그·유튜브</small></h4><ul class="rel">${x.rl.map(r=>`<li><span class="o">${esc((r.d||"").replace(/-/g,"."))}</span><span>${chTag(r.c)} <a href="${esc(safeUrl(r.u))}" target="_blank" rel="noopener">${dispEsc(r.t)}</a></span></li>`).join("")}</ul>`:""}
    ${prof.length?`<h4>같은 연구자의 다른 보도 <small>${esc(x.pf.join("·"))} 교수</small></h4><ul class="rel">${prof.map(relLi).join("")}</ul>`:""}
    ${sim.length?`<h4>비슷한 주제 <small>제목 낱말 2개 이상 겹침</small></h4><ul class="rel">${sim.map(relLi).join("")}</ul>`:""}
@@ -2979,7 +2983,7 @@ function openDrawer(i){
 function diagHtml(x){if(!PRESS.includes(x.c)||!settled(x))return "";const S=ckStats(),same=S.st.filter(y=>y.c===x.c);
   const row=(lab,mine,grp)=>{const m=median(grp.map(y=>y.np));return `<li><span class="o">${lab}</span><span>${mine} · 같은 조건 ${CH[x.c].n} 중앙값 <b class="num">${m??"-"}곳</b> <small style="color:var(--mute)">(${grp.length}건)</small></span></li>`};
   const w=hasWire(x),dg=/\d/.test(x.t),wd=x.dt.getDay(),nb=S.nb(x);
-  return `<h4>이 보도 돌아보기 <small>지난 ${CH[x.c].n} 보도자료와 조건별 비교 · 원인 판정 아님</small></h4>${x.np===0?'<p class="note" style="margin:0 0 8px">찾은 기사 없음 — 네이버 뉴스에 기사를 올리지 않는 언론사와 신문 지면에만 실린 기사는 빠집니다.</p>':""}<ul class="rel">
+  return `<h4>이 보도 돌아보기 <small>지난 ${CH[x.c].n} 보도자료와 조건별 비교 · 원인 판정 아님</small></h4>${x.np===0?'<p class="note" style="margin:0 0 8px">찾은 기사 없음 — 네이버 뉴스에 기사를 올리지 않는 언론사와 종이신문에만 실린 기사는 빠집니다.</p>':""}<ul class="rel">
   ${row("연합뉴스 등",w?"실림("+(x.no||[]).filter(o=>WIRE.includes(o)).join("·")+")":"안 실림",same.filter(y=>hasWire(y)===w))}
   ${row("제목 숫자",dg?"있음":"없음",same.filter(y=>/\d/.test(y.t)===dg))}
   ${row("배포 요일",WD[wd]+"요일",same.filter(y=>y.dt.getDay()===wd))}
@@ -3079,7 +3083,7 @@ function followRows(days=45){const cut=new Date(NOW);cut.setDate(cut.getDate()-d
  return ITEMS.filter(x=>PRESS.includes(x.c)&&x.dt&&x.dt>=cut&&(!state.dept||x.dp===state.dept)).sort((a,b)=>b.dt-a.dt).map(x=>{
   const a=tokSet(x),inM=M.some(m=>{const g=(m.dt-x.dt)/864e5;if(g<0||g>30)return false;const b=tokSet(m);let n=0;for(const w of a)if(b.has(w))n++;return n>=2});
   const age=dday(x),na=(x.na||[]).length,bn=brandN(x),todo=[];
-  if(x.np===0)todo.push(age<7?"기사 아직 없음 — 연합뉴스 등에 보냈는지 확인":"기사 못 찾음 — 지면·방송 확인, 블로그로 직접 알리기");
+  if(x.np===0)todo.push(age<7?"기사 아직 없음 — 연합뉴스 등에 보냈는지 확인":"기사 못 찾음 — 종이신문·방송에 났는지 확인, 블로그로 직접 알리기");
   if(x.np>0&&!hasWire(x))todo.push("연합뉴스 등에 안 실림");
   if(x.c==="R"&&!x.rb)todo.push("블로그·쇼츠 후보");
   if(x.np>0&&!inM)todo.push("In the Media 게시 확인");
@@ -3120,7 +3124,7 @@ function annualIcs(L){const e=s=>String(s).replace(/[\\;,]/g,m=>"\\"+m).replace(
  saveFile(`GIST_연례홍보달력_${DATA.meta.basis}.ics`,["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//GIST PR HUB//KO","CALSCALE:GREGORIAN",...ev,"END:VCALENDAR"].map(l=>{const E=new TextEncoder();let o="",c="";for(const ch of l){if(E.encode(c+ch).length>(o?74:75)){o+=(o?"\r\n ":"")+c;c=ch}else c+=ch}return o+(o?"\r\n ":"")+c}).join("\r\n"),"text/calendar;charset=utf-8")}
 function todoItems(){const T=[],d30=new Date(NOW);d30.setDate(d30.getDate()-30);
  const z=ITEMS.filter(x=>PRESS.includes(x.c)&&x.dt&&x.dt>=d30&&x.np===0);
- if(z.length)T.push({n:z.length,u:"건",h:"최근 30일 보도자료 중 기사를 못 찾은 것",q:"기사 못 찾은 최근 보도자료",a:"지면·방송 게재를 확인하거나 블로그로 직접 알리세요",go:"#plan",sec:"flSec",gt:"배포 뒤 점검표"});
+ if(z.length)T.push({n:z.length,u:"건",h:"최근 30일 보도자료 중 기사를 못 찾은 것",q:"기사 못 찾은 최근 보도자료",a:"종이신문·방송에 났는지 확인하거나 블로그로 직접 알리세요",go:"#plan",sec:"flSec",gt:"배포 뒤 점검표"});
  const up=annualList(21);
  if(up.length)T.push({n:up.length,u:"건",h:"앞으로 3주 안, 해마다 이맘때 냈던 소식",q:"3주 안에 돌아올 연례 소식",a:`D-${up[0].dIn} · ${esc(up[0].last.t.slice(0,30).trimEnd())}${up[0].last.t.length>30?"…":""}`,go:"#plan",sec:"anSec",gt:"연례 달력"});
  const cut=new Date(NOW);cut.setDate(cut.getDate()-120);
@@ -3151,7 +3155,7 @@ function renderPlan(){
   const R=ITEMS.filter(x=>x.c==="R"),ys=[...new Set(R.map(x=>x.y))].filter(y=>y>=2016).sort();
   const rate=ys.map(y=>{const a=R.filter(x=>x.y===y);return a.length?Math.round(a.filter(x=>x.rb).length/a.length*100):0});
   const ly=ys.length?rate[rate.length-1]:0;
-  $("#plOsmuTitle").innerHTML=ys.length?`${ys[ys.length-1]}년 연구성과의 ${nbr(ly+"%가")} ${nbr("블로그·유튜브로")} 다시 소개됐습니다`:"원소스 멀티유즈";
+  $("#plOsmuTitle").innerHTML=ys.length?`${ys[ys.length-1]}년 연구성과의 ${nbr(ly+"%가")} ${nbr("블로그·유튜브로")} 다시 소개됐습니다`:"블로그·유튜브로 한 번 더 알리기";
   chart("chOsmu",{grid:{left:36,right:14,top:20,bottom:40},xAxis:Object.assign({type:"category",data:ys.map(y=>+y===NOW.getFullYear()?y+"\n(진행 중)":String(y))},catAxis(),{axisLabel:{color:css("--mute"),fontSize:11,hideOverlap:false,interval:(i)=>{const el=document.getElementById("chOsmu"),n=ys.length,st=Math.ceil(n/((el&&el.clientWidth<480)?4:11));return i===n-1||(i%st===0&&n-1-i>=st/2)}}}),yAxis:Object.assign({type:"value",max:100,axisLabel:{formatter:"{value}%",color:css("--mute"),fontSize:11}},axisStyle()),
     series:(()=>{const cy=String(NOW.getFullYear()),ci=ys.map(String).indexOf(cy),live=ci>0&&ci===ys.length-1;const done=live?rate.map((v,i)=>i<ci?v:null):rate,tail=live?rate.map((v,i)=>i>=ci-1?v:null):null;const lc=document.documentElement.dataset.theme==="dark"?css("--c-B"):css("--ink2");const S=[{type:"line",data:done,smooth:false,symbolSize:6,itemStyle:{color:lc},lineStyle:{width:2.4,color:lc},areaStyle:{color:css("--c-B"),opacity:.12},labelLayout:{hideOverlap:false},label:{show:true,formatter:p=>p.value!=null?p.value+"%":"",color:css("--ink2"),fontSize:10}}];if(tail)S.push({type:"line",data:tail,smooth:false,symbol:"emptyCircle",symbolSize:7,itemStyle:{color:lc},labelLayout:{hideOverlap:false},lineStyle:{width:2,type:"dashed",color:lc},label:{show:true,position:"left",distance:8,align:"right",formatter:p=>p.dataIndex===ci?p.value+"%":"",color:css("--ink2"),fontSize:10}});return S})()});
   const cut=new Date(NOW);cut.setDate(cut.getDate()-120);
@@ -3195,7 +3199,7 @@ $("#rpCart").addEventListener("click",()=>{const s=cartGet();const xs=ITEMS.filt
 $("#rpCard").addEventListener("click",()=>makeCard().catch(e=>alertBox("카드를 만들지 못했습니다: "+e.message)));
 $("#rpTxt").addEventListener("click",()=>{
   const root=$("#rpBody"),out=[];const h3=root.querySelector("h3");if(h3)out.push(h3.textContent.trim(),"");
-  root.querySelectorAll(".kpi").forEach(k=>{const g=c=>(k.querySelector(c)?.textContent||"").replace(/\s+/g," ").trim();const l=g(".l"),v=g(".v"),sub=g(".s");if(l)out.push("○ "+l+": "+v+(sub?" ("+sub+")":""))});
+  root.querySelectorAll(".kpi").forEach(k=>{const g=c=>(k.querySelector(c)?.textContent||"").replace(/\s+/g," ").trim();const l=g(".l"),vv=k.querySelector(".v"),v=vv?((vv.dataset.raw?vv.textContent.replace(/[\d,.]+/,vv.dataset.raw):vv.textContent)||"").replace(/\s+/g," ").trim():"",sub=g(".s");if(l)out.push("○ "+l+": "+v+(sub?" ("+sub+")":""))});
   root.querySelectorAll("h4, .verdict, table, .g3>.panel").forEach(el=>{
     if(el.tagName==="H4"){out.push("",el.textContent.replace(/\s+/g," ").trim().replace(/^(\d+)\s*/,"$1. "))}
     else if(el.tagName==="TABLE"){el.querySelectorAll("tr").forEach(tr=>out.push("  - "+[...tr.children].map(td=>{const c=td.cloneNode(true);const tg=[...c.querySelectorAll(".tag")].map(t=>t.textContent.trim());c.querySelectorAll(".tag,.no-print,button.openbtn").forEach(n=>n.remove());const bd=c.textContent.replace(/\s+/g," ").trim();return bd?bd+(tg.length?" ("+tg.join(", ")+")":""):tg.join(", ")}).join(" | ")))}
@@ -3206,7 +3210,7 @@ $("#rpTxt").addEventListener("click",()=>{
   const name="GIST_홍보보고_"+(state.rpMode==="year"?state.rpPick+"년":state.rpPick)+".txt";
   saveFile(name,out.filter((l,i)=>!(l===""&&out[i-1]==="")).join("\r\n").replace(/\u2060/g,""),"text/plain;charset=utf-8");
 });
-$("#rpSave").addEventListener("click",()=>{const cl=$("#rpBody").cloneNode(true);cl.querySelectorAll(".no-print").forEach(n=>n.remove());cl.querySelectorAll("button.lk[data-u]").forEach(b=>{const a=document.createElement("a");a.href=b.dataset.u;a.target="_blank";a.rel="noopener";a.textContent=b.textContent;b.replaceWith(a)});const body=cl.innerHTML;const style=[...document.querySelectorAll("style")].map(s=>s.textContent).join("\n");
+$("#rpSave").addEventListener("click",()=>{const cl=$("#rpBody").cloneNode(true);cl.querySelectorAll(".kpi .v[data-raw]").forEach(v=>{const tn=[...v.childNodes].find(n=>n.nodeType===3&&/\d/.test(n.textContent));if(tn)tn.textContent=v.dataset.raw});cl.querySelectorAll(".no-print").forEach(n=>n.remove());cl.querySelectorAll("button.lk[data-u]").forEach(b=>{const a=document.createElement("a");a.href=b.dataset.u;a.target="_blank";a.rel="noopener";a.textContent=b.textContent;b.replaceWith(a)});const body=cl.innerHTML;const style=[...document.querySelectorAll("style")].map(s=>s.textContent).join("\n");
   const name="GIST_홍보_"+(state.rpMode==="year"?"연간":"월간")+"보고서_"+state.rpPick+".html";
   saveFile(name,`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(name)}</title><style>${style}
 /* 내려받은 보고서는 스크립트 없이 열리므로 등장 효과를 끈 상태로 둠 */
