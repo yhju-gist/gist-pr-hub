@@ -1,0 +1,1665 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GIST 홍보 허브 · 광주과학기술원 홍보 연감</title><meta name="description" content="광주과학기술원(GIST) 홈페이지 보도자료·언론보도, 유튜브, 네이버 블로그와 네이버 뉴스 보도를 한곳에 모은 홍보 연감. 보도성과·학과·연구자·보고서·배포 전 점검.">
+<meta property="og:title" content="GIST 홍보 연감"><meta property="og:description" content="보도자료 한 건이 몇 곳에 실렸는지, 어느 학과·연구자의 이야기였는지까지."><meta property="og:image" content="og.jpg"><meta name="theme-color" content="#DC2715">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23DC2715'/%3E%3Crect x='17' y='6' width='9' height='9' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/pretendard-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/pretendard-800.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Pretendard';font-weight:400;font-display:swap;src:url(fonts/pretendard-400.woff2) format('woff2')}@font-face{font-family:'Pretendard';font-weight:600;font-display:swap;src:url(fonts/pretendard-600.woff2) format('woff2')}@font-face{font-family:'Pretendard';font-weight:800;font-display:swap;src:url(fonts/pretendard-800.woff2) format('woff2')}@font-face{font-family:'Pretendard';font-weight:500;font-display:swap;src:url(fonts/pretendard-400.woff2) format('woff2')}@font-face{font-family:'Pretendard';font-weight:700;font-display:swap;src:url(fonts/pretendard-600.woff2) format('woff2')}@font-face{font-family:'Pretendard';font-weight:900;font-display:swap;src:url(fonts/pretendard-800.woff2) format('woff2')}body{margin:0}[hidden]{display:none!important}</style><script>window.__SITE=1</script></head><body>
+<script src="js/echarts.min.js"></script>
+<style>
+/* GIST 홍보 허브 — 연감(年鑑) 같은 정돈된 지면 + GIST Red(#DC2715) 한 가지 강조. 본문 16px, 숫자는 카드 안에 크게·단위는 작게(corp100-design 3.9.245 웹 규칙). 위: 큰 숫자 머리, 아래: 탭별 결론형 제목 */
+:root{
+  --bg:#F5F4F1; --paper:#FFFFFF; --ink:#14171A; --ink2:#3D4741; --mute:#66706A; --line:#E4E2DE; --soft:#EFEDE9;
+  --red:#DC2715; --red-strong:#B51F10; --red-tint:#FBEDEB; --ok:#1F7A4D; --ok-tint:#E7F3EC; --warn:#A35A00; --warn-tint:#FBF0E1;
+  --c-R:#DC2715; --c-E:#D9822B; --c-P:#8E5BB5; --c-M:#2F6FB2; --c-Y:#D14B7E; --c-B:#2E9A63; --c-G:#6E7A85;
+  --shadow:0 1px 2px rgba(22,25,28,.05),0 8px 24px -12px rgba(22,25,28,.10);
+  --glow:radial-gradient(1100px 480px at 80% -10%,rgba(220,39,21,.07),transparent 60%);
+  --card-hi:none;
+  color-scheme:light;
+
+  --sans:"Pretendard GIST","Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --num:"Inter Tight","Pretendard GIST","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-lg:22px; --r-md:16px; --r-sm:10px;
+}
+:root[data-theme="dark"]{
+  --bg:#07090D; --paper:#10141B; --ink:#F3F5F8; --ink2:#C6CCD5; --mute:#8790A0; --line:rgba(255,255,255,.08); --soft:#171C25;
+  --red:#FF4B3A; --red-strong:#FF8A7C; --red-tint:rgba(255,75,58,.12); --ok:#4FD493; --ok-tint:rgba(79,212,147,.12); --warn:#F5B451; --warn-tint:rgba(245,180,81,.12);
+  --c-R:#FF5A48; --c-E:#F6A34B; --c-P:#B48CFF; --c-M:#5AA8FF; --c-Y:#FF6FA8; --c-B:#4ED39A; --c-G:#8FA1B3;
+  --shadow:0 1px 0 rgba(255,255,255,.04) inset,0 20px 50px -24px rgba(0,0,0,.8);
+  --glow:radial-gradient(1200px 520px at 78% -10%,rgba(255,75,58,.16),transparent 60%),radial-gradient(900px 480px at 0% 0%,rgba(70,110,255,.10),transparent 60%);
+  --card-hi:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0) 40%);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#07090D; --paper:#10141B; --ink:#F3F5F8; --ink2:#C6CCD5; --mute:#8790A0; --line:rgba(255,255,255,.08); --soft:#171C25;
+  --red:#FF4B3A; --red-strong:#FF8A7C; --red-tint:rgba(255,75,58,.12); --ok:#4FD493; --ok-tint:rgba(79,212,147,.12); --warn:#F5B451; --warn-tint:rgba(245,180,81,.12);
+  --c-R:#FF5A48; --c-E:#F6A34B; --c-P:#B48CFF; --c-M:#5AA8FF; --c-Y:#FF6FA8; --c-B:#4ED39A; --c-G:#8FA1B3;
+  --shadow:0 1px 0 rgba(255,255,255,.04) inset,0 20px 50px -24px rgba(0,0,0,.8);
+  --glow:radial-gradient(1200px 520px at 78% -10%,rgba(255,75,58,.16),transparent 60%),radial-gradient(900px 480px at 0% 0%,rgba(70,110,255,.10),transparent 60%);
+  --card-hi:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0) 40%);
+  color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html,body{background:var(--bg);color:var(--ink)}
+body{background-image:var(--glow);background-attachment:fixed;background-repeat:no-repeat}
+body{word-break:keep-all;overflow-wrap:break-word;font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
+.num{font-family:var(--num);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.skip{position:absolute;left:-999px}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:4px}
+
+/* 머리 막대 */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand .mk{width:26px;height:26px;border-radius:7px;background:var(--red);position:relative}
+.brand .mk::after{content:"";position:absolute;right:5px;top:5px;width:9px;height:9px;border-radius:2px;background:var(--paper)}
+.brand b{font-weight:900;font-size:16px;letter-spacing:-.02em}
+.brand small{font-family:var(--num);font-size:11px;color:var(--mute);letter-spacing:.12em;font-weight:700}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.tabs::-webkit-scrollbar{display:none}
+@media (max-width:640px){.tabs{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:24px}}
+body:not([data-view="overview"]) .hero{display:none}
+body:not([data-view="overview"]) .filters{margin-top:24px}
+.tabs a{white-space:nowrap;text-decoration:none;padding:7px 12px;border-radius:999px;font-size:14px;color:var(--ink2);font-weight:500}
+.tabs a:hover{background:var(--soft)}
+.tabs a[aria-current="page"]{background:var(--ink);color:var(--paper);font-weight:700}
+.tabs a .new{font-family:var(--num);font-size:10px;color:var(--red);margin-left:4px;font-weight:800;vertical-align:1px}
+.tabs a[aria-current="page"] .new{color:#FFB3AB}
+.iconbtn{flex:none;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--paper);cursor:pointer;display:grid;place-items:center}
+.iconbtn svg{width:18px;height:18px}
+
+/* 히어로 */
+.hero{padding:40px 0 28px}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:end}
+.eyebrow{font-family:var(--num);font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--red);text-transform:uppercase}
+.hero h1{margin:6px 0 0;font-size:clamp(22px,3vw,30px);font-weight:900;letter-spacing:-.03em;text-wrap:balance}
+.bignum{display:flex;align-items:baseline;gap:12px;margin:10px 0 18px}
+.bignum .n{font-family:var(--num);font-weight:800;font-size:clamp(64px,10vw,116px);line-height:.92;letter-spacing:-.045em}
+.bignum .u{font-size:clamp(16px,2vw,22px);color:var(--ink2);font-weight:700}
+.hero p.lead{margin:0;color:var(--ink2);max-width:58ch}
+.sharebar{display:flex;gap:3px;height:10px;margin:22px 0 10px}
+.sharebar span{border-radius:3px;min-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.legend b{font-family:var(--num);color:var(--ink);margin-left:4px}
+.facts{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 20px;box-shadow:var(--shadow)}
+.facts h2{margin:0 0 10px;font-size:13px;color:var(--mute);font-weight:700;letter-spacing:.02em}
+.facts dl{display:grid;grid-template-columns:1fr auto 64px;gap:8px 12px;margin:0;align-items:baseline}
+.facts .dlc{font-size:12px;font-weight:600;text-align:right}.facts .dl0{color:var(--mute)}.facts .up{color:var(--ok)}.facts .down{color:var(--red)}
+.facts dt{color:var(--ink2);font-size:14px}
+.facts dd{margin:0;font-family:var(--num);font-weight:700;text-align:right}
+.chip-basis{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:12.5px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--paper)}
+.chip-basis::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+
+
+/* 히어로 카드(어두운 바탕 + 실제 사진 모자이크) */
+.hero{padding:28px 0 22px}
+.hero-card{position:relative;overflow:hidden;border-radius:28px;border:1px solid var(--line);background:linear-gradient(135deg,#FFFFFF 0%,#FBF8F6 60%,#FFF1EE 100%);padding:clamp(24px,4vw,52px);isolation:isolate}
+:root[data-theme="dark"] .hero-card{background:linear-gradient(135deg,#0E131C 0%,#0B0E14 55%,#140C0D 100%)}
+.hero-card::before{content:"";position:absolute;inset:-40% -10% auto auto;width:70%;height:140%;background:radial-gradient(closest-side,rgba(255,75,58,.28),transparent 70%);filter:blur(10px);z-index:-1;pointer-events:none}
+.hero-card::after{content:"";position:absolute;inset:auto auto -50% -10%;width:60%;height:100%;background:radial-gradient(closest-side,rgba(80,120,255,.14),transparent 70%);z-index:-1;pointer-events:none}
+.mosaic{position:absolute;top:0;right:0;bottom:0;width:58%;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:6px;transform:perspective(1200px) rotateY(-14deg) rotateX(4deg) scale(1.08);transform-origin:right center;opacity:.42;z-index:-1;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 45%);mask-image:linear-gradient(90deg,transparent 0%,#000 45%)}
+.mosaic i{display:block;aspect-ratio:16/10;border-radius:10px;background:#1a1f28 center/cover no-repeat;filter:saturate(.9) contrast(1.05)}
+
+.hero .grid{position:relative}
+.hero-card .facts{background:rgba(255,255,255,.80);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid var(--line)}
+:root[data-theme="dark"] .hero-card .facts{background:rgba(16,20,27,.62)}
+.bignum .n{background:linear-gradient(180deg,var(--ink) 30%,color-mix(in srgb,var(--ink) 62%,transparent));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:980px){.mosaic{width:100%;opacity:.11;-webkit-mask-image:linear-gradient(180deg,transparent,#000 60%);mask-image:linear-gradient(180deg,transparent,#000 60%)}}
+
+
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero-card{background:linear-gradient(135deg,#0E131C 0%,#0B0E14 55%,#140C0D 100%)}:root:not([data-theme="light"]) .hero-card .facts{background:rgba(16,20,27,.62)}}
+/* 필터 막대 */
+.filters{position:relative;display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.6fr) minmax(0,1.3fr) auto;gap:10px;align-items:end;padding:14px;border:1px solid var(--line);background:var(--paper);border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.f label{display:block;font-size:12px;color:var(--mute);font-weight:700;margin:0 0 5px 2px}
+.f input,.f select{width:100%;height:40px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 12px}
+.f .yrs{display:flex;gap:6px;align-items:center}
+.f .yrs select{flex:1;min-width:0}
+.quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;grid-column:1/-1}
+.pill{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;color:var(--ink2)}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--paper);padding:0 14px;cursor:pointer;font-weight:700;white-space:nowrap}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn:disabled{opacity:.5;cursor:default}
+.activef{font-size:12.5px;color:var(--mute);margin:10px 2px 0}
+.activef b{color:var(--red)}
+
+/* 섹션 */
+main{padding:8px 0 70px}
+.view{display:none}
+.view.on{display:block}
+.sec{margin-top:46px}
+.view>.sec:first-child{margin-top:28px}
+.activef:empty{display:none}
+@media (max-width:640px){.sec{margin-top:36px}.view>.sec:first-child{margin-top:20px}}
+.sec .k{font-size:12px;font-weight:800;color:var(--red);letter-spacing:.08em}
+.sec h2{margin:4px 0 4px;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.03em;font-weight:900;text-wrap:balance}
+.sec .d{margin:0 0 16px;color:var(--mute);font-size:14px;max-width:80ch}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cards.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cards.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kpi{background:var(--card-hi),var(--paper);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 16px 14px;min-width:0;position:relative}
+.kpi .l{font-size:13px;color:var(--ink2);font-weight:500}
+.kpi .v{font-family:var(--num);font-weight:800;font-size:34px;line-height:1.15;margin-top:6px;letter-spacing:-.03em}
+.kpi .v small{font-family:var(--sans);font-size:14px;color:var(--mute);font-weight:500;margin-left:3px}
+.kpi .s{font-size:12.5px;color:var(--mute);margin-top:4px}
+.kpi .up{color:var(--ok);font-weight:700}.kpi .down{color:var(--red);font-weight:700}
+.kpi.feature{border-color:color-mix(in srgb,var(--red) 55%,transparent);background:radial-gradient(120% 90% at 0% 0%,color-mix(in srgb,var(--red) 22%,transparent),transparent 60%),var(--paper);box-shadow:0 0 0 1px color-mix(in srgb,var(--red) 20%,transparent),0 18px 40px -22px color-mix(in srgb,var(--red) 60%,transparent)}
+.kpi svg.spark{position:absolute;right:14px;bottom:14px;width:90px;height:28px}
+.panel{background:var(--card-hi),var(--paper);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px;min-width:0}
+.panel h3{margin:0;font-size:15px;font-weight:700}
+.panel .sub{font-size:12.5px;color:var(--mute);margin:2px 0 10px}
+.g2{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px}
+.g2e{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stack{display:grid;gap:12px;margin-top:12px}
+.chart{width:100%;height:320px}
+.rank{list-style:none;margin:0;padding:0}
+.rank li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;padding:9px 0;border-top:1px solid var(--line);align-items:start}
+.rank li:first-child{border-top:0}
+.rank .i{font-family:var(--num);font-weight:800;color:var(--mute)}
+.rank a{text-decoration:none;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rank a:hover{color:var(--red);text-decoration:underline}
+.rank .m{font-family:var(--num);font-size:13px;color:var(--ink2);white-space:nowrap}
+.empty{color:var(--mute);font-size:14px;padding:18px 4px}
+.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(10,auto);grid-auto-flow:column;gap:0 28px}
+.word{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.word .bar{height:5px;border-radius:3px;background:var(--soft);margin-top:4px;overflow:hidden}
+.word .bar span{display:block;height:100%;background:var(--red)}
+.word .rise{font-size:11px;font-weight:800;color:var(--ok);margin-left:6px}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:6px;padding:1px 7px;line-height:1.6;white-space:nowrap}
+.tag.ch{color:#fff}
+.tag.soft{background:var(--soft);color:var(--ink2);font-weight:500}
+.tag.red{background:var(--red-tint);color:var(--red)}
+.tag.ok{background:var(--ok-tint);color:var(--ok)}
+.tag.warn{background:var(--warn-tint);color:var(--warn)}
+.note{font-size:12.5px;color:var(--mute);margin-top:8px}
+details.exp{margin-top:14px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--paper);padding:12px 16px}
+details.exp summary{cursor:pointer;font-weight:700;font-size:14px}
+details.exp ul{margin:8px 0 0;padding-left:18px;color:var(--ink2);font-size:13.5px}
+
+/* 표 */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-md);background:var(--paper)}
+table.t{border-collapse:collapse;width:100%;min-width:760px;font-size:13.5px}
+table.t th,table.t td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t th.n{text-align:right}table.t th{background:var(--soft);font-weight:700;white-space:nowrap;cursor:pointer;user-select:none;position:sticky;top:0}
+table.t th[data-sort]::after{content:" ↕";color:var(--mute);font-size:11px}
+table.t th.asc::after{content:" ↑";color:var(--red)}table.t th.desc::after{content:" ↓";color:var(--red)}
+table.t td.n{text-align:right;font-family:var(--num);font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t tr:last-child td{border-bottom:0}
+table.t a{text-decoration:none}table.t a:hover{color:var(--red);text-decoration:underline}
+.meter{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.meter i{display:block;height:6px;border-radius:3px;background:var(--red);min-width:2px}
+
+/* 아카이브 */
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.toolbar .left,.toolbar .right{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.seg button{border:0;background:none;padding:6px 12px;cursor:pointer;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+select.small{height:34px;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:0 10px;font-size:13px}
+.chchip{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;cursor:pointer;background:var(--paper);display:inline-flex;align-items:center;gap:6px}
+.chchip i{width:8px;height:8px;border-radius:50%}
+.chchip[aria-pressed="false"]{opacity:.45}
+.list{display:grid;gap:0;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);overflow:clip}
+.row{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:14px;padding:14px 16px;border-top:1px solid var(--line);align-items:start}
+.row:first-child{border-top:0}
+.mh{position:sticky;top:58px;z-index:2;background:color-mix(in srgb,var(--soft) 92%,transparent);backdrop-filter:blur(6px);padding:7px 16px;font-size:12.5px;font-weight:800;color:var(--ink2);border-top:1px solid var(--line);letter-spacing:.02em}
+.mh:first-child{border-top:0}
+.mh+.row{border-top:0}
+.row .dt{font-family:var(--num);font-size:13px;color:var(--mute);padding-top:2px}
+.row .tt{font-weight:700;font-size:15px;line-height:1.45;text-decoration:none;display:block}
+.row .tt:hover{color:var(--red);text-decoration:underline}
+.row .sm{font-size:13.5px;color:var(--ink2);margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row .meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.row .th{width:112px;aspect-ratio:16/9;border-radius:8px;background:var(--soft) center/cover no-repeat;flex:none}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.tile .im{aspect-ratio:16/9;background:var(--soft) center/cover no-repeat;position:relative}
+.tile .im .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--num);font-weight:800;font-size:28px;color:#fff;opacity:.9}
+.tile .bd{padding:10px 12px 12px}
+.tile .bd b{font-size:14px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile .bd span{font-size:12px;color:var(--mute);font-family:var(--num)}
+.tile:hover b{color:var(--red)}
+.more{display:flex;justify-content:center;margin-top:14px}
+mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+
+/* 보고서 */
+.report{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px clamp(16px,4vw,40px);box-shadow:var(--shadow)}
+.report header{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:end}
+.report header h3{margin:0;font-size:24px;font-weight:900;letter-spacing:-.03em}
+.report header .st{font-size:12.5px;color:var(--mute)}
+.report h4{font-size:15px;margin:26px 0 10px;display:flex;align-items:center;gap:8px}
+.report h4 .no{font-family:var(--num);font-weight:800;color:var(--red)}
+.verdict{border-radius:var(--r-md);padding:14px 16px;margin-top:10px}
+.verdict.good{background:var(--ok-tint)}.verdict.bad{background:var(--red-tint)}.verdict.ins{background:var(--soft)}.verdict.act{background:var(--warn-tint)}
+.verdict b{display:block;margin-bottom:4px}
+.verdict ul{margin:0;padding-left:18px;font-size:14px}
+.verdict li{margin:3px 0}
+.rule{font-size:12px;color:var(--mute);margin-top:16px;border-top:1px dashed var(--line);padding-top:10px}
+
+/* AI 묻기 */
+.ask{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+.askbox{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
+.askbox textarea{width:100%;min-height:92px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px 14px;resize:vertical}
+.askbox .act{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-top:10px;flex-wrap:wrap}
+.examples{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.answer{margin-top:16px;white-space:pre-wrap;font-size:15px;line-height:1.75;min-height:24px}
+.answer .ref{font-family:var(--num);font-size:11px;font-weight:800;color:var(--red);vertical-align:super}
+.srcs{list-style:none;padding:0;margin:0}
+.srcs li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:13.5px}
+.srcs li:first-child{border-top:0}
+.srcs .i{font-family:var(--num);font-weight:800;color:var(--red)}
+.srcs a{text-decoration:none}.srcs a:hover{text-decoration:underline;color:var(--red)}
+.status{font-size:13px;color:var(--mute)}
+
+/* 반응형 */
+@media (max-width:980px){
+  .hero .grid,.g2,.ask{grid-template-columns:1fr}
+  .cards,.cards.c5{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:1fr}
+  .filters{grid-template-columns:1fr 1fr}
+  .filters .f.q{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .cards.c3,.g2e{grid-template-columns:1fr}
+  .words{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}
+  .row{grid-template-columns:1fr}
+  .row .th{display:none}
+  .row .dt{order:-1}
+  .filters{grid-template-columns:1fr}
+  .brand small{display:none}
+  .bignum .n{font-size:64px}
+}
+/* 인트로(세션당 1회): 빨간 선이 그어지고 이름이 떠오른다 */
+#intro{position:fixed;inset:0;z-index:100;background:var(--paper);display:grid;place-items:center;pointer-events:none;animation:inFade .5s ease 1.45s forwards}
+#intro .in-line{position:absolute;left:50%;top:50%;height:3px;width:0;background:var(--red);transform:translate(-50%,28px);animation:inLine .7s cubic-bezier(.6,0,.2,1) .1s forwards}
+#intro .in-mark{display:flex;align-items:center;gap:12px;opacity:0;transform:translateY(16px);animation:inUp .6s ease .55s forwards}
+#intro .mk{width:34px;height:34px;border-radius:9px;background:var(--red);position:relative}
+#intro .mk::after{content:"";position:absolute;right:7px;top:7px;width:11px;height:11px;border-radius:3px;background:var(--paper)}
+#intro b{font-size:26px;font-weight:900;letter-spacing:-.03em}
+#intro small{font-family:var(--num);font-size:12px;color:var(--mute);letter-spacing:.14em;font-weight:700;align-self:flex-end;margin-bottom:5px}
+html.seen #intro{display:none}
+@keyframes inLine{to{width:min(420px,70vw)}}
+@keyframes inUp{to{opacity:1;transform:none}}
+@keyframes inFade{to{opacity:0;visibility:hidden}}
+
+
+.latest{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:14px}
+.lt{position:relative;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;text-align:left;cursor:pointer;padding:0;font:inherit;color:inherit;transition:transform .18s,box-shadow .18s}
+.lt:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.lt:focus-visible{outline:3px solid color-mix(in srgb,var(--red) 45%,transparent);outline-offset:2px}
+.lt .im{aspect-ratio:16/9;background:var(--soft) center/cover no-repeat;position:relative}
+.lt .im .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--num);font-weight:800;font-size:30px;color:#fff;opacity:.92}
+.lt .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.lt .bd .m{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--mute);font-family:var(--num)}
+.lt .bd b{font-size:15px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;letter-spacing:-.01em}
+.lt .bd .f{margin-top:auto;font-size:12px;color:var(--ink2)}
+.lt.lead{grid-row:span 2}
+.lt.lead .im{aspect-ratio:auto;flex:1;min-height:260px}
+.lt.lead .bd b{font-size:20px;-webkit-line-clamp:3}
+.lt.lead .bd{padding:16px 18px 18px;flex:none}
+.lt.lead .sm{font-size:13.5px;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:980px){.latest{grid-template-columns:1fr 1fr}.lt.lead{grid-column:1/-1;grid-row:auto}.lt.lead .im{aspect-ratio:16/9;min-height:0}}
+@media (max-width:640px){.latest{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -16px;padding:0 16px 6px}.lt{flex:0 0 78%;scroll-snap-align:start}.lt.lead{flex-basis:86%}.lt.lead .bd b{font-size:17px}}
+
+@media (max-width:640px){
+  #pfTable{min-width:0!important}#pfTable thead{display:none}
+  #pfTable tbody tr{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;padding:12px 2px;border-top:1px solid var(--line)}
+  #pfTable tbody td{border:0!important;padding:0!important;min-width:0!important}
+  #pfTable tbody td:nth-child(1){grid-column:1;font-size:12px;color:var(--mute)}
+  #pfTable tbody td:nth-child(2){grid-column:1/-1;grid-row:2;font-weight:700;font-size:14.5px}
+  #pfTable tbody td:nth-child(3){grid-column:2;grid-row:1}
+  #pfTable tbody td:nth-child(4){grid-column:3;grid-row:1;font-size:12px;color:var(--mute)}
+  #pfTable tbody td:nth-child(5){grid-column:1/3;grid-row:3}
+  #pfTable tbody td:nth-child(6){grid-column:3;grid-row:3;font-size:12px}
+  #pfTable tbody td:nth-child(7){grid-column:1/-1;grid-row:4}
+  .lk,.openbtn{min-height:28px}
+}
+
+.ck-box{display:flex;gap:10px}.ck-box input{flex:1;height:48px;border:1px solid var(--rule);border-radius:2px;padding:0 14px;font-size:16px;background:var(--paper)}
+.ck-box .btn{height:48px}
+.wk{white-space:pre-wrap;font-family:var(--sans);font-size:14.5px;line-height:1.8;background:var(--paper);border:1px solid var(--line);border-top:1px solid var(--rule);padding:18px 20px;margin:0;border-radius:2px}
+.big3{font-size:30px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.wdbar{display:grid;grid-template-columns:36px 1fr 52px;gap:8px;align-items:center;font-size:13px;margin:6px 0}.wdbar i{display:block;height:10px;background:var(--silver)}.wdbar i.hi{background:var(--red)}
+@media (max-width:640px){.ck-box{flex-direction:column}}
+/* 상세 서랍 */
+.dw-bg{position:fixed;inset:0;background:rgba(10,12,14,.42);z-index:60;opacity:0;transition:opacity .2s}
+.dw-bg.on{opacity:1}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100vw);background:var(--paper);z-index:61;box-shadow:-20px 0 60px rgba(0,0,0,.18);transform:translateX(100%);transition:transform .25s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.drawer .dh .x{border:1px solid var(--line);background:var(--paper);border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:18px;line-height:1;color:var(--ink)}
+.drawer .db{overflow:auto;padding:18px 20px calc(28px + env(safe-area-inset-bottom,0px));overscroll-behavior:contain}
+.drawer .hero-im{aspect-ratio:16/9;border-radius:14px;background:var(--soft) center/cover no-repeat;margin-bottom:14px}
+.drawer h3{font-size:20px;line-height:1.4;margin:6px 0 8px;letter-spacing:-.02em}
+.drawer .lead{font-size:14.5px;color:var(--ink2);line-height:1.75}
+.drawer .kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.drawer .kv div{background:var(--soft);border-radius:12px;padding:10px 12px}
+.drawer .kv span{display:block;font-size:11.5px;color:var(--mute)}
+.drawer .kv b{font-family:var(--num);font-size:19px}
+.drawer h4{font-size:14px;margin:20px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+.drawer h4 small{font-weight:500;color:var(--mute);font-size:12px}
+.drawer ol,.drawer ul.rel{margin:0;padding:0;list-style:none;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.drawer ol li,.drawer ul.rel li{padding:9px 12px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5;display:flex;gap:10px;align-items:baseline}
+.drawer ol li:first-child,.drawer ul.rel li:first-child{border-top:0}
+.drawer ol li .o{flex:none;width:92px;color:var(--mute);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.drawer ol li a,.drawer ul.rel li a{color:var(--ink);text-decoration:none}
+.drawer ol li a:hover,.drawer ul.rel li a:hover{color:var(--red);text-decoration:underline}
+.drawer ul.rel li button{all:unset;cursor:pointer}
+.drawer ul.rel li button:hover{color:var(--red);text-decoration:underline}
+.drawer .note{font-size:12.5px;color:var(--mute);margin-top:8px}
+.drawer a.btn{text-decoration:none;margin-top:12px!important}
+.drawer ul.rel li>span:last-child{flex:1;min-width:0}
+.lk{all:unset;cursor:pointer;text-align:left;overflow:hidden;text-overflow:ellipsis}.lk:hover{color:var(--red);text-decoration:underline}.lk:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.openbtn{border:1px solid var(--line);background:var(--paper);border-radius:999px;font-size:12px;padding:2px 10px;cursor:pointer;color:var(--ink2)}
+.openbtn:hover{border-color:var(--red);color:var(--red)}
+.row{cursor:default}
+.ftoggle{display:none}
+@media (max-width:640px){
+  .ftoggle{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:12px 14px;font-size:14px;cursor:pointer;color:var(--ink);box-shadow:var(--shadow)}
+  .ftoggle b{font-weight:600;color:var(--red);font-size:13px;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .ftoggle[aria-expanded="false"]+.filters{display:none}
+  .ftoggle[aria-expanded="true"]{border-bottom-left-radius:0;border-bottom-right-radius:0;box-shadow:none}
+  .drawer .kv{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}#intro{display:none}}
+@media print{
+  .top,.hero,.filters,.toolbar,.no-print{display:none!important}
+  body{background:#fff}
+  .report{box-shadow:none;border:0;padding:0}
+}
+/* ═════ 연감(Annual Review) 지면 — 흰 바탕·괘선·사진 밀착 격자·빨강은 선과 연도에만 ═════ */
+:root{--gray:#4F5B54;--silver:#C9CACB;--rule:#14171A;--num:var(--sans);--glow:none;--r-lg:6px;--r-md:4px;--r-sm:3px;--shadow:none;--bg:#F7F6F3;
+  --c-R:#DC2715;--c-M:#9E1B0E;--c-E:#E8705F;--c-P:#F2A99E;--c-Y:#4F5B54;--c-B:#8A938D;--c-G:#C9CACB}
+:root[data-theme="dark"]{--gray:#A7B2AB;--rule:#E8EAED;--glow:none;--c-R:#FF5A48;--c-M:#C9442F;--c-E:#F08B7B;--c-P:#F7BDB3;--c-Y:#C9D1CC;--c-B:#8F9A94;--c-G:#5E6863}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--gray:#A7B2AB;--rule:#E8EAED;--glow:none;--c-R:#FF5A48;--c-M:#C9442F;--c-E:#F08B7B;--c-P:#F7BDB3;--c-Y:#C9D1CC;--c-B:#8F9A94;--c-G:#5E6863}}
+body{background-image:none}
+.top{background:color-mix(in srgb,var(--paper) 94%,transparent);border-bottom:1px solid var(--rule)}
+.brand .mk{border-radius:2px}
+.tabs a{border-radius:0;padding:18px 12px 16px;border-bottom:2px solid transparent;font-weight:600}
+.tabs a:hover{background:none;color:var(--ink)}
+.tabs a[aria-current="page"]{background:none;color:var(--ink);border-bottom-color:var(--red);font-weight:800}
+.tabs a[aria-current="page"] .new{color:var(--red)}
+/* 히어로 */
+section.hero{padding:28px 0 20px}
+section.hero .hero-card{position:relative;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:2px;padding:0 clamp(16px,3.4vw,48px) clamp(20px,3vw,36px);overflow:visible;isolation:auto}
+:root[data-theme="dark"] section.hero .hero-card{background:var(--paper)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) section.hero .hero-card{background:var(--paper)}}
+section.hero .hero-card::before,section.hero .hero-card::after{content:none}
+section.hero .mast{display:flex;align-items:center;justify-content:space-between;gap:16px;height:48px;border-bottom:1px solid var(--rule);font-size:13px;color:var(--ink2)}
+section.hero .mast b{font-weight:800;color:var(--ink);letter-spacing:.06em}
+section.hero .mast .yr{font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
+section.hero .chip-basis{margin:0;border:0;padding:0;background:none;font-size:12.5px}
+section.hero .grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:stretch;padding-top:30px}
+section.hero .eyebrow{font-family:var(--sans);font-size:13px;letter-spacing:.04em;text-transform:none;color:var(--gray);font-weight:700}
+section.hero .eyebrow::after{content:"";display:block;width:40px;height:2px;background:var(--red);margin-top:12px}
+section.hero h1{margin:16px 0 0;font-size:clamp(28px,3.4vw,46px);line-height:1.2;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
+section.hero .bignum{display:block;margin:22px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+section.hero .bignum .n{display:block;font-family:var(--sans);font-weight:800;font-size:clamp(56px,7vw,92px);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:var(--ink);background:none;-webkit-background-clip:border-box;background-clip:border-box}
+section.hero .bignum .u{display:block;margin-top:8px;font-size:15px;font-weight:600;color:var(--gray)}
+section.hero p.lead{margin:14px 0 0;font-size:16px;line-height:1.7;color:var(--ink2);max-width:46ch}
+section.hero .sharebar{height:6px;gap:2px;margin:22px 0 12px}
+section.hero .sharebar span{border-radius:0}
+section.hero .legend{gap:4px 16px;font-size:13px}
+section.hero .legend i{width:8px;height:8px;border-radius:1px}
+section.hero .hero-photos{margin:0;display:flex;flex-direction:column;min-width:0}
+section.hero .mosaic{position:static;width:auto;transform:none;opacity:1;z-index:auto;-webkit-mask-image:none;mask-image:none;flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:3px;padding:0;min-height:340px}
+section.hero .mosaic i{aspect-ratio:auto;border-radius:0;background-color:var(--soft);filter:none}
+section.hero .mosaic i:first-child{grid-column:span 2;grid-row:span 2}
+section.hero .mosaic i:nth-child(n+14){display:none}
+section.hero .hero-photos figcaption{margin-top:8px;font-size:12px;color:var(--mute);display:flex;justify-content:space-between;gap:8px}
+section.hero .facts{margin-top:30px;background:none;border:0;border-top:2px solid var(--rule);border-radius:0;box-shadow:none;padding:12px 0 0;backdrop-filter:none;-webkit-backdrop-filter:none}
+section.hero .facts h2{font-size:13px;color:var(--ink);font-weight:800;margin:0 0 12px}
+section.hero .facts h2 span{color:var(--mute)}
+section.hero .facts dl{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto auto auto;grid-auto-flow:column;gap:0;align-items:start}
+section.hero .facts dt,section.hero .facts dd{padding:0 16px;border-left:1px solid var(--line);text-align:left}
+section.hero .facts dl>:nth-child(-n+3){border-left:0;padding-left:0}
+section.hero .facts dt{font-size:13px;color:var(--mute);line-height:1.35;min-height:2.7em}
+section.hero .facts dd{font-family:var(--sans);font-weight:800;font-size:clamp(22px,2.2vw,30px);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums;margin-top:6px}
+section.hero .facts .dlc{font-size:12.5px;font-weight:600;margin-top:4px}
+/* 검색 띠 */
+.filters{border-radius:2px;box-shadow:none;border:1px solid var(--line);border-left:3px solid var(--rule);padding:12px 14px;gap:10px}
+.f input,.f select{border-radius:2px;height:38px;background:var(--paper)}
+.btn{border-radius:2px}
+.pill{border-radius:2px}
+.pill[aria-pressed="true"]{background:var(--rule);border-color:var(--rule);color:var(--paper)}
+/* 장(章) 머리 */
+.view{counter-reset:ch}
+.sec{counter-increment:ch;border-top:1px solid var(--rule);padding-top:14px;margin-top:52px}
+.view>.sec:first-child{margin-top:30px}
+.sec .k{display:flex;gap:10px;align-items:baseline;font-size:13px;letter-spacing:.02em;color:var(--ink2);font-weight:700}
+.sec .k::before{content:counter(ch,decimal-leading-zero);color:var(--red);font-weight:800;font-variant-numeric:tabular-nums}
+.sec h2{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.03em}
+/* 성과표(카드 → 괘선 표) */
+.cards{gap:0;border-top:2px solid var(--rule);border-bottom:1px solid var(--line);background:var(--paper)}
+.kpi{background:none!important;border:0;border-left:1px solid var(--line);border-radius:0;padding:14px 18px 16px;box-shadow:none!important}
+.cards>.kpi:first-child{border-left:0}
+.kpi.feature{border-top:0;box-shadow:inset 0 3px 0 var(--red)!important;background:none!important}
+.kpi .v{font-size:32px}
+.panel{background:var(--paper)!important;border-radius:2px;border:1px solid var(--line);border-top:1px solid var(--rule)}
+.panel h3{font-size:15px}
+.tag{border-radius:2px}
+.list,.report,.lt,.tile,.facts,.chchip,.seg,select.small,.iconbtn{border-radius:2px!important}
+.lt .im,.row .th,.tile .im,.drawer .hero-im{border-radius:0}
+.lt{box-shadow:none!important}.lt:hover{transform:none;border-color:var(--rule)}
+.latest{gap:20px}
+.lt{border:0;border-top:2px solid var(--rule);background:none}
+.lt .bd{padding:12px 0 0}
+.lt.lead .bd{padding:14px 0 0}
+.kpi .up{color:var(--ok)}
+@media (max-width:980px){
+  section.hero .grid{grid-template-columns:1fr;gap:24px;padding-top:22px}
+  section.hero .mosaic{min-height:0;grid-template-columns:repeat(3,1fr);grid-auto-rows:88px}
+  section.hero .mosaic i:nth-child(n+7){display:none}
+  section.hero .hero-photos{order:-1}
+  section.hero .facts dl{grid-template-columns:1fr auto 64px;grid-template-rows:none;grid-auto-flow:row;align-items:baseline}
+  section.hero .facts dt,section.hero .facts dd{border-left:0;padding:10px 0;border-top:1px solid var(--line);min-height:0}
+  section.hero .facts dl>:nth-child(-n+3){border-top:0}
+  section.hero .facts dd{font-size:18px;text-align:right;margin:0}
+  section.hero .facts .dlc{text-align:right}
+  .cards{grid-template-columns:1fr 1fr}
+  .cards>.kpi:nth-child(odd){border-left:0}
+  .cards>.kpi{border-top:1px solid var(--line)}
+  .cards>.kpi:nth-child(-n+2){border-top:0}
+}
+@media (max-width:640px){
+  section.hero .mast{height:auto;padding:12px 0;flex-direction:column;align-items:flex-start;gap:2px}
+  section.hero .mast .hide-s{display:none}
+  section.hero p.lead{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .tabs a{padding:16px 10px 14px}
+  .lt{border-top:2px solid var(--rule);background:var(--paper);padding:0}
+  .lt .bd{padding:10px 12px 12px}
+}
+</style>
+
+<div id="intro" aria-hidden="true"><div class="in-line"></div><div class="in-mark"><span class="mk"></span><b>GIST 홍보 허브</b><small>광주과학기술원 · PR HUB</small></div></div>
+<script>(()=>{let seen=false;try{seen=sessionStorage.getItem("gisthub:intro")==="1";sessionStorage.setItem("gisthub:intro","1")}catch(e){}if(seen)document.documentElement.classList.add("seen")})();</script>
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="#overview" aria-label="GIST 홍보 허브 첫 화면"><span class="mk" aria-hidden="true"></span><b>GIST 홍보 허브</b><small>PR HUB</small></a>
+    <nav class="tabs" id="tabs" aria-label="화면">
+      <a href="#overview">개요</a>
+      <a href="#perf">보도성과</a>
+      <a href="#dept">학과·연구자<span class="new">NEW</span></a>
+      <a href="#report">월간 보고</a>
+      <a href="#archive">아카이브</a>
+      <a href="#ask">AI에게 묻기<span class="new">NEW</span></a>
+      <a href="#plan">기획 도우미<span class="new">NEW</span></a>
+    </nav>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="밝은·어두운 화면 바꾸기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="hero" aria-labelledby="heroTitle"><div class="hero-card">
+    <header class="mast">
+      <span><b>GIST 홍보 연감</b> <span class="hide-s">· 광주과학기술원 홍보 기록 </span><span class="yr" id="heroYears">–</span></span>
+      <div class="chip-basis" id="basisChip">데이터 불러오는 중</div>
+    </header>
+    <div class="grid">
+      <div>
+        <div class="eyebrow" id="heroEyebrow">Annual PR Review · 홈페이지·유튜브·블로그·네이버 뉴스 통합</div>
+        <h1 id="heroTitle">연구와 사람의 이야기,<br>한 권의 기록으로</h1>
+        <div class="bignum"><span class="n" id="heroNum">–</span><span class="u">건의 홍보 기록</span></div>
+        <p class="lead">홈페이지 보도자료·언론보도, 유튜브, 네이버 블로그에 올린 모든 홍보를 한곳에서 찾고, 언론에 얼마나 실렸는지와 어느 학과·연구자의 이야기였는지까지 봅니다.</p>
+        <div class="sharebar" id="heroBar" aria-hidden="true"></div>
+        <div class="legend" id="heroLegend"></div>
+      </div>
+      <figure class="hero-photos">
+        <div class="mosaic" id="heroMosaic" aria-hidden="true"></div>
+        <figcaption><span>최근 연구성과·행사·인물 사진</span><span>출처: GIST 홈페이지 게시판</span></figcaption>
+      </figure>
+    </div>
+    <aside class="facts" aria-label="올해 한눈에"><h2 id="factsTitle">올해 한눈에</h2><dl id="facts"></dl></aside>
+  </div></section>
+
+  <button type="button" class="ftoggle" id="ftoggle" aria-expanded="false" aria-controls="filters"><span>검색·기간·학과</span><b id="ftSum">전체</b></button>
+  <form class="filters" id="filters" role="search" aria-label="모든 화면에 걸리는 검색·기간·학과">
+    <div class="f q">
+      <label for="fq">검색 <span style="font-weight:500">(제목·요약·학과·교수 · 초성 ㄱㄴㄷ · -빼기)</span></label>
+      <input id="fq" type="search" placeholder="예: 수소, 이차전지, 환경·에너지, ㄹㅌ" autocomplete="off">
+    </div>
+    <div class="f">
+      <label for="fy1">기간</label>
+      <div class="yrs"><select id="fy1" aria-label="시작 연도"></select><span aria-hidden="true">–</span><select id="fy2" aria-label="끝 연도"></select></div>
+    </div>
+    <div class="f">
+      <label for="fdept">학과</label>
+      <select id="fdept"><option value="">전체 학과</option></select>
+    </div>
+    <button class="btn" type="button" id="freset">초기화</button>
+    <div class="quick" id="quick">
+      <button type="button" class="pill" data-q="all">전체 기간</button>
+      <button type="button" class="pill" data-q="y0">올해</button>
+      <button type="button" class="pill" data-q="y1">작년</button>
+      <button type="button" class="pill" data-q="y3">최근 3년</button>
+      <button type="button" class="pill" data-q="y5">최근 5년</button>
+    </div>
+  </form>
+  <p class="activef" id="activef"></p>
+
+  <main id="main">
+    <!-- 개요 -->
+    <section class="view" id="v-overview" aria-label="개요">
+      <div class="sec">
+        <div class="k">새로 올라온 것</div><h2 id="ovLatestTitle">최근 홍보</h2>
+        <p class="d">검색·기간·학과 조건 안에서 가장 최근 것부터 보여 줍니다. 누르면 상세·근거가 열립니다.</p>
+        <div class="latest" id="ovLatest"></div>
+      </div>
+      <div class="sec">
+        <div class="k">지금</div><h2 id="ovNowTitle">–</h2>
+        <p class="d">필터가 걸려 있으면 그 범위의 수치입니다. 보도자료는 홈페이지 GIST Excellence·Events·People 세 게시판을 합친 것입니다.</p>
+        <div class="cards c5" id="ovKpis"></div>
+      </div>
+      <div class="sec">
+        <div class="k">반응</div><h2 id="ovReactTitle">–</h2>
+        <p class="d">공개된 지표만 모았습니다. 홈페이지 게시판·유튜브는 누적 조회수, 블로그는 조회수가 비공개라 공감·댓글 수입니다. 누적값이라 오래된 글일수록 크니 같은 기간 글끼리 비교하세요.</p>
+        <div class="cards" id="ovReactKpis"></div>
+        <div class="g3" style="margin-top:12px" id="ovRanks"></div>
+      </div>
+      <div class="sec">
+        <div class="k">발행 흐름</div><h2 id="ovFlowTitle">–</h2>
+        <p class="d">채널 구성과 연도·월별 흐름입니다. 막대를 누르면 그 연도로 기간이 좁혀집니다.</p>
+        <div class="panel"><h3>채널 구성</h3><div class="sub" id="ovMixSub"></div><div class="sharebar" id="ovMix" style="margin:8px 0"></div><div class="legend" id="ovMixLegend"></div></div>
+        <div class="g2" style="margin-top:12px">
+          <div class="panel"><h3>연도별 발행량</h3><div class="sub">채널별로 쌓은 막대 · 숫자는 최다 연도</div><div class="chart" id="chYear"></div></div>
+          <div class="panel"><h3>월별 히트맵</h3><div class="sub">연 × 월 발행 건수 · 진할수록 많음</div><div class="chart" id="chHeat"></div></div>
+        </div>
+        <div class="panel" style="margin-top:12px"><h3>최근 12개월 추이</h3><div class="sub">다 끝난 달만 보여 줍니다(진행 중인 달 제외) · 빈 달은 0 · 점에 올리면 그달 숫자</div><div class="chart" id="chTrend" style="height:280px"></div></div>
+      </div>
+      <div class="sec">
+        <div class="k">키워드</div><h2 id="ovWordTitle">–</h2>
+        <p class="d">기관명·일반 연결어를 뺀 제목 단어 빈도 상위 20개입니다. <span class="tag ok">상승</span>은 최근 12개월 비중이 그 전 3년보다 두 배 넘게 커진 말입니다.</p>
+        <div class="words" id="ovWords"></div>
+      </div>
+    </section>
+
+    <!-- 보도성과 -->
+    <section class="view" id="v-perf" aria-label="보도성과">
+      <div class="sec">
+        <div class="k">보도성과</div><h2 id="pfTitle">–</h2>
+        <p class="d" id="pfDesc"></p>
+        <div class="cards" id="pfKpis"></div>
+        <div class="g2" style="margin-top:12px">
+          <div class="panel"><h3>연도별 보도 매체 수</h3><div class="sub">보도자료 1건당 실린 매체 수의 중앙값(배포 30일 경과 기준)</div><div class="chart" id="chPfYear"></div></div>
+          <div class="panel"><h3>자주 실어 준 매체 Top 15</h3><div class="sub">보도자료를 기사화한 횟수</div><div class="chart" id="chPfMedia" style="height:400px"></div></div>
+        </div>
+      </div>
+      <div class="sec">
+        <div class="k">어떤 보도자료가 많이 실렸나</div><h2 id="pfDimTitle">–</h2>
+        <p class="d">분류별 평균 보도 매체 수입니다. 함께 나타난 경향이며 원인을 뜻하지는 않습니다. 흐린 막대는 표본 5건 미만입니다.</p>
+        <div class="toolbar no-print"><div class="left"><div class="seg" id="pfAxis" role="group" aria-label="분류 기준">
+          <button type="button" data-ax="type" aria-pressed="true">보도 유형</button>
+          <button type="button" data-ax="college" aria-pressed="false">단과대학</button>
+          <button type="button" data-ax="dept" aria-pressed="false">학과</button>
+          <button type="button" data-ax="photo" aria-pressed="false">사진 첨부</button>
+          <button type="button" data-ax="wday" aria-pressed="false">배포 요일</button>
+        </div></div></div>
+        <div class="panel"><div class="chart" id="chPfDim" style="height:360px"></div><div class="note" id="pfDimNote"></div></div>
+        <div class="panel" style="margin-top:12px"><h3>많이 기사화된 학과·연구소</h3><div class="sub">면적 = 실린 기사 수 합계, 색 = 보도자료 1건당 평균 매체 수(진할수록 많음) · 학과를 찾은 보도자료만</div><div class="chart" id="chPfTree" style="height:380px"></div></div>
+      </div>
+      <div class="sec">
+        <div class="k">보도자료별</div><h2>보도자료별 성과</h2>
+        <p class="d">머리글을 누르면 정렬됩니다. 매체 수 막대는 이 목록에서 가장 많이 실린 보도 대비 길이입니다.</p>
+        <div class="toolbar no-print"><div class="left"><label class="pill" style="display:inline-flex;gap:6px;align-items:center"><input type="checkbox" id="pfOpen"> 집계 중(배포 30일 이내)만</label></div><div class="right"><button class="btn" type="button" id="pfCsv">표 내려받기(CSV)</button></div></div>
+        <div class="tablewrap"><table class="t" id="pfTable"></table></div>
+        <div class="more"><button class="btn" type="button" id="pfMore" hidden>더 보기</button></div>
+      </div>
+      <div class="sec">
+        <div class="k">대외홍보팀이 고른 언론보도</div><h2 id="mdTitle">–</h2>
+        <p class="d">홈페이지 「In the Media」 게시판에 대외홍보팀이 직접 올린 기사입니다. 자동 수집과 달리 사람이 고른 주요 보도라 지면·방송 기사도 들어 있습니다.</p>
+        <div class="g2">
+          <div class="panel"><h3>최근 언론보도</h3><div class="sub">필터 반영 · 최신순 12건</div><ul class="rank" id="mdList"></ul></div>
+          <div class="panel"><h3>매체별 게재 수</h3><div class="sub">필터 반영 · 상위 12곳</div><div class="chart" id="chMd" style="height:380px"></div></div>
+        </div>
+      </div>
+      <details class="exp"><summary>집계 기준 · 한계</summary><ul id="pfRules"></ul></details>
+    </section>
+
+    <!-- 학과·연구자 -->
+    <section class="view" id="v-dept" aria-label="학과·연구자">
+      <div class="sec">
+        <div class="k">학과·연구자</div><h2 id="dpTitle">–</h2>
+        <p class="d">보도자료 첫 문단의 "○○학과 ○○○ 교수"를 읽어 학과·연구자를 붙였습니다. 학과 없이 교수 이름만 나온 건은 같은 이름이 늘 붙던 학과로 추정했습니다(<span id="dpInf">-</span>건, 상세 화면에 표시). 옛 학과 이름(예: 지구·환경공학부, 신소재공학부)은 지금 학과로 묶었습니다. 기관평가·학과 실적 보고의 근거 목록으로 내려받을 수 있습니다.</p>
+        <div class="cards" id="dpColleges"></div>
+      </div>
+      <div class="sec">
+        <div class="k">학과별</div><h2 id="dpDeptTitle">–</h2>
+        <div class="g2">
+          <div class="panel"><h3>학과별 보도자료 수</h3><div class="sub">유형별로 쌓은 막대 · 막대를 누르면 그 학과로 좁혀집니다</div><div class="chart" id="chDept" style="height:520px"></div></div>
+          <div class="panel"><h3 id="dpPickTitle">학과를 고르면 자세히 보입니다</h3><div class="sub" id="dpPickSub">위 필터의 학과나 왼쪽 막대를 눌러 보세요.</div><div class="chart" id="chDeptYear" style="height:220px"></div><ul class="rank" id="dpProfs"></ul><h3 id="dpTopH" style="margin-top:18px" hidden>많이 실린 보도 5</h3><ul class="rank" id="dpTop"></ul></div>
+        </div>
+      </div>
+      <div class="sec">
+        <div class="k">연구자</div><h2 id="dpProfTitle">–</h2>
+        <p class="d">보도자료에 이름이 나온 횟수 상위 20명입니다. 같은 이름의 다른 사람이 섞일 수 있어 학과를 함께 적었습니다.</p>
+        <div class="tablewrap"><table class="t" id="dpProfTable"></table></div>
+        <div class="toolbar no-print" style="margin-top:12px"><div class="left"></div><div class="right"><button class="btn" type="button" id="dpCsv">학과 실적 목록 내려받기(CSV)</button></div></div>
+      </div>
+      <div class="sec">
+        <div class="k">홍보 휴면 레이더</div><h2 id="dzTitle">–</h2>
+        <p class="d">보도자료에 3번 이상 나왔고 최근 6년 안에 보도된 적이 있지만, 최근 18개월 동안은 보도가 없는 연구자입니다. 새 성과를 여쭤볼 분을 고를 때 씁니다. 재직·연구년 여부는 이 데이터에 없으니 확인이 필요합니다.</p>
+        <div class="tablewrap"><table class="t" id="dzTable"></table></div>
+        <div class="toolbar no-print" style="margin-top:12px"><div class="left"></div><div class="right"><button class="btn" type="button" id="dzCsv">명단 내려받기(CSV)</button></div></div>
+      </div>
+    </section>
+
+    <!-- 월간 보고 -->
+    <section class="view" id="v-report" aria-label="월간 보고">
+      <div class="sec">
+        <div class="k">월간 보고</div><h2>월간 홍보 보고서</h2>
+        <p class="d">통계·Good·Bad·시사점·개선점을 숫자에서 규칙으로 뽑은 자동 작성본입니다. 같은 데이터면 같은 문장이 나오고, 문장마다 근거 숫자가 붙습니다. 대외 사용 전 담당자 검토가 필요합니다.</p>
+        <div class="toolbar no-print">
+          <div class="left"><div class="seg" id="rpMode" role="group" aria-label="보고 단위"><button type="button" data-m="month" aria-pressed="true">월간</button><button type="button" data-m="year" aria-pressed="false">연간</button></div><select class="small" id="rpPick" aria-label="보고 기간"></select></div>
+          <div class="right"><button class="btn" type="button" id="rpCard" title="메일·회의 자료에 넣는 한 장 요약 이미지">한 장 카드(PNG)</button><button class="btn" type="button" id="rpTxt" title="한글·메일에 붙여 넣기 좋은 개조식 글">한글용 글(.txt)</button><button class="btn" type="button" id="rpSave">보고서 내려받기(HTML)</button></div>
+        </div>
+        <article class="report" id="rpBody"></article>
+      </div>
+      <div class="sec">
+        <div class="k">주간 보고 문안</div><h2 id="wkTitle">처장회의·주간보고에 붙일 개조식 문안</h2>
+        <p class="d">한 주(월~일)를 고르면 그 주의 보도자료·언론보도·유튜브·블로그를 개조식으로 정리합니다. 위 학과 필터를 걸면 그 학과 것만 모읍니다.</p>
+        <div class="toolbar no-print"><div class="left"><select class="small" id="wkPick" aria-label="주 선택"></select></div><div class="right"><button class="btn" type="button" id="wkTxt">문안 내려받기(.txt)</button></div></div>
+        <pre class="wk" id="wkOut"></pre>
+      </div>
+      <div class="sec">
+        <div class="k">평가 실적표</div><h2 id="evTitle">두 해를 고르면 기관평가용 비교표가 나옵니다</h2>
+        <p class="d">공개 기록에서 계산할 수 있는 항목만 넣었습니다. 실린 매체 중앙값은 배포 30일이 지난 보도자료 기준이고, 조회수는 기준일 누적값입니다. 위 학과 필터가 적용됩니다.</p>
+        <div class="toolbar no-print"><div class="left"><select class="small" id="evA" aria-label="비교 연도 1"></select><span style="color:var(--mute)">대</span><select class="small" id="evB" aria-label="비교 연도 2"></select></div><div class="right"><button class="btn" type="button" id="evCsv">실적표 내려받기(CSV)</button></div></div>
+        <div class="tablewrap"><table class="t" id="evTable"></table></div>
+      </div>
+    </section>
+
+    <!-- 아카이브 -->
+    <section class="view" id="v-archive" aria-label="아카이브">
+      <div class="sec">
+        <div class="k">아카이브</div><h2 id="arTitle">발행한 모든 콘텐츠</h2>
+        <p class="d">위 검색·기간·학과가 그대로 적용됩니다. 제목을 누르면 원문이 새 창으로 열립니다.</p>
+        <div class="toolbar">
+          <div class="left" id="arChips"></div>
+        </div>
+        <div class="quick" id="arF" role="group" aria-label="성과로 거르기" style="margin:-4px 0 12px">
+          <button type="button" class="pill" data-f="all">전체</button>
+          <button type="button" class="pill" data-f="hi">매체 10곳 이상</button>
+          <button type="button" class="pill" data-f="zero">기사 못 찾음</button>
+          <button type="button" class="pill" data-f="rb">블로그·유튜브로 재가공</button>
+          <button type="button" class="pill" data-f="ph">사진 3장 이상</button>
+          <button type="button" class="pill" data-f="top">조회 상위 10%</button>
+        </div>
+        <div class="toolbar" style="margin-top:0">
+          <div class="left"></div>
+          <div class="right">
+            <select class="small" id="arSort" aria-label="정렬"><option value="new">최신순</option><option value="old">오래된순</option><option value="view">조회·반응순</option><option value="media">보도 매체순</option></select>
+            <div class="seg" role="group" aria-label="보기 방식"><button type="button" id="arList" aria-pressed="true">목록</button><button type="button" id="arTile" aria-pressed="false">카드</button></div>
+            <button class="btn" type="button" id="arCsv">결과 내려받기(CSV)</button>
+          </div>
+        </div>
+        <p class="note" id="arCount" style="margin:0 0 10px"></p>
+        <div id="arOut"></div>
+        <div class="more"><button class="btn" type="button" id="arMore" hidden>더 보기</button></div>
+      </div>
+    </section>
+
+    <!-- AI 묻기 -->
+    <section class="view" id="v-ask" aria-label="AI에게 묻기">
+      <div class="sec">
+        <div class="k">AI에게 묻기</div><h2>홍보 기록에게 물어보세요</h2>
+        <p class="d">질문과 관련된 기록을 이 허브에서 먼저 골라 Claude에게 건네고, 답에는 근거 기록 번호가 붙습니다. 허브에 없는 내용은 지어내지 않고 "기록에 없음"이라고 답하도록 했습니다.</p>
+        <div class="ask">
+          <div class="askbox">
+            <label for="askQ" class="skip">질문</label>
+            <textarea id="askQ" placeholder="예: 올해 이차전지 관련 홍보를 채널별로 정리해 줘"></textarea>
+            <div class="act"><span class="status" id="askStatus">위 필터(기간·학과)도 함께 반영됩니다.</span><div style="display:flex;gap:6px"><button class="btn" type="button" id="askStop" hidden>멈추기</button><button class="btn primary" type="button" id="askGo">물어보기</button></div></div>
+            <div class="examples" id="askEx"></div>
+            <div class="answer" id="askOut" aria-live="polite"></div>
+          </div>
+          <aside class="panel"><h3>근거로 건넨 기록</h3><div class="sub" id="askSrcSub">질문하면 여기에 채워집니다.</div><ul class="srcs" id="askSrcs"></ul></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 기획 도우미 -->
+    <section class="view" id="v-plan" aria-label="기획 도우미">
+      <div class="sec">
+        <div class="k">배포 전 점검</div><h2 id="ckTitleH">보도자료 제목을 넣으면, 지난 기록으로 미리 봅니다</h2>
+        <p class="d">비슷한 과거 보도가 몇 곳에 실렸는지, 어느 요일에 냈을 때 많이 실렸는지, 기자들이 제목을 어떻게 바꿔 썼는지를 실제 기록에서 찾아 보여 줍니다. 예측이 아니라 지난 기록입니다.</p>
+        <div class="ck-box"><input id="ckTitle" type="text" placeholder="예: GIST, 리튬만 골라내는 분리막 개발… 염수에서 99% 회수" autocomplete="off" aria-label="보도자료 제목"><button class="btn primary" type="button" id="ckAi">Claude에게 제목 3안 받기</button></div>
+        <div class="g3" id="ckOut" style="margin-top:14px"></div>
+        <div class="panel" id="ckAiOut" hidden style="margin-top:12px"></div>
+      </div>
+      <div class="sec">
+        <div class="k">주제별 매체 지도</div><h2 id="tpTitle">–</h2>
+        <p class="d">주제를 고르면, 그 주제 보도를 실어 준 매체를 '늘 실어 주는 곳'과 '이 주제에 특히 강한 곳'으로 나눠 보여 줍니다. 특화도 = (그 주제 보도 중 실은 비율) ÷ (전체 보도 중 실은 비율).</p>
+        <div class="quick" id="tpChips" style="margin:0 0 12px"></div>
+        <div class="g2"><div class="panel"><h3>늘 실어 주는 곳</h3><div class="sub">이 주제 보도의 절반 이상을 실어 준 매체</div><ul class="rank" id="tpCore"></ul></div>
+        <div class="panel"><h3>이 주제에 특히 강한 곳</h3><div class="sub">특화도 1.8배 이상 · 3건 이상</div><ul class="rank" id="tpSpec"></ul></div></div>
+        <div class="toolbar no-print" style="margin-top:12px"><div class="left"></div><div class="right"><button class="btn" type="button" id="tpCsv">매체 목록 내려받기(CSV)</button></div></div>
+      </div>
+      <div class="sec">
+        <div class="k">채널 점검</div><h2 id="plGapTitle">–</h2>
+        <p class="d">채널마다 마지막으로 올린 날과 최근 90일 발행 수입니다. 평소보다 오래 비어 있으면 표시됩니다(평소 = 최근 1년 발행 간격의 중앙값).</p>
+        <div class="cards" id="plGaps"></div>
+      </div>
+      <div class="sec">
+        <div class="k">원소스 멀티유즈</div><h2 id="plOsmuTitle">–</h2>
+        <p class="d">연구성과 보도자료가 60일 안에 블로그나 유튜브로 다시 소개됐는지 제목 낱말이 겹치는 정도로 찾았습니다. 아직 다시 쓰지 않은 최근 보도 중 매체에 많이 실린 것부터 블로그·쇼츠 후보로 올립니다.</p>
+        <div class="g2">
+          <div class="panel"><h3>연도별 재가공 비율</h3><div class="sub">연구성과 보도자료 중 블로그·유튜브로 이어진 비율</div><div class="chart" id="chOsmu" style="height:280px"></div></div>
+          <div class="panel"><h3>다시 쓸 후보</h3><div class="sub">최근 120일 연구성과 · 블로그·유튜브 미게시 · 보도 매체 많은 순</div><ul class="rank" id="plCand"></ul></div>
+        </div>
+      </div>
+      <div class="sec">
+        <div class="k">작년 이맘때</div><h2 id="plAgoTitle">–</h2>
+        <p class="d">오늘 기준 앞뒤 3주 안에 지난 3년 동안 무엇을 했는지 모았습니다. 해마다 돌아오는 행사·기념일 홍보를 미리 챙길 때 씁니다.</p>
+        <div class="g3" id="plAgo"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:12.5px">
+    <b style="color:var(--ink)">광주과학기술원 대외협력처 · 공과대학 교학팀 시안</b><br>
+    <span id="footSrc">홈페이지 게시판·유튜브·네이버 블로그의 공개 정보와 네이버 뉴스 검색을 모아 만든 시안입니다.</span><br>
+    <span id="footLatest"></span>
+  </footer>
+</div>
+
+<script>
+"use strict";
+/* ───────────── 기본 도구 ───────────── */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:(/^http:\/\//.test(u||"")?u.replace(/^http:/,"https:"):"");
+const fmt=n=>n==null||isNaN(n)?"-":Number(n).toLocaleString("ko-KR");
+const fmtK=n=>{if(n==null||isNaN(n))return"-";if(n>=1e8)return(n/1e8).toFixed(1)+"억";if(n>=1e4)return n>=1e5?fmt(Math.round(n/1e4))+"만":(n/1e4).toFixed(1)+"만";return fmt(n)};
+const median=a=>{const s=a.filter(x=>x!=null&&!isNaN(x)).sort((x,y)=>x-y);if(!s.length)return null;const m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+const mean=a=>{const s=a.filter(x=>x!=null&&!isNaN(x));return s.length?s.reduce((x,y)=>x+y,0)/s.length:null};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const store={get(k,d){try{const v=localStorage.getItem("gisthub:"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("gisthub:"+k,JSON.stringify(v))}catch(e){}}};
+
+/* 채널 정의 */
+const CH={R:{n:"연구성과",g:"보도자료"},E:{n:"행사·소식",g:"보도자료"},P:{n:"인물·수상",g:"보도자료"},M:{n:"언론보도",g:"언론"},Y:{n:"유튜브",g:"SNS"},B:{n:"블로그",g:"SNS"},G:{n:"갤러리·영상",g:"홈페이지"}};
+const CHS=Object.keys(CH);
+const PRESS=["R","E","P"];
+const chColor=c=>css("--c-"+c);
+
+/* 초성 */
+const CHO="ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ";
+const toCho=s=>{let o="";for(const ch of s){const c=ch.charCodeAt(0)-44032;o+=c>=0&&c<11172?CHO[Math.floor(c/588)]:ch}return o};
+const isChoQ=w=>/^[ㄱ-ㅎ]+$/.test(w);
+
+/* ───────────── 상태 ───────────── */
+let DATA=null, ITEMS=[], NOW=new Date(), YEARS=[];
+const state={q:"",y1:null,y2:null,dept:"",arCh:new Set(store.get("arCh",CHS)),arSort:store.get("arSort","new"),arView:store.get("arView","list"),arN:40,pfN:30,pfAxis:"type",pfSort:{k:"d",dir:-1},rpMode:"month",rpPick:null};
+
+/* ───────────── 데이터 불러오기 ───────────── */
+async function load(){
+  try{
+    const r=await fetch("data.json",{cache:"no-store"});
+    DATA=await r.json();
+  }catch(e){
+    $("#basisChip").textContent="데이터를 불러오지 못했습니다. 새로고침해 보세요.";return;
+  }
+  NOW=new Date(DATA.meta.basis+"T12:00:00");
+  ITEMS=DATA.items.map((it,i)=>{
+    const dt=it.d?new Date(it.d+"T12:00:00"):null;
+    const hay=(it.t+" "+(it.s||"")+" "+(it.dp||"")+" "+(it.pf||[]).join(" ")+" "+(it.o||"")).toLowerCase();
+    return Object.assign(it,{i,dt,y:dt?dt.getFullYear():null,ym:it.d?it.d.slice(0,7):"",hay,cho:toCho(it.t+" "+(it.dp||"")+" "+(it.pf||[]).join(" "))});
+  });
+  {const e=$("#dpInf");if(e)e.textContent=fmt(DATA.meta.dpInferred||0)}
+  YEARS=[...new Set(ITEMS.map(x=>x.y).filter(Boolean))].sort();
+  initFilters();
+  if(window.__SITE){const a=$('#tabs a[href="#ask"]');if(a)a.remove();const b=$("#ckAi");if(b)b.remove();if(location.hash==="#ask")location.hash="#overview"}
+  $("#ftoggle").addEventListener("click",e=>{const b=e.currentTarget;b.setAttribute("aria-expanded",String(b.getAttribute("aria-expanded")!=="true"))});
+  renderHero();
+  route();
+  heroIntro();armReveal();
+}
+
+/* ───────────── 필터 ───────────── */
+function initFilters(){
+  const y1=$("#fy1"),y2=$("#fy2");
+  YEARS.forEach(y=>{y1.add(new Option(y+"년",y));y2.add(new Option(y+"년",y))});
+  state.y1=YEARS[0];state.y2=YEARS[YEARS.length-1];
+  y1.value=state.y1;y2.value=state.y2;
+  const sel=$("#fdept"),byCo={};
+  (DATA.depts||[]).forEach(d=>{(byCo[d.co]=byCo[d.co]||[]).push(d.n)});
+  Object.entries(byCo).forEach(([co,ds])=>{const g=document.createElement("optgroup");g.label=co;ds.forEach(n=>g.appendChild(new Option(n,n)));sel.appendChild(g)});
+  let t;
+  $("#fq").addEventListener("input",e=>{clearTimeout(t);t=setTimeout(()=>{state.q=e.target.value.trim();state.arN=40;state.pfN=30;rerender()},220)});
+  y1.addEventListener("change",()=>{state.y1=+y1.value;if(state.y1>state.y2){state.y2=state.y1;y2.value=state.y2}markQuick();rerender()});
+  y2.addEventListener("change",()=>{state.y2=+y2.value;if(state.y2<state.y1){state.y1=state.y2;y1.value=state.y1}markQuick();rerender()});
+  sel.addEventListener("change",()=>{state.dept=sel.value;rerender()});
+  $("#freset").addEventListener("click",()=>{state.q="";$("#fq").value="";setYears(YEARS[0],YEARS[YEARS.length-1]);state.dept="";sel.value="";rerender()});
+  $("#filters").addEventListener("submit",e=>e.preventDefault());
+  $$("#quick .pill").forEach(b=>b.addEventListener("click",()=>{
+    const cy=NOW.getFullYear(),k=b.dataset.q;
+    if(k==="all")setYears(YEARS[0],YEARS[YEARS.length-1]);
+    if(k==="y0")setYears(cy,cy);if(k==="y1")setYears(cy-1,cy-1);
+    if(k==="y3")setYears(cy-2,cy);if(k==="y5")setYears(cy-4,cy);
+    rerender();
+  }));
+  markQuick();
+}
+function setYears(a,b){state.y1=Math.max(a,YEARS[0]);state.y2=Math.min(b,YEARS[YEARS.length-1]);$("#fy1").value=state.y1;$("#fy2").value=state.y2;markQuick()}
+function markQuick(){
+  const cy=NOW.getFullYear(),Y0=YEARS[0],YL=YEARS[YEARS.length-1];
+  const map={all:[Y0,YL],y0:[cy,cy],y1:[cy-1,cy-1],y3:[cy-2,cy],y5:[cy-4,cy]};
+  $$("#quick .pill").forEach(b=>{const [a,c]=map[b.dataset.q];b.setAttribute("aria-pressed",String(Math.max(a,Y0)===state.y1&&Math.min(c,YL)===state.y2))});
+}
+function parseQuery(q){
+  const terms=[],neg=[],phr=[];
+  (q.match(/"[^"]+"|\S+/g)||[]).forEach(w=>{
+    if(w.startsWith('"')&&w.endsWith('"')&&w.length>2)phr.push(w.slice(1,-1).toLowerCase());else if(w.startsWith('"'))terms.push(w.slice(1).toLowerCase());
+    else if(w.startsWith("-")&&w.length>1)neg.push(w.slice(1).toLowerCase());
+    else terms.push(w.toLowerCase());
+  });
+  return {terms,neg,phr};
+}
+function matchQ(it,P){
+  for(const n of P.neg)if(it.hay.includes(n))return false;
+  for(const p of P.phr)if(!it.hay.includes(p))return false;
+  for(const t of P.terms){if(isChoQ(t)){if(!it.cho.includes(t))return false}else if(!it.hay.includes(t))return false}
+  return true;
+}
+function filtered(opts={}){
+  const P=parseQuery(state.q);
+  return ITEMS.filter(it=>{
+    if(it.y&&(it.y<state.y1||it.y>state.y2))return false;
+    if(!opts.noDept&&state.dept&&it.dp!==state.dept)return false;
+    if(opts.ch&&!opts.ch.includes(it.c))return false;
+    return matchQ(it,P);
+  });
+}
+function hiTerms(){const P=parseQuery(state.q);return P.terms.filter(t=>!isChoQ(t)).concat(P.phr).filter(Boolean)}
+function hi(text){
+  let s=esc(text);const ts=hiTerms();if(!ts.length)return s;
+  ts.sort((a,b)=>b.length-a.length).forEach(t=>{const re=new RegExp(esc(t).replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");s=s.replace(re,m=>"<mark>"+m+"</mark>")});
+  return s;
+}
+function activeText(){
+  const parts=[];
+  if(state.q)parts.push("검색 <b>"+esc(state.q)+"</b>");
+  if(state.y1!==YEARS[0]||state.y2!==YEARS[YEARS.length-1])parts.push("기간 <b>"+state.y1+(state.y1!==state.y2?"–"+state.y2:"")+"년</b>");
+  if(state.dept)parts.push("학과 <b>"+esc(state.dept)+"</b>");
+  $("#activef").innerHTML=parts.length?"적용 중: "+parts.join(" · ")+" — 개요·보도성과·학과·아카이브·AI 화면에 적용됩니다(월간 보고는 학과만, 첫 화면 요약·기획 도우미는 전체 기준).":"";
+}
+
+/* ───────────── 히어로 ───────────── */
+function renderHero(){
+  const m=DATA.meta,cnt={};ITEMS.forEach(x=>cnt[x.c]=(cnt[x.c]||0)+1);
+  $("#heroYears").textContent=YEARS[0]+"–"+YEARS[YEARS.length-1];
+  countUp($("#heroNum"),ITEMS.length);
+  $("#heroBar").innerHTML=CHS.filter(c=>cnt[c]).map(c=>`<span style="flex:${cnt[c]};background:${chColor(c)}" title="${CH[c].n} ${fmt(cnt[c])}건"></span>`).join("");
+  $("#heroLegend").innerHTML=CHS.filter(c=>cnt[c]).map(c=>`<span><i style="background:${chColor(c)}"></i>${CH[c].n}<b>${fmt(cnt[c])}</b></span>`).join("");
+  $("#basisChip").textContent="기준일 "+m.basis+" · "+(m.refresh||"주간 갱신");
+  {const pics=ITEMS.filter(x=>x.ts&&(x.c==="R"||x.c==="G"||x.c==="E")).slice(0,20);$("#heroMosaic").innerHTML=pics.map(x=>`<i style="${thumbHD(x)}"></i>`).join("")}
+  const cy=NOW.getFullYear(),thisY=ITEMS.filter(x=>x.y===cy);
+  const pr=thisY.filter(x=>PRESS.includes(x.c)),withN=pr.filter(x=>x.np!=null);
+  const md=m.basis.slice(5),lastY=ITEMS.filter(x=>x.y===cy-1&&x.d.slice(5)<=md);
+  const lpr=lastY.filter(x=>PRESS.includes(x.c)),lwithN=lpr.filter(x=>x.np!=null);
+  const cutD=new Date(NOW);cutD.setDate(cutD.getDate()-30);const cutMD=String(cutD.getMonth()+1).padStart(2,"0")+"-"+String(cutD.getDate()).padStart(2,"0");
+  $("#factsTitle").innerHTML=`${cy}년 한눈에 <span style="font-weight:500">· 오른쪽은 작년 같은 기간(1.1.~${+md.slice(0,2)}.${+md.slice(3)}.) 대비</span>`;
+  const sumN=a=>a.reduce((s,b)=>s+(b.np||0),0);
+  const dlt=(a,b,ok=true)=>{if(!ok||b==null)return `<span class="dl0">-</span>`;const d=a-b;return d===0?`<span class="dl0">같음</span>`:`<span class="${d>0?"up":"down"}">${d>0?"▲":"▼"}${fmt(Math.abs(d))}</span>`};
+  const rows=[
+    ["보도자료",pr.length,"건",lpr.length],
+    ["실린 기사(배포 30일 지난 건)",withN.length?sumN(withN.filter(settled)):null,"건",lwithN.length?sumN(lwithN.filter(x=>x.d.slice(5)<=cutMD)):null],
+    ["언론보도 게시(대외홍보팀)",thisY.filter(x=>x.c==="M").length,"건",lastY.filter(x=>x.c==="M").length],
+    ["유튜브 영상",thisY.filter(x=>x.c==="Y").length,"편",lastY.filter(x=>x.c==="Y").length],
+    ["블로그 글",thisY.filter(x=>x.c==="B").length,"건",lastY.filter(x=>x.c==="B").length]
+  ];
+  const best=[...withN].sort((a,b)=>b.np-a.np)[0];
+  $("#facts").innerHTML=rows.map(([a,v,u,l])=>`<dt>${a}</dt><dd>${v==null?"-":fmt(v)+u}</dd><dd class="dlc">${dlt(v,l,v!=null)}</dd>`).join("")+
+    `<dt>가장 많이 실린 보도</dt><dd>${best?best.np+"곳":"-"}</dd><dd class="dlc">${best?`<button type="button" class="openbtn" data-open="${best.i}">보기</button>`:""}</dd>`;
+  const latest={};ITEMS.forEach(x=>{if(x.d&&(!latest[x.c]||x.d>latest[x.c]))latest[x.c]=x.d});
+  $("#footLatest").textContent="채널별 최신 게시물 — "+CHS.filter(c=>latest[c]).map(c=>CH[c].n+" "+latest[c]).join(" · ");
+  if(m.sourceNote)$("#footSrc").textContent=m.sourceNote;
+}
+function countUp(el,to){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches){el.textContent=fmt(to);return}
+  const t0=performance.now(),d=900;el.textContent=fmt(to);
+  const step=t=>{const p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step);
+}
+
+/* ───────────── 라우팅 ───────────── */
+const VIEWS=["overview","perf","dept","report","archive","ask","plan"];
+let current="overview";
+function route(){
+  const h=(location.hash||"#overview").slice(1);
+  current=VIEWS.includes(h)?h:"overview";
+  $$(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+current));
+  $$("#tabs a").forEach(a=>a.setAttribute("aria-current",a.getAttribute("href")==="#"+current?"page":"false"));
+  document.body.dataset.view=current;
+  const act=$('#tabs a[aria-current="page"]');if(act&&act.scrollIntoView)act.scrollIntoView({block:"nearest",inline:"center"});
+  rerender();
+}
+window.addEventListener("hashchange",()=>{route();window.scrollTo({top:0,behavior:"smooth"})});
+function rerender(){
+  if(!DATA)return;activeText();ftSummary();
+  ({overview:renderOverview,perf:renderPerf,dept:renderDept,report:renderReport,archive:renderArchive,ask:renderAsk,plan:renderPlan})[current]();
+}
+
+/* ───────────── 차트 공통 ───────────── */
+const charts={};
+function chart(id,opt){
+  const el=document.getElementById(id);if(!el||!window.echarts)return null;
+  let c=charts[id];if(!c||c.isDisposed()){c=echarts.init(el,null,{renderer:"svg"});charts[id]=c}
+  const ink=css("--ink"),mute=css("--mute"),line=css("--line");
+  const base={textStyle:{fontFamily:css("--sans").replace(/"/g,""),color:ink},grid:{left:44,right:20,top:28,bottom:30,containLabel:false},
+    tooltip:{trigger:"axis",backgroundColor:css("--paper"),borderColor:line,textStyle:{color:ink,fontSize:12}},animationDuration:500};
+  c.setOption(Object.assign({},base,opt),true);
+  c.getOption();
+  return c;
+}
+const axisStyle=()=>({axisLine:{lineStyle:{color:css("--line")}},axisTick:{show:false},axisLabel:{color:css("--mute"),fontSize:11},splitLine:{lineStyle:{color:css("--line"),type:"solid"}}});
+window.addEventListener("resize",()=>Object.values(charts).forEach(c=>c&&!c.isDisposed()&&c.resize()));
+
+/* ───────────── 공통 조각 ───────────── */
+const kpi=(l,v,u,s,o={})=>`<div class="kpi${o.feature?" feature":""}"><div class="l">${l}</div><div class="v">${v}${u?`<small>${u}</small>`:""}</div>${s?`<div class="s">${s}</div>`:""}${o.spark?spark(o.spark):""}</div>`;
+function spark(arr){const w=90,h=28,mx=Math.max(1,...arr);const pts=arr.map((v,i)=>[i*(w/(arr.length-1)),h-2-(v/mx)*(h-6)]);const d="M"+pts.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join("L");const last=pts[pts.length-1];
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${d}L${w},${h}L0,${h}Z" fill="${css("--red")}" opacity=".12"/><path d="${d}" fill="none" stroke="${css("--red")}" stroke-width="1.6"/><circle cx="${last[0]}" cy="${last[1]}" r="2.6" fill="${css("--red")}"/></svg>`}
+const chTag=c=>`<span class="tag ch" style="background:${chColor(c)}">${CH[c].n}</span>`;
+function rankList(rows,empty){return rows.length?`<ul class="rank">${rows.map((r,i)=>`<li><span class="i">${i+1}</span><a href="${esc(safeUrl(r.u))}" target="_blank" rel="noopener">${esc(r.t)}</a><span class="m">${r.m}</span></li>`).join("")}</ul>`:`<div class="empty">${empty}</div>`}
+function monthsBack(n){const out=[];const d=new Date(NOW.getFullYear(),NOW.getMonth(),1);for(let i=n-1;i>=0;i--){const x=new Date(d.getFullYear(),d.getMonth()-i,1);out.push(x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0"))}return out}
+const reactOf=it=>it.c==="B"?((it.k||0)+(it.m||0)):(it.v??null);
+
+/* ───────────── 개요 ───────────── */
+function renderOverview(){
+  const f=filtered();renderLatest(f);
+  const mk=monthsBack(12),mc={};f.forEach(x=>mc[x.ym]=(mc[x.ym]||0)+1);
+  const series=mk.map(m=>mc[m]||0),cur=series[11];
+  const mon=NOW.getMonth()+1,day=NOW.getDate();
+  const pm=new Date(NOW.getFullYear(),NOW.getMonth()-1,1),pmYm=pm.getFullYear()+"-"+String(pm.getMonth()+1).padStart(2,"0");
+  const prev=f.filter(x=>x.ym===pmYm&&x.dt&&x.dt.getDate()<=day).length;
+  const mkC=monthsBack(13).slice(0,12),seriesC=mkC.map(m=>mc[m]||0);
+  $("#ovNowTitle").textContent=`${mon}월 ${day}일까지 ${fmt(cur)}건을 발행했습니다`;
+  const pr=f.filter(x=>PRESS.includes(x.c)),prN=pr.filter(x=>x.np!=null);
+  const views=f.filter(x=>x.c!=="B").reduce((a,b)=>a+(b.v||0),0);
+  const delta=cur-prev,dTxt=delta===0?`전월 같은 기간(1~${day}일)과 같음`:`<span class="${delta>0?"up":"down"}">${delta>0?"▲":"▼"} ${Math.abs(delta)}건</span> · 전월 1~${day}일 대비`;
+  $("#ovKpis").innerHTML=[
+    kpi(mon+"월 발행 (진행 중)",fmt(cur),"건",dTxt),
+    kpi("최근 12개월 발행",fmt(seriesC.reduce((a,b)=>a+b,0)),"건",mkC[0].slice(2).replace("-",".")+"~"+mkC[11].slice(2).replace("-",".")+" · 월 평균 "+(seriesC.reduce((a,b)=>a+b,0)/12).toFixed(1)+"건",{spark:seriesC}),
+    kpi("보도자료",fmt(pr.length),"건","연구성과 "+fmt(pr.filter(x=>x.c==="R").length)+" · 행사 "+fmt(pr.filter(x=>x.c==="E").length)+" · 인물 "+fmt(pr.filter(x=>x.c==="P").length)),
+    kpi("실린 기사",prN.length?fmt(prN.reduce((a,b)=>a+(b.np||0),0)):"-","건",prN.length?"보도자료 "+fmt(prN.length)+"건 대상 · "+(DATA.meta.perfFrom||"")+"~":"이 범위는 집계 전입니다"),
+    kpi("누적 조회",fmtK(views),"회","홈페이지 + 유튜브 · 누적값")
+  ].join("");
+  // 반응
+  const vPress=f.filter(x=>PRESS.includes(x.c)).reduce((a,b)=>a+(b.v||0),0),vY=f.filter(x=>x.c==="Y").reduce((a,b)=>a+(b.v||0),0),vG=f.filter(x=>x.c==="G").reduce((a,b)=>a+(b.v||0),0);
+  const tot=vPress+vY+vG,names={"홈페이지 보도자료":vPress,"유튜브":vY,"홈페이지 갤러리·영상":vG},top=Object.entries(names).sort((a,b)=>b[1]-a[1])[0];
+  $("#ovReactTitle").textContent=tot?`누적 조회는 ${top[0]}에서 가장 많이 나옵니다 (${Math.round(top[1]/tot*100)}%)`:"콘텐츠 반응";
+  const bl=f.filter(x=>x.c==="B");
+  const share=v=>tot?"전체 조회의 "+Math.round(v/tot*100)+"%":"";
+  $("#ovReactKpis").innerHTML=[
+    kpi("홈페이지 조회 · 보도자료",fmtK(vPress),"회",share(vPress)),
+    kpi("유튜브 조회",fmtK(vY),"회",share(vY)),
+    kpi("블로그 공감",fmt(bl.reduce((a,b)=>a+(b.k||0),0)),"개","조회수 비공개 — 공감 기준"),
+    kpi("블로그 댓글",fmt(bl.reduce((a,b)=>a+(b.m||0),0)),"개","글 "+fmt(bl.length)+"건")
+  ].join("");
+  const cut=new Date(NOW);cut.setDate(cut.getDate()-90);
+  const panel=(title,chs,metric,unit,emptyHint)=>{
+    const recent=f.filter(x=>chs.includes(x.c)&&x.dt&&x.dt>=cut);
+    const rows=recent.filter(x=>metric(x)!=null).sort((a,b)=>metric(b)-metric(a)).slice(0,5).map(x=>({u:x.u,t:x.t,m:fmtK(metric(x))+unit}));
+    return `<div class="panel"><h3>${title}</h3><div class="sub">최근 90일 · 상위 5</div>${rankList(rows,recent.length?`최근 90일 게시물 ${recent.length}건 — 지표는 다음 갱신 때 채워집니다.`:"최근 90일 게시물이 없습니다.")}</div>`;
+  };
+  $("#ovRanks").innerHTML=panel("보도자료 · 조회 상위",PRESS,x=>x.v,"회")+panel("유튜브 · 조회 상위",["Y"],x=>x.v,"회")+panel("블로그 · 공감 상위",["B"],x=>x.k,"개");
+  // 흐름
+  const cnt={};f.forEach(x=>cnt[x.c]=(cnt[x.c]||0)+1);
+  $("#ovMixSub").textContent=fmt(f.length)+"건";
+  $("#ovMix").innerHTML=CHS.filter(c=>cnt[c]).map(c=>`<span style="flex:${cnt[c]};background:${chColor(c)}"></span>`).join("");
+  $("#ovMixLegend").innerHTML=CHS.filter(c=>cnt[c]).map(c=>`<span><i style="background:${chColor(c)}"></i>${CH[c].n}<b>${fmt(cnt[c])}</b> <span style="color:var(--mute)">${Math.round(cnt[c]/f.length*100)}%</span></span>`).join("");
+  const ys=YEARS.filter(y=>y>=state.y1&&y<=state.y2),yc={};
+  f.forEach(x=>{if(!x.y)return;yc[x.y]=yc[x.y]||{};yc[x.y][x.c]=(yc[x.y][x.c]||0)+1});
+  const ytot=ys.map(y=>Object.values(yc[y]||{}).reduce((a,b)=>a+b,0));
+  const peak=ys[ytot.indexOf(Math.max(...ytot))];
+  $("#ovFlowTitle").textContent=ys.length?`${peak}년에 가장 많이 발행했습니다 — ${fmt(Math.max(...ytot))}건`:"발행 흐름";
+  const ax=axisStyle();
+  const cYear=chart("chYear",{legend:{top:0,left:0,itemWidth:9,itemHeight:9,textStyle:{color:css("--ink2"),fontSize:11}},grid:{left:40,right:10,top:44,bottom:28},
+    xAxis:Object.assign({type:"category",data:ys.map(String)},ax),yAxis:Object.assign({type:"value"},ax),
+    series:CHS.filter(c=>cnt[c]).map((c,i,arr)=>({name:CH[c].n,type:"bar",stack:"y",barWidth:"62%",itemStyle:{color:chColor(c)},data:ys.map(y=>(yc[y]||{})[c]||0),
+      label:i===arr.length-1?{show:true,position:"top",formatter:p=>ys[p.dataIndex]===peak?fmt(Math.max(...ytot))+"건":"",color:css("--ink"),fontWeight:700,fontSize:11}:undefined}))});
+  if(cYear){cYear.off("click");cYear.on("click",p=>{const y=+p.name;setYears(y,y);rerender()})}
+  // 히트맵 (연도는 최근 15년까지)
+  const hy=ys.slice(-15),hm={};f.forEach(x=>{if(x.y&&hy.includes(x.y)){const k=x.y+"-"+x.dt.getMonth();hm[k]=(hm[k]||0)+1}});
+  const hd=[];hy.forEach((y,yi)=>{for(let m=0;m<12;m++)hd.push([m,yi,hm[y+"-"+m]||0])});
+  chart("chHeat",{tooltip:{trigger:"item",formatter:p=>`${hy[p.value[1]]}년 ${p.value[0]+1}월 · ${p.value[2]}건`,backgroundColor:css("--paper"),borderColor:css("--line"),textStyle:{color:css("--ink")}},
+    grid:{left:44,right:8,top:8,bottom:28},xAxis:{type:"category",data:[...Array(12)].map((_,i)=>i+1+"월"),axisLine:{show:false},axisTick:{show:false},axisLabel:{color:css("--mute"),fontSize:10}},
+    yAxis:{type:"category",data:hy.map(String),axisLine:{show:false},axisTick:{show:false},axisLabel:{color:css("--mute"),fontSize:10}},
+    visualMap:{show:false,min:0,max:Math.max(1,(()=>{const v=hd.map(d=>d[2]).sort((a,b)=>a-b);return v[Math.floor(v.length*.95)]||1})()),inRange:{color:css("--bg").startsWith("#F")?[css("--soft"),"#F1A79F",css("--red"),css("--red-strong")]:["#131820","#2E1718","#6E2420","#C8382A","#FF5A46","#FFB4A8"]}},
+    series:[{type:"heatmap",data:hd,itemStyle:{borderColor:css("--paper"),borderWidth:2,borderRadius:3}}]});
+  // 12개월
+  const tr=CHS.filter(c=>cnt[c]).map(c=>({name:CH[c].n,type:"line",symbol:"circle",symbolSize:5,lineStyle:{width:2},itemStyle:{color:chColor(c)},
+    data:mkC.map(m=>f.filter(x=>x.c===c&&x.ym===m).length)}));
+  chart("chTrend",{tooltip:{trigger:"axis",backgroundColor:css("--paper"),borderColor:css("--line"),textStyle:{color:css("--ink"),fontSize:12}},legend:{top:0,left:0,itemWidth:12,itemHeight:3,icon:"rect",textStyle:{color:css("--ink2"),fontSize:11}},grid:{left:36,right:16,top:40,bottom:28},xAxis:Object.assign({type:"category",data:mkC.map(m=>m.slice(2).replace("-","."))},ax),yAxis:Object.assign({type:"value",minInterval:1},ax),series:tr});
+  // 키워드
+  renderWords(f);
+}
+const STOP=new Set("체결 규명 설립 소식 최초 주차 분야 시대 지원 과학 과학기술 시작 협약 업무협약 MOU 행사 참여 기념 성료 발표 제공 활용 기여 공개 착수 전달 방문 초청 이상 국가 한국 전남 지역 사업 기관 위원회 회의 교류 우수 최우수 대상 신규 첫 글로벌 차세대 고효율 신기술 원천기술 가능성 획기적 기고 학년 학년도 광주 대학 대학원 총장 박사 주년 세계 기반 미래 공동연구팀 연구성 인터뷰 칼럼 GIST- 지스트- 오피니언 GIST 지스트 광주과학기술원 광주과기원 과기원 개최 위한 통해 대한 관련 있는 하는 및 등 수 년 월 일 제 위해 에서 으로 대해 새로운 국내 국제 공동 연구 연구팀 연구진 교수 교수팀 학생 대학원생 개발 기술 성공 성과 선정 수상 참가 진행 실시 운영 마련 추진 확대 강화 소개 안내 모집 축하 공지 TODAY 오늘 지스트의 우리 함께 the of and in for to with on a an is by".split(" "));
+function tokens(t){return (t.replace(/\[[^\]]*\]/g," ").match(/[가-힣]{2,}|[A-Za-z][A-Za-z0-9]{2,}/g)||[]).map(w=>w.replace(/(으로|에서|에게|하는|하고|이며|까지|부터|이다|했다|한다|된다|을|를|이|가|은|는|의|와|과|로|도|만|에)$/,"")).filter(w=>w.length>=2&&!STOP.has(w)&&!STOP.has(w.toUpperCase()))}
+function renderWords(f){
+  const cnt=new Map(),recent=new Map(),old=new Map();
+  const c12=new Date(NOW);c12.setFullYear(c12.getFullYear()-1);const c48=new Date(NOW);c48.setFullYear(c48.getFullYear()-4);
+  let nr=0,no=0;
+  f.forEach(x=>{const ts=new Set(tokens(x.t));ts.forEach(w=>cnt.set(w,(cnt.get(w)||0)+1));
+    if(x.dt>=c12){nr++;ts.forEach(w=>recent.set(w,(recent.get(w)||0)+1))}else if(x.dt>=c48){no++;ts.forEach(w=>old.set(w,(old.get(w)||0)+1))}});
+  const top=[...cnt.entries()].sort((a,b)=>b[1]-a[1]).slice(0,20);
+  $("#ovWordTitle").textContent=top.length?`제목에 가장 자주 쓰인 말은 ‘${top[0][0]}’입니다`:"키워드";
+  const mx=top.length?top[0][1]:1;
+  $("#ovWords").innerHTML=top.map(([w,n],i)=>{const r=nr&&no?((recent.get(w)||0)/nr)/(((old.get(w)||0)+.5)/no):0;
+    return `<div class="word"><span class="num" style="color:var(--mute);font-weight:800">${i+1}</span><div><b>${esc(w)}</b>${r>2&&(recent.get(w)||0)>=3?'<span class="rise">상승</span>':""}<div class="bar"><span style="width:${n/mx*100}%"></span></div></div><span class="num" style="color:var(--ink2);font-size:13px">${fmt(n)}</span></div>`}).join("")||'<div class="empty">조건에 맞는 콘텐츠가 없습니다.</div>';
+}
+
+/* ───────────── 보도성과 ───────────── */
+function settled(x){return x.np!=null&&x.dt&&(NOW-x.dt)/864e5>=30}
+function renderPerf(){
+  const f=filtered(),pr=f.filter(x=>PRESS.includes(x.c)),pn=pr.filter(x=>x.np!=null),st=pn.filter(settled);
+  const med=median(st.map(x=>x.np));
+  $("#pfTitle").textContent=med!=null?`보도자료 1건은 중앙값 ${med}곳의 매체에 실렸습니다`:"보도자료 성과";
+  $("#pfDesc").textContent=`네이버 뉴스에서 배포 하루 전부터 30일 뒤까지, 보도자료 제목의 핵심어로 찾은 기사 수입니다. ${DATA.meta.perfFrom||""} 이후 보도자료 ${fmt(DATA.meta.perfN||0)}건을 집계했고, 필터 결과 ${fmt(pn.length)}건입니다.`;
+  const arts=pn.reduce((a,b)=>a+(b.np||0),0),zero=st.filter(x=>x.np===0).length;
+  $("#pfKpis").innerHTML=[
+    kpi("보도자료 1건당 매체 (중앙값)",med!=null?fmt(med):"-","곳",`집계 끝난(배포 30일 경과) ${fmt(st.length)}건 기준`,{feature:true}),
+    kpi("실린 기사",fmt(arts),"건","네이버 뉴스 검색 결과의 합"),
+    kpi("한 곳도 안 실린 보도",fmt(zero),"건",st.length?Math.round(zero/st.length*100)+"% · 제목·사진 다시 볼 후보":""),
+    kpi("언론보도 게시",fmt(f.filter(x=>x.c==="M").length),"건","대외홍보팀이 고른 기사")
+  ].join("");
+  const ax=axisStyle(),ys=[...new Set(st.map(x=>x.y))].sort();
+  window.__pfY=ys.map(y=>median(st.filter(x=>x.y===y).map(x=>x.np)));
+  chart("chPfYear",{grid:{left:20,right:10,top:30,bottom:28},xAxis:Object.assign({type:"category",data:ys.map(String)},ax),yAxis:{show:false},
+    series:[{type:"bar",barMaxWidth:36,itemStyle:{color:p=>{const v=(p.data!=null?p.data:0),all=p.seriesIndex===0?(window.__pfY||[]):[];return v===Math.max(...all)?css("--red"):css("--silver")},borderRadius:[2,2,0,0]},label:{show:true,position:"top",formatter:p=>p.value+"곳",color:css("--ink"),fontWeight:700,fontFamily:css("--num").replace(/"/g,"")},data:ys.map(y=>median(st.filter(x=>x.y===y).map(x=>x.np)))}]});
+  const mc=new Map();pn.forEach(x=>(x.no||[]).forEach(o=>mc.set(o,(mc.get(o)||0)+1)));
+  const mt=[...mc.entries()].sort((a,b)=>b[1]-a[1]).slice(0,15).reverse();
+  chart("chPfMedia",{grid:{left:110,right:40,top:6,bottom:10},xAxis:{type:"value",show:false},yAxis:{type:"category",data:mt.map(m=>m[0]),axisLine:{show:false},axisTick:{show:false},axisLabel:{color:css("--ink2"),fontSize:12}},
+    series:[{type:"bar",barWidth:10,itemStyle:{color:p=>p.dataIndex>=mt.length-3?css("--red"):css("--gray"),borderRadius:0},label:{show:true,position:"right",color:css("--ink2"),fontSize:11},data:mt.map(m=>m[1])}],tooltip:{trigger:"item"}});
+  renderPerfDim(st);
+  const tg=new Map();pn.filter(x=>x.dp).forEach(x=>{const o=tg.get(x.dp)||{a:0,n:0,np:[]};o.a+=x.np||0;o.n++;if(settled(x))o.np.push(x.np);tg.set(x.dp,o)});
+  const tdata=[...tg.entries()].filter(([k,o])=>o.a>0).map(([k,o])=>({name:k,value:o.a,n:o.n,m:mean(o.np)}));
+  const tmax=Math.max(1,...tdata.map(d=>d.m||0));
+  chart("chPfTree",{tooltip:{trigger:"item",formatter:p=>`${esc(p.name)}<br>기사 ${p.value}건 · 보도자료 ${p.data.n}건<br>평균 ${p.data.m!=null?p.data.m.toFixed(1):"-"}곳`,backgroundColor:css("--paper"),borderColor:css("--line"),textStyle:{color:css("--ink")}},
+    series:[{type:"treemap",roam:false,nodeClick:false,breadcrumb:{show:false},width:"100%",height:"100%",top:0,left:0,
+      label:{show:true,formatter:p=>`{b|${p.name}}\n기사 ${p.value}건`,rich:{b:{fontWeight:700,fontSize:13,color:"#fff"}},color:"#fff",fontSize:11},
+      itemStyle:{borderColor:css("--paper"),borderWidth:3,gapWidth:3,borderRadius:8},
+      data:tdata.map(d=>({...d,itemStyle:{color:echarts.color.lerp(Math.min(1,(d.m||0)/tmax),["#E9A49C",css("--red"),"#7A1209"])}}))}]});
+  renderPerfTable(pn);
+  // 언론보도
+  const md=f.filter(x=>x.c==="M").sort((a,b)=>(b.d||"").localeCompare(a.d||""));
+  const oc=new Map();md.forEach(x=>{if(x.o)oc.set(x.o,(oc.get(x.o)||0)+1)});
+  const ot=[...oc.entries()].sort((a,b)=>b[1]-a[1]);
+  $("#mdTitle").textContent=md.length?`${ot.length?ot[0][0]:""}에 가장 자주 실렸습니다 — ${md.length?fmt(ot[0][1]):0}건`:"언론보도";
+  $("#mdList").innerHTML=md.slice(0,12).map((x,i)=>`<li><span class="i">${i+1}</span><a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener"><span class="tag soft">${esc(x.o||"")}</span> ${esc(x.t)}</a><span class="m">${esc((x.d||"").slice(2).replace(/-/g,"."))}</span></li>`).join("")||'<li class="empty">조건에 맞는 기사가 없습니다.</li>';
+  const o12=ot.slice(0,12).reverse();
+  chart("chMd",{grid:{left:110,right:40,top:6,bottom:10},xAxis:{type:"value",show:false},yAxis:{type:"category",data:o12.map(m=>m[0]),axisLine:{show:false},axisTick:{show:false},axisLabel:{color:css("--ink2"),fontSize:12}},
+    series:[{type:"bar",barWidth:10,itemStyle:{color:css("--gray"),borderRadius:0},label:{show:true,position:"right",color:css("--ink2"),fontSize:11},data:o12.map(m=>m[1])}],tooltip:{trigger:"item"}});
+  $("#pfRules").innerHTML=(DATA.meta.perfRules||[]).map(r=>`<li>${esc(r)}</li>`).join("");
+}
+function renderPerfDim(st){
+  const ax=state.pfAxis;$$("#pfAxis button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.ax===ax)));
+  const key={type:x=>CH[x.c].n,college:x=>x.co||"학과 정보 없음",dept:x=>x.dp||"학과 정보 없음",photo:x=>x.f==null?"정보 없음":(x.f===0?"사진 0장":x.f===1?"사진 1장":x.f<=3?"사진 2~3장":"사진 4장 이상"),wday:x=>"일월화수목금토"[x.dt.getDay()]+"요일"}[ax];
+  const g=new Map();st.forEach(x=>{const k=key(x);if(!g.has(k))g.set(k,[]);g.get(k).push(x.np)});
+  let rows=[...g.entries()].map(([k,a])=>({k,n:a.length,m:mean(a)})).filter(r=>ax!=="dept"||r.k!=="학과 정보 없음");
+  if(ax==="dept")rows=rows.filter(r=>r.n>=2);
+  rows.sort((a,b)=>a.m-b.m);
+  const overall=mean(st.map(x=>x.np));
+  const best=[...rows].reverse().find(r=>r.n>=10);
+  const titles={type:"보도 유형",college:"단과대학",dept:"학과",photo:"사진 첨부 수",wday:"배포 요일"};
+  $("#pfDimTitle").textContent=best?`${titles[ax]}로 보면 ‘${best.k}’ 보도가 평균 ${best.m.toFixed(1)}곳으로 가장 많이 실렸습니다 (${best.n}건)`:"분류별 경향 — 10건 넘는 묶음이 없습니다";
+  chart("chPfDim",{grid:{left:130,right:90,top:28,bottom:10},xAxis:{type:"value",show:false,max:v=>v.max*1.15},yAxis:{type:"category",data:rows.map(r=>r.k),axisLine:{show:false},axisTick:{show:false},axisLabel:{color:css("--ink2"),fontSize:12}},
+    tooltip:{trigger:"item",formatter:p=>`${esc(p.name)}<br>평균 ${(+p.value).toFixed(1)}곳 · ${rows[p.dataIndex].n}건`},
+    series:[{type:"bar",barWidth:14,data:rows.map(r=>({value:r.m,itemStyle:{color:r.m>=overall?css("--ok"):css("--red"),opacity:r.n<5?.4:1,borderRadius:[0,4,4,0]}})),
+      label:{show:true,position:"right",formatter:p=>(+p.value).toFixed(1)+"곳 · "+rows[p.dataIndex].n+"건",color:css("--ink2"),fontSize:11},
+      markLine:{silent:true,symbol:"none",lineStyle:{color:css("--mute"),type:"dashed"},label:{formatter:"전체 평균 "+(overall||0).toFixed(1)+"곳",color:css("--ink"),position:"end"},data:[{xAxis:overall||0}]}}]});
+  $("#pfDimNote").textContent=`초록 = 전체 평균 이상, 빨강 = 평균 미만 · 집계 끝난 보도자료 ${fmt(st.length)}건 기준`+(ax==="photo"?" · 사진 수는 게시글에 붙은 그림·사진 파일 수":"");
+}
+function renderPerfTable(pn){
+  let rows=pn.slice();if($("#pfOpen").checked)rows=rows.filter(x=>!settled(x));
+  const s=state.pfSort,get={d:x=>x.d,t:x=>x.t,c:x=>x.c,dp:x=>x.dp||"",np:x=>x.np??-1,v:x=>x.v??-1}[s.k];
+  rows.sort((a,b)=>{const A=get(a),B=get(b);return (A>B?1:A<B?-1:0)*s.dir});
+  const mx=Math.max(1,...rows.map(x=>x.np||0));
+  const head=[["d","배포일"],["t","제목"],["c","유형"],["dp","학과"],["np","매체 수"],["v","조회"],["","매체"]];
+  $("#pfTable").innerHTML=`<thead><tr>${head.map(([k,l])=>`<th ${k?`data-sort="${k}"`:""} class="${s.k===k?(s.dir>0?"asc":"desc"):""}">${l}</th>`).join("")}</tr></thead><tbody>${
+    rows.slice(0,state.pfN).map(x=>`<tr><td class="n">${esc(x.d)}</td><td><a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${hi(x.t)}</a>${!settled(x)?' <span class="tag warn">집계 중</span>':""}</td><td>${chTag(x.c)}</td><td>${esc(x.dp||"")}</td><td class="n"><div class="meter"><i style="width:${(x.np||0)/mx*90}px"></i>${fmt(x.np)}곳</div></td><td class="n">${fmt(x.v)}</td><td style="font-size:12px;color:var(--mute);min-width:220px">${esc((x.no||[]).slice(0,4).join(", "))}${(x.no||[]).length>4?" 외":""} <button type="button" class="openbtn" data-open="${x.i}">기사 보기</button></td></tr>`).join("")||'<tr><td colspan="7" class="empty">조건에 맞는 보도자료가 없습니다.</td></tr>'}</tbody>`;
+  $$("#pfTable th[data-sort]").forEach(th=>th.addEventListener("click",()=>{const k=th.dataset.sort;state.pfSort={k,dir:state.pfSort.k===k?-state.pfSort.dir:(k==="t"||k==="dp"?1:-1)};renderPerfTable(pn)}));
+  const more=$("#pfMore");more.hidden=rows.length<=state.pfN;more.textContent=`더 보기 (${fmt(rows.length-state.pfN)}건 남음)`;
+  more.onclick=()=>{state.pfN+=50;renderPerfTable(pn)};
+  $("#pfCsv").onclick=()=>saveCsv("GIST_보도성과_"+DATA.meta.basis+".csv",["배포일","제목","유형","학과","교수","매체 수","조회수","보도 매체","링크"],rows.map(x=>[x.d,x.t,CH[x.c].n,x.dp||"",(x.pf||[]).join(" "),x.np??"",x.v??"",(x.no||[]).join(" / "),x.u]));
+}
+
+/* ───────────── 학과·연구자 ───────────── */
+function renderDept(){
+  const f=filtered({noDept:true}).filter(x=>PRESS.includes(x.c));
+  const wd=f.filter(x=>x.dp);
+  $("#dpTitle").textContent=`보도자료 ${fmt(f.length)}건 중 ${fmt(wd.length)}건(${f.length?Math.round(wd.length/f.length*100):0}%)에서 학과를 찾았습니다`;
+  const cos=[...new Set((DATA.depts||[]).map(d=>d.co))];
+  const coRows=cos.map(co=>{const a=wd.filter(x=>x.co===co);const n=a.filter(settled);return {co,n:a.length,m:median(n.map(x=>x.np)),r:a.filter(x=>x.c==="R").length}}).filter(r=>r.n).sort((a,b)=>b.n-a.n);
+  $("#dpColleges").innerHTML=coRows.slice(0,8).map((r,i)=>kpi(esc(r.co),fmt(r.n),"건",`연구성과 ${fmt(r.r)}건 · 매체 중앙값 ${r.m!=null?r.m+"곳":"-"}`,{feature:i===0})).join("");
+  const dcount=new Map();wd.forEach(x=>{const o=dcount.get(x.dp)||{R:0,E:0,P:0,t:0};o[x.c]++;o.t++;dcount.set(x.dp,o)});
+  const dr=[...dcount.entries()].sort((a,b)=>a[1].t-b[1].t).slice(-18);
+  $("#dpDeptTitle").textContent=dr.length?`‘${dr[dr.length-1][0]}’ 이야기가 가장 많이 나갔습니다 — ${fmt(dr[dr.length-1][1].t)}건`:"학과별";
+  const c=chart("chDept",{grid:{left:140,right:46,top:30,bottom:10},legend:{top:0,left:0,itemWidth:9,itemHeight:9,textStyle:{color:css("--ink2"),fontSize:11}},
+    xAxis:{type:"value",show:false},yAxis:{type:"category",data:dr.map(d=>d[0]),axisLine:{show:false},axisTick:{show:false},axisLabel:{color:css("--ink2"),fontSize:12}},
+    tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
+    series:PRESS.map((ch,i)=>({name:CH[ch].n,type:"bar",stack:"d",barWidth:13,itemStyle:{color:chColor(ch)},data:dr.map(d=>d[1][ch]),
+      label:i===2?{show:true,position:"right",formatter:p=>dr[p.dataIndex][1].t,color:css("--ink2"),fontSize:11}:undefined}))});
+  if(c){c.off("click");c.on("click",p=>{state.dept=p.name;$("#fdept").value=p.name;rerender()})}
+  // 선택 학과
+  if(state.dept){
+    const a=wd.filter(x=>x.dp===state.dept),ys=YEARS.filter(y=>y>=state.y1&&y<=state.y2);
+    $("#dpPickTitle").textContent=state.dept;
+    $("#dpPickSub").textContent=`보도자료 ${fmt(a.length)}건 · 매체 중앙값 ${median(a.filter(settled).map(x=>x.np))??"-"}곳 · 아래는 이름이 많이 나온 연구자`;
+    chart("chDeptYear",{grid:{left:30,right:10,top:16,bottom:26},xAxis:Object.assign({type:"category",data:ys.map(String)},axisStyle()),yAxis:Object.assign({type:"value",minInterval:1},axisStyle()),
+      series:[{type:"bar",barMaxWidth:28,itemStyle:{color:css("--red"),borderRadius:[2,2,0,0]},data:ys.map(y=>a.filter(x=>x.y===y).length)}]});
+    const pc=new Map();a.forEach(x=>(x.pf||[]).forEach(p=>pc.set(p,(pc.get(p)||0)+1)));
+    $("#dpProfs").innerHTML=[...pc.entries()].sort((a,b)=>b[1]-a[1]).slice(0,8).map(([p,n],i)=>`<li><span class="i">${i+1}</span><button type="button" class="lk" data-q="${esc(p)}" title="이 이름으로 검색">${esc(p)} 교수</button><span class="m">${n}건</span></li>`).join("")||'<li class="empty">이름을 찾지 못했습니다.</li>';
+    const top=a.filter(x=>x.np!=null).sort((p,q)=>q.np-p.np||(q.v||0)-(p.v||0)).slice(0,5);
+    $("#dpTopH").hidden=!top.length;
+    $("#dpTop").innerHTML=top.map((x,i)=>`<li><span class="i">${i+1}</span><button type="button" class="lk" data-open="${x.i}">${esc(x.t)}</button><span class="m">${x.np}곳</span></li>`).join("");
+  }else{
+    $("#dpPickTitle").textContent="학과를 고르면 자세히 보입니다";$("#dpPickSub").textContent="위 필터의 학과나 왼쪽 막대를 눌러 보세요.";
+    if(charts.chDeptYear)charts.chDeptYear.clear();$("#dpProfs").innerHTML="";$("#dpTop").innerHTML="";$("#dpTopH").hidden=true;
+  }
+  // 연구자 표
+  const pmap=new Map();wd.forEach(x=>(x.pf||[]).forEach(p=>{const k=p+"|"+x.dp;const o=pmap.get(k)||{p,dp:x.dp,n:0,R:0,np:[],last:""};o.n++;if(x.c==="R")o.R++;if(settled(x))o.np.push(x.np);if(x.d>o.last)o.last=x.d;pmap.set(k,o)}));
+  const pr=[...pmap.values()].sort((a,b)=>b.n-a.n||b.R-a.R).slice(0,20);
+  $("#dpProfTitle").textContent=pr.length?`${pr[0].p} 교수(${pr[0].dp})가 보도자료에 가장 많이 나왔습니다 — ${pr[0].n}건`:"연구자";
+  $("#dpProfTable").innerHTML=`<thead><tr><th>순위</th><th>연구자</th><th>학과</th><th>보도자료</th><th>연구성과</th><th>매체 중앙값</th><th>최근 보도</th></tr></thead><tbody>${pr.map((o,i)=>`<tr><td class="n">${i+1}</td><td><button type="button" class="lk" data-q="${esc(o.p)}" title="이 이름으로 검색"><b>${esc(o.p)}</b> 교수</button></td><td>${esc(o.dp)}</td><td class="n">${o.n}건</td><td class="n">${o.R}건</td><td class="n">${median(o.np)??"-"}${median(o.np)!=null?"곳":""}</td><td class="n">${esc(o.last)}</td></tr>`).join("")||'<tr><td colspan="7" class="empty">조건에 맞는 연구자가 없습니다.</td></tr>'}</tbody>`;
+  $("#dpCsv").onclick=()=>{const rows=(state.dept?wd.filter(x=>x.dp===state.dept):wd).sort((a,b)=>b.d.localeCompare(a.d));
+    saveCsv("GIST_학과별_홍보실적_"+(state.dept||"전체")+"_"+DATA.meta.basis+".csv",["배포일","단과대학","학과","교수","유형","제목","보도 매체 수","조회수","링크"],rows.map(x=>[x.d,x.co||"",x.dp||"",(x.pf||[]).join(" "),CH[x.c].n,x.t,x.np??"",x.v??"",x.u]))};
+  renderDormant();
+}
+
+/* ───────────── 월간·연간 보고 ───────────── */
+function reportPeriods(mode){
+  const set=new Set(ITEMS.filter(x=>x.d).map(x=>mode==="year"?String(x.y):x.ym));
+  return [...set].sort().reverse().filter(p=>mode==="year"?+p>=2010:p>="2019-01");
+}
+function renderReport(){
+  $$("#rpMode button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.m===state.rpMode)));
+  const ps=reportPeriods(state.rpMode),sel=$("#rpPick");
+  if(!state.rpPick||!ps.includes(state.rpPick))state.rpPick=ps[1]||ps[0];
+  sel.innerHTML=ps.map(p=>`<option value="${p}">${state.rpMode==="year"?p+"년":p.slice(0,4)+"년 "+(+p.slice(5))+"월"}${p===ps[0]?" · 진행 중":""}</option>`).join("");
+  sel.value=state.rpPick;
+  const html=buildReport(state.rpMode,state.rpPick,state.rpPick===ps[0]);
+  $("#rpBody").innerHTML=html;
+  renderWeekly();renderEval();
+}
+function buildReport(mode,p,inProgress){
+  const inP=x=>mode==="year"?String(x.y)===p:x.ym===p;
+  const dept=state.dept,base=ITEMS.filter(x=>!dept||x.dp===dept);
+  const cur=base.filter(inP);
+  let prevKey,prevLabel;
+  if(mode==="year"){prevKey=String(+p-1);prevLabel=prevKey+"년"}else{const d=new Date(+p.slice(0,4),+p.slice(5)-2,1);prevKey=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");prevLabel="전월"}
+  const prev=base.filter(x=>mode==="year"?String(x.y)===prevKey:x.ym===prevKey);
+  // 12개월 평균(월간) / 직전 3년 평균(연간)
+  let avgOf;
+  if(mode==="month"){const end=new Date(+p.slice(0,4),+p.slice(5)-1,1);const keys=[];for(let i=1;i<=12;i++){const d=new Date(end.getFullYear(),end.getMonth()-i,1);keys.push(d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0"))}avgOf=c=>base.filter(x=>x.c===c&&keys.includes(x.ym)).length/12}
+  else{const ks=[+p-1,+p-2,+p-3].map(String);avgOf=c=>base.filter(x=>x.c===c&&ks.includes(String(x.y))).length/3}
+  const label=mode==="year"?p+"년":p.slice(0,4)+"년 "+(+p.slice(5))+"월";
+  const pr=cur.filter(x=>PRESS.includes(x.c)),prN=pr.filter(x=>x.np!=null);
+  const allSt=ITEMS.filter(x=>PRESS.includes(x.c)&&settled(x)),medAll=median(allSt.map(x=>x.np)),q25=(()=>{const s=allSt.map(x=>x.np).sort((a,b)=>a-b);return s.length?s[Math.floor(s.length*.25)]:null})();
+  const views=cur.filter(x=>x.c!=="B").reduce((a,b)=>a+(b.v||0),0);
+  const chRows=CHS.map(c=>({c,n:cur.filter(x=>x.c===c).length,pv:prev.filter(x=>x.c===c).length,avg:avgOf(c)})).filter(r=>r.n||r.pv||r.avg);
+  // 판정 (진행 중인 기간은 지난 날 비율만큼 평균을 줄여 비교)
+  const good=[],bad=[],ins=[],act=[];
+  let frac=1;
+  if(inProgress){if(mode==="year"){const s=new Date(NOW.getFullYear(),0,1);frac=Math.max(.05,(NOW-s)/(365*864e5))}else{const dim=new Date(NOW.getFullYear(),NOW.getMonth()+1,0).getDate();frac=Math.max(.05,NOW.getDate()/dim)}}
+  chRows.forEach(r=>{r.exp=r.avg*frac});
+  chRows.forEach(r=>{if(inProgress&&frac<.35)return;const avg=r.exp;if(avg>=1&&r.n>=avg*1.2)good.push(`${CH[r.c].n} ${r.n}건 발행 — ${mode==="year"?"직전 3년":"최근 12개월"} 평균(${avg.toFixed(1)}건${inProgress?", 지난 날 비율 반영":""})보다 ${Math.round((r.n/avg-1)*100)}% 많음`);
+    if(avg>=2&&r.n<=avg*.5)bad.push(`${CH[r.c].n} ${r.n}건 — 평균(${avg.toFixed(1)}건${inProgress?", 지난 날 비율 반영":""})의 절반 이하`)});
+  if(inProgress&&frac<.35)ins.push(`기간 초반(${Math.round(frac*100)}% 경과)이라 채널별 발행 Good·Bad 판정은 하지 않았습니다.`);
+  const stCur=prN.filter(settled);
+  if(medAll!=null){
+    stCur.filter(x=>x.np>=medAll*1.3).sort((a,b)=>b.np-a.np).slice(0,3).forEach(x=>good.push(`「${short(x.t)}」 ${x.np}곳에 실림 — 전체 중앙값(${medAll}곳)의 ${(x.np/medAll).toFixed(1)}배`));
+    stCur.filter(x=>q25!=null&&x.np<=q25).sort((a,b)=>a.np-b.np).slice(0,3).forEach(x=>bad.push(`「${short(x.t)}」 ${x.np}곳 — 전체 하위 25%(${q25}곳) 이하`));
+  }
+  const topV=cur.filter(x=>x.c==="Y"&&x.v).sort((a,b)=>b.v-a.v)[0];if(topV)good.push(`유튜브 조회 1위 「${short(topV.t)}」 ${fmt(topV.v)}회`);
+  const topB=cur.filter(x=>x.c==="B"&&x.k).sort((a,b)=>b.k-a.k)[0];if(topB)good.push(`블로그 공감 1위 「${short(topB.t)}」 공감 ${fmt(topB.k)}개`);
+  // 시사점: 사진 수 효과(전체 기간)
+  const withPh=allSt.filter(x=>x.f!=null),hiP=withPh.filter(x=>x.f>=2),loP=withPh.filter(x=>x.f<=1);
+  if(hiP.length>=10&&loP.length>=10){const a=mean(hiP.map(x=>x.np)),b=mean(loP.map(x=>x.np));ins.push(`전체 기간 사진·그림을 2장 이상 붙인 보도자료는 평균 ${a.toFixed(1)}곳, 1장 이하는 ${b.toFixed(1)}곳에 실렸다(${(a/b).toFixed(1)}배, ${hiP.length}·${loP.length}건). 이번 기간 2장 이상은 ${pr.filter(x=>x.f>=2).length}건.`)}
+  const typeAvg=PRESS.map(c=>({c,m:mean(allSt.filter(x=>x.c===c).map(x=>x.np))})).filter(r=>r.m!=null).sort((a,b)=>b.m-a.m);
+  if(typeAvg.length>=2)ins.push(`유형별 평균 매체 수는 ${typeAvg.map(r=>CH[r.c].n+" "+r.m.toFixed(1)+"곳").join(" > ")} 순(전체 기간).`);
+  const wd=["일","월","화","수","목","금","토"];const byW=wd.map((w,i)=>({w,m:mean(allSt.filter(x=>x.dt.getDay()===i).map(x=>x.np)),n:allSt.filter(x=>x.dt.getDay()===i).length})).filter(r=>r.n>=15&&r.m!=null).sort((a,b)=>b.m-a.m);
+  if(byW.length>=3)ins.push(`배포 요일별로는 ${byW[0].w}요일 배포가 평균 ${byW[0].m.toFixed(1)}곳으로 가장 많이, ${byW[byW.length-1].w}요일이 ${byW[byW.length-1].m.toFixed(1)}곳으로 가장 적게 실렸다(표본 15건 이상 요일만).`);
+  // 개선점
+  const lowSt=stCur.filter(x=>q25!=null&&x.np<=q25);
+  if(lowSt.length)act.push(`적게 실린 보도 ${lowSt.length}건은 첫 사진과 제목에 ‘눈에 보이는 장면’을 앞세워 블로그·쇼츠로 다시 소개할 후보.`);
+  const r=cur.filter(x=>x.c==="R");const reB=r.filter(x=>x.rb);if(r.length)act.push(`이번 기간 연구성과 ${r.length}건 중 블로그·유튜브로 이어진 것은 ${reB.length}건 — 나머지 ${r.length-reB.length}건은 기획 도우미의 ‘다시 쓸 후보’에서 확인.`);
+  const topPr=pr.filter(x=>x.v).sort((a,b)=>b.v-a.v)[0];if(topPr)act.push(`홈페이지 조회 1위 「${short(topPr.t)}」(${fmt(topPr.v)}회)의 주제를 다음 기간 후속 콘텐츠 후보로.`);
+  if(inProgress)act.push(`진행 중인 기간 — ${DATA.meta.basis}까지의 데이터. 배포 30일이 안 된 보도자료는 매체 수가 더 늘 수 있다.`);
+  const list=(cls,icon,title,a,empty)=>`<div class="verdict ${cls}"><b>${icon} ${title}</b><ul>${(a.length?a:[empty]).map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`;
+  const rowsPr=pr.sort((a,b)=>(a.d||"").localeCompare(b.d||"")).map(x=>`<tr><td class="n">${esc(x.d.slice(5).replace("-","."))}</td><td>${esc(x.t)}${x.np!=null&&!settled(x)?' <span class="tag warn">집계 중</span>':""}</td><td>${CH[x.c].n}</td><td>${esc(x.dp||"")}</td><td class="n">${x.np!=null?x.np+"곳":"-"}</td><td class="n">${fmt(x.v)}</td></tr>`).join("");
+  const topList=(chs,metric,unit)=>{const a=cur.filter(x=>chs.includes(x.c)&&metric(x)).sort((a,b)=>metric(b)-metric(a)).slice(0,3);return a.length?a.map(x=>`<li>${esc(short(x.t,40))} · <b class="num">${fmt(metric(x))}</b>${unit}</li>`).join(""):"<li>해당 없음</li>"};
+  return `<header><div><div class="eyebrow">GIST · ${mode==="year"?"Annual":"Monthly"} PR Report${dept?" · "+esc(dept):""}</div><h3>${label} 홍보 ${mode==="year"?"연간":"월간"} 보고서</h3></div><div class="st">${inProgress?'<span class="tag warn">진행 중</span> ':'<span class="tag ok">마감</span> '}기준일 ${esc(DATA.meta.basis)} · 규칙 기반 자동 작성</div></header>
+  <div class="cards">${kpi("콘텐츠 발행",fmt(cur.length),"건",prevLabel+" "+fmt(prev.length)+"건")}${kpi("보도자료",fmt(pr.length),"건","실린 기사 "+fmt(prN.reduce((a,b)=>a+(b.np||0),0))+"건")}${kpi("보도 매체(중앙값)",median(stCur.map(x=>x.np))??"-",stCur.length?"곳":"","전체 중앙값 "+(medAll??"-")+"곳")}${kpi("이번 기간 게시물 조회",fmtK(views),"회","홈페이지·유튜브 누적")}</div>
+  <h4><span class="no">01</span>채널별 발행</h4>
+  <div class="tablewrap"><table class="t" style="min-width:520px"><thead><tr><th>채널</th><th class="n">이번</th><th class="n">${prevLabel}</th><th class="n">${mode==="year"?"직전 3년 평균":"12개월 월평균"}</th></tr></thead><tbody>${chRows.map(r=>`<tr><td>${chTag(r.c)}</td><td class="n"><b>${r.n}</b></td><td class="n">${r.pv}</td><td class="n">${r.avg.toFixed(1)}</td></tr>`).join("")}</tbody></table></div>
+  <h4><span class="no">02</span>보도자료 언론 보도성과</h4>
+  ${rowsPr?`<div class="tablewrap"><table class="t"><thead><tr><th>배포</th><th>보도자료</th><th>유형</th><th>학과</th><th>매체</th><th>조회</th></tr></thead><tbody>${rowsPr}</tbody></table></div>`:'<p class="empty">이번 기간 보도자료가 없습니다.</p>'}
+  <h4><span class="no">03</span>반응 상위</h4>
+  <div class="g3"><div class="panel"><h3>보도자료 조회</h3><ol class="note" style="padding-left:18px">${topList(PRESS,x=>x.v,"회")}</ol></div><div class="panel"><h3>유튜브 조회</h3><ol class="note" style="padding-left:18px">${topList(["Y"],x=>x.v,"회")}</ol></div><div class="panel"><h3>블로그 공감</h3><ol class="note" style="padding-left:18px">${topList(["B"],x=>x.k,"개")}</ol></div></div>
+  <h4><span class="no">04</span>평가</h4>
+  ${list("good","▲","Good",good,"기준을 넘은 항목이 없습니다.")}${list("bad","▼","Bad",bad,"기준에 걸린 항목이 없습니다.")}${list("ins","◆","시사점",ins,"표본이 부족합니다.")}${list("act","→","개선점",act,"제안할 항목이 없습니다.")}
+  <p class="rule">판정 기준 — Good: 채널 발행이 평균의 120% 이상 · 보도자료가 전체 중앙값의 1.3배 이상 매체에 실림 · 유튜브 조회·블로그 공감 1위. Bad: 평균 2건 이상 채널이 평균의 절반 이하 · 배포 30일 지난 보도자료가 전체 하위 25% 이하. 시사점은 전체 기간 비교이며 원인이 아닌 함께 나타난 경향입니다. 조회·공감은 기준일 누적값입니다.</p>`;
+}
+const short=(t,n=34)=>t.length>n?t.slice(0,n)+"…":t;
+
+/* ───────────── 아카이브 ───────────── */
+function renderArchive(){
+  const f=filtered(),cnt={};f.forEach(x=>cnt[x.c]=(cnt[x.c]||0)+1);
+  $("#arChips").innerHTML=CHS.map(c=>`<button type="button" class="chchip" data-c="${c}" aria-pressed="${state.arCh.has(c)}"><i style="background:${chColor(c)}"></i>${CH[c].n} <span class="num" style="color:var(--mute)">${fmt(cnt[c]||0)}</span></button>`).join("");
+  $$("#arChips .chchip").forEach(b=>b.addEventListener("click",()=>{const c=b.dataset.c;if(state.arCh.has(c)&&state.arCh.size>1)state.arCh.delete(c);else state.arCh.add(c);store.set("arCh",[...state.arCh]);state.arN=40;renderArchive()}));
+  let a=f.filter(x=>state.arCh.has(x.c));
+  const F=state.arF||"all";
+  $$("#arF .pill").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.f===F));b.onclick=()=>{state.arF=b.dataset.f;state.arN=40;renderArchive()}});
+  if(F==="hi")a=a.filter(x=>x.np>=10);
+  if(F==="zero")a=a.filter(x=>x.np===0&&settled(x));
+  if(F==="rb")a=a.filter(x=>x.rb);
+  if(F==="ph")a=a.filter(x=>x.f>=3);
+  if(F==="top"){const byC={};a.forEach(x=>{const r=reactOf(x);if(r!=null)(byC[x.c]=byC[x.c]||[]).push(r)});const cut={};for(const c in byC){const v=byC[c].sort((p,q)=>q-p);cut[c]=v[Math.max(0,Math.ceil(v.length*.1)-1)]}a=a.filter(x=>{const r=reactOf(x);return r!=null&&r>=cut[x.c]})}
+  const sort=$("#arSort");sort.value=state.arSort;
+  const s=state.arSort;
+  a.sort(s==="old"?(x,y)=>(x.d||"").localeCompare(y.d||""):s==="view"?(x,y)=>(reactOf(y)??-1)-(reactOf(x)??-1):s==="media"?(x,y)=>(y.np??-1)-(x.np??-1):(x,y)=>(y.d||"").localeCompare(x.d||""));
+  $("#arCount").textContent=a.length?`${fmt(a.length)}건 · `+CHS.filter(c=>state.arCh.has(c)&&cnt[c]).map(c=>CH[c].n+" "+fmt(a.filter(x=>x.c===c).length)).join(" · "):"";
+  $("#arList").setAttribute("aria-pressed",String(state.arView==="list"));$("#arTile").setAttribute("aria-pressed",String(state.arView==="tile"));
+  const v=a.slice(0,state.arN);
+  if(!a.length){$("#arOut").innerHTML=`<div class="panel empty">조건에 맞는 항목이 없습니다. 검색어를 줄이거나 채널·기간을 넓혀 보세요. <button class="btn" type="button" onclick="document.getElementById('freset').click()">필터 초기화</button></div>`}
+  else if(state.arView==="tile"){$("#arOut").innerHTML=`<div class="tiles">${v.map(tileHtml).join("")}</div>`}
+  else{let last="",out="";const grp=state.arSort==="new"||state.arSort==="old";v.forEach(x=>{const ym=(x.d||"").slice(0,7);if(grp&&ym!==last){last=ym;out+=`<div class="mh">${ym?ym.slice(0,4)+"년 "+(+ym.slice(5))+"월":"날짜 없음"}</div>`}out+=rowHtml(x)});$("#arOut").innerHTML=`<div class="list">${out}</div>`}
+  const more=$("#arMore");more.hidden=a.length<=state.arN;more.textContent=`더 보기 (${fmt(a.length-state.arN)}건 남음)`;
+  more.onclick=()=>{state.arN+=60;renderArchive()};
+  $("#arCsv").onclick=()=>saveCsv("GIST_홍보아카이브_"+DATA.meta.basis+".csv",["채널","게시일","제목","주요내용","학과","교수","조회수","공감","댓글","보도 매체 수","언론사","링크"],a.map(x=>[CH[x.c].n,x.d,x.t,x.s||"",x.dp||"",(x.pf||[]).join(" "),x.v??"",x.k??"",x.m??"",x.np??"",x.o||"",x.u]));
+}
+const SP_COLS=10,SP_ROWS=10;
+function spriteStyle(x){if(!x.ts)return "";const [s,i]=x.ts,c=i%SP_COLS,r=Math.floor(i/SP_COLS);return `background-image:url('t/s${s}.jpg');background-size:${SP_COLS*100}% ${SP_ROWS*100}%;background-position:${c/(SP_COLS-1)*100}% ${r/(SP_ROWS-1)*100}%`}
+function hdUrl(x){if(!x.im)return "";if(x.md)return `img/md/${x.im}.webp`;if(x.im.startsWith("g_")&&/mode=V/.test(x.u||""))return x.u.replace("mode=V","mode=IMG")+"&file_id=";if(x.im.startsWith("y_"))return `https://i.ytimg.com/vi/${x.im.slice(2)}/hqdefault.jpg`;return x.hd||""}
+function thumbStyle(x){if(window.__SITE&&x.im)return `background-image:url('img/sm/${x.im}.webp');background-size:cover;background-position:center`;return spriteStyle(x)}
+function thumbHD(x){if(window.__SITE&&x.im){const h=hdUrl(x);return `background-image:${h?`url('${h}'),`:""}url('img/sm/${x.im}.webp');background-size:cover;background-position:center`}return spriteStyle(x)}
+function metaChips(x){
+  const m=[];
+  if(x.o)m.push(`<span class="tag soft">${esc(x.o)}</span>`);
+  if(x.dp)m.push(`<span class="tag soft"${x.dpi?' title="교수 이름으로 추정한 학과"':""}>${hi(x.dp)}${x.dpi?" (추정)":""}</span>`);
+  if(x.pf&&x.pf.length)m.push(`<span class="tag soft">${hi(x.pf.join("·"))} 교수</span>`);
+  if(x.np!=null)m.push(`<span class="tag ${x.np>=10?"ok":x.np===0&&settled(x)?"red":"soft"}">${x.np===0&&!settled(x)?"매체 집계 중":"실린 매체 "+x.np+"곳"}</span>`);
+  if(x.v!=null)m.push(`<span class="tag soft">조회 ${fmtK(x.v)}</span>`);
+  if(x.c==="B"&&(x.k||x.m))m.push(`<span class="tag soft">공감 ${fmt(x.k||0)} · 댓글 ${fmt(x.m||0)}</span>`);
+  if(x.rb)m.push(`<span class="tag ok">블로그·유튜브로 재가공</span>`);
+  return m.join("");
+}
+function rowHtml(x){
+  const d=x.d?x.d.replace(/-/g,"."):"-";
+  return `<article class="row"><div class="dt">${d}<div style="margin-top:6px">${chTag(x.c)}</div></div><div style="min-width:0"><a class="tt" href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${hi(x.t)}</a>${x.s?`<div class="sm">${hi(x.s)}</div>`:""}<div class="meta">${metaChips(x)}<button type="button" class="openbtn" data-open="${x.i}">상세·근거</button></div></div>${x.ts?`<div class="th" style="${thumbStyle(x)}" role="img" aria-label=""></div>`:"<div></div>"}</article>`;
+}
+function tileHtml(x){
+  return `<a class="tile" href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener" data-open="${x.i}"><div class="im" style="${x.ts?thumbStyle(x):"background:"+chColor(x.c)}">${x.ts?"":`<span class="ph">${CH[x.c].n.slice(0,2)}</span>`}</div><div class="bd"><span>${esc(x.d||"")} · ${CH[x.c].n}</span><br><b>${hi(x.t)}</b></div></a>`;
+}
+
+
+
+function renderLatest(f){
+  const a=[...f].filter(x=>x.d&&x.c!=="M").sort((x,y)=>y.d.localeCompare(x.d)||((y.ts?1:0)-(x.ts?1:0)));
+  const pick=[];const lead=a.find(x=>x.ts&&PRESS.includes(x.c))||a[0];if(lead)pick.push(lead);
+  for(const x of a){if(pick.length>=5)break;if(!pick.includes(x))pick.push(x)}
+  $("#ovLatestTitle").textContent=pick.length?`가장 최근 홍보는 ${a[0].d.replace(/-/g,".")}에 올라왔습니다 (언론보도 제외)`:"최근 홍보";
+  const foot=x=>x.np!=null?`실린 매체 ${x.np}곳${settled(x)?"":" · 집계 중"}`:x.v!=null?`조회 ${fmtK(x.v)}`:x.c==="B"?`공감 ${fmt(x.k||0)} · 댓글 ${fmt(x.m||0)}`:"";
+  $("#ovLatest").innerHTML=pick.length?pick.map((x,i)=>`<button type="button" class="lt${i===0?" lead":""}" data-open="${x.i}"><div class="im" style="${x.ts?thumbHD(x):"background:"+chColor(x.c)}">${x.ts?"":`<span class="ph">${CH[x.c].n.slice(0,2)}</span>`}</div><div class="bd"><div class="m">${chTag(x.c)}<span>${x.d.replace(/-/g,".")}</span>${x.dp?`<span>· ${esc(x.dp)}</span>`:""}</div><b>${hi(x.t)}</b>${i===0&&x.s?`<div class="sm">${esc(x.s)}</div>`:""}<div class="f">${foot(x)}</div></div></button>`).join(""):`<div class="panel empty">조건에 맞는 항목이 없습니다.</div>`;
+}
+
+/* ───────────── 한 장 요약 카드(PNG) ───────────── */
+async function makeCard(){
+  const mode=state.rpMode,p=state.rpPick;if(!p)return;
+  const inP=x=>mode==="year"?String(x.y)===p:x.ym===p;
+  const base=ITEMS.filter(x=>!state.dept||x.dp===state.dept),cur=base.filter(inP);
+  let prevKey;if(mode==="year")prevKey=String(+p-1);else{const d=new Date(+p.slice(0,4),+p.slice(5)-2,1);prevKey=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")}
+  const prev=base.filter(x=>mode==="year"?String(x.y)===prevKey:x.ym===prevKey);
+  const label=mode==="year"?p+"년":p.slice(0,4)+"년 "+(+p.slice(5))+"월";
+  const pr=cur.filter(x=>PRESS.includes(x.c)),prN=pr.filter(x=>x.np!=null),st=prN.filter(settled);
+  const arts=prN.reduce((a,b)=>a+(b.np||0),0),med=median(st.map(x=>x.np));
+  try{await document.fonts.ready}catch(e){}
+  const W=1200,H=1580,S=2,cv=document.createElement("canvas");cv.width=W*S;cv.height=H*S;const g=cv.getContext("2d");g.scale(S,S);
+  const F='"Pretendard GIST","Pretendard","Noto Sans KR","Apple SD Gothic Neo",sans-serif',N='"Inter Tight","Pretendard GIST","Pretendard",sans-serif';
+  const RED="#DC2715",INK="#111418",GRAY="#4F5B54",MUTE="#6B747C",LINE="#E1E4E7",SOFT="#F4F5F6";
+  const rr=(x,y,w,h,r)=>{g.beginPath();g.roundRect(x,y,w,h,r)};
+  const txt=(t,x,y,size,w=400,c=INK,font=F,al="left")=>{g.font=`${w} ${size}px ${font}`;g.fillStyle=c;g.textAlign=al;g.fillText(t,x,y)};
+  const fit=(t,max,size,w=400)=>{g.font=`${w} ${size}px ${F}`;if(g.measureText(t).width<=max)return t;let s=t;while(s.length>1&&g.measureText(s+"…").width>max)s=s.slice(0,-1);return s+"…"};
+  g.fillStyle="#FFFFFF";g.fillRect(0,0,W,H);
+  g.fillStyle=RED;g.fillRect(0,0,W,14);
+  txt("GIST · PR HUB",64,82,18,800,RED,N);
+  txt(`${label} 홍보 한눈에`,64,140,48,900);
+  txt(`${state.dept?state.dept+" · ":""}기준일 ${DATA.meta.basis} · 홈페이지·유튜브·블로그·네이버 뉴스 집계`,64,180,18,400,MUTE);
+  // KPI 4
+  const k=[["콘텐츠 발행",fmt(cur.length),"건",`이전 ${fmt(prev.length)}건`],["보도자료",fmt(pr.length),"건",`연구성과 ${pr.filter(x=>x.c==="R").length}건`],["실린 기사",prN.length?fmt(arts):"-","건","네이버 뉴스 · 매체 기준"],["매체 중앙값",med!=null?String(med):"-","곳",`집계 끝난 ${st.length}건 기준`]];
+  k.forEach(([l,v,u,sub],i)=>{const x=64+i*272,y=220;rr(x,y,252,170,20);g.fillStyle=i===0?"#FDECEA":SOFT;g.fill();txt(l,x+22,y+40,18,700,GRAY);txt(v,x+22,y+112,58,800,i===0?RED:INK,N);g.font=`800 58px ${N}`;const vw=g.measureText(v).width;txt(u,x+28+vw,y+112,20,700,GRAY);txt(sub,x+22,y+148,15,400,MUTE)});
+  // 채널 막대
+  txt("채널별 발행",64,452,24,800);txt("이번 기간 ■  이전 기간 □",W-64,452,15,400,MUTE,F,"right");
+  const chs=CHS.map(c=>[c,cur.filter(x=>x.c===c).length,prev.filter(x=>x.c===c).length]);const mx=Math.max(1,...chs.flatMap(r=>[r[1],r[2]]));
+  chs.forEach(([c,a,b],i)=>{const y=480+i*44;txt(CH[c].n,64,y+22,17,600,INK);const x0=210,w=760;rr(x0,y+4,Math.max(4,w*b/mx),26,6);g.strokeStyle=LINE;g.lineWidth=2;g.stroke();rr(x0,y+4,Math.max(4,w*a/mx),26,6);g.fillStyle=chColor(c);g.fill();txt(`${a}건`,W-64,y+24,18,800,INK,N,"right");txt(`이전 ${b}`,W-140,y+24,14,400,MUTE,F,"right")});
+  // 많이 실린 보도 Top 5
+  let y=840;txt("많이 실린 보도자료",64,y,24,800);txt("네이버 뉴스 · 배포 전날~30일 · 매체 수",W-64,y,15,400,MUTE,F,"right");
+  const top=[...prN].sort((a,b)=>b.np-a.np||(b.v||0)-(a.v||0)).slice(0,5);
+  if(!top.length)txt("이 기간에는 집계된 보도자료가 없습니다.",64,y+50,18,400,MUTE);
+  top.forEach((x,i)=>{const yy=y+30+i*74;rr(64,yy,W-128,62,14);g.fillStyle=SOFT;g.fill();txt(String(i+1),92,yy+40,24,800,RED,N);txt(fit(x.t,W-128-260,19,700),132,yy+28,19,700);txt(`${x.d.replace(/-/g,".")} · ${x.dp||CH[x.c].n}${(x.no||[]).length?" · "+x.no.slice(0,4).join(", "):""}`.slice(0,90),132,yy+51,14,400,MUTE);txt(`${x.np}곳`,W-92,yy+40,26,800,INK,N,"right")});
+  // 반응 상위
+  y=1300;txt("반응이 좋았던 콘텐츠",64,y,24,800);
+  const yt=cur.filter(x=>x.c==="Y"&&x.v!=null).sort((a,b)=>b.v-a.v)[0],bl=cur.filter(x=>x.c==="B").sort((a,b)=>(b.k||0)-(a.k||0))[0],hp=pr.filter(x=>x.v!=null).sort((a,b)=>b.v-a.v)[0];
+  [["홈페이지 조회 1위",hp,hp&&("조회 "+fmt(hp.v))],["유튜브 조회 1위",yt,yt&&("조회 "+fmt(yt.v))],["블로그 공감 1위",bl,bl&&("공감 "+fmt(bl.k||0))]].forEach(([l,x,m],i)=>{const xx=64+i*362,yy=y+24;rr(xx,yy,342,120,16);g.strokeStyle=LINE;g.lineWidth=2;g.stroke();txt(l,xx+20,yy+34,15,700,RED);if(x){g.font=`700 17px ${F}`;const t=x.t;let l1=fit(t,302,17,700);txt(l1,xx+20,yy+64,17,700);txt(m,xx+20,yy+98,16,800,INK,N)}else txt("해당 없음",xx+20,yy+70,16,400,MUTE)});
+  g.fillStyle=LINE;g.fillRect(64,H-70,W-128,1);
+  txt("GIST 홍보 허브 자동 집계 · 공개 지표만 사용 · 대외 사용 전 담당자 검토",64,H-36,14,400,MUTE);txt("광주과학기술원",W-64,H-36,14,800,RED,F,"right");
+  const blob=await new Promise(r=>cv.toBlob(r,"image/png"));
+  const name="GIST_홍보한눈에_"+(mode==="year"?p+"년":p)+(state.dept?"_"+state.dept:"")+".png";
+  saveFile(name,blob,"image/png");
+}
+/* ───────────── 새 기능: 배포 전 점검 · 주제별 매체 · 휴면 레이더 · 주간 문안 · 평가 실적표 ───────────── */
+const WD="일월화수목금토";
+let CK_INIT=false,CK_STAT=null;
+function ckStats(){
+  if(CK_STAT)return CK_STAT;
+  const st=ITEMS.filter(x=>PRESS.includes(x.c)&&settled(x));
+  const byWd={};st.forEach(x=>{const w=x.dt.getDay();(byWd[w]=byWd[w]||[]).push(x.np)});
+  const noNum=st.filter(x=>!/\d/.test(x.t)&&(x.na||[]).length);
+  const addNum=noNum.filter(x=>x.na.some(a=>/\d/.test(a[1])));
+  const all=ITEMS.filter(x=>PRESS.includes(x.c)&&x.np!=null);
+  CK_STAT={st,all,byWd,noNum:noNum.length,addNum:addNum.length,addEx:addNum.slice(0,40)};
+  return CK_STAT;
+}
+function renderChecker(){
+  const S=ckStats(),inp=$("#ckTitle"),t=(inp.value||"").trim();
+  const wdRows=[1,2,3,4,5].map(w=>({w,n:(S.byWd[w]||[]).length,m:median(S.byWd[w]||[])}));
+  const mx=Math.max(1,...wdRows.map(r=>r.m||0)),best=Math.max(...wdRows.filter(r=>r.n>=20).map(r=>r.m||0));
+  const wdHtml=`<div class="panel"><h3>요일별로 보면</h3><div class="sub">배포 요일별 실린 매체 중앙값 · 배포 30일 지난 ${fmt(S.st.length)}건</div>${wdRows.map(r=>`<div class="wdbar"><span>${WD[r.w]}요일</span><i class="${r.m===best&&r.n>=20?"hi":""}" style="width:${(r.m||0)/mx*100}%"></i><span class="num">${r.m??"-"}곳 <small style="color:var(--mute)">${r.n}건</small></span></div>`).join("")}<p class="note" style="margin-top:8px">20건 미만인 요일은 표본이 작아 강조하지 않았습니다.</p></div>`;
+  const numHtml=`<div class="panel"><h3>기자들은 제목에 숫자를 넣습니다</h3><div class="sub">우리 제목에 숫자가 없던 보도 ${fmt(S.noNum)}건 중</div><div class="big3">${S.noNum?Math.round(S.addNum/S.noNum*100):0}%</div><p class="note">${fmt(S.addNum)}건은 실린 기사 제목에 숫자(성능·배수·규모)가 들어갔습니다. ${t&&!/\d/.test(t)?'<b style="color:var(--red)">지금 제목에도 숫자가 없습니다.</b> 핵심 수치를 제목에 넣어 보세요.':t?'지금 제목에는 숫자가 있습니다.':''}</p></div>`;
+  let simHtml;
+  if(t.length<4){simHtml=`<div class="panel"><h3>비슷한 과거 보도</h3><div class="sub">제목을 넣으면 낱말이 2개 이상 겹치는 과거 보도를 찾습니다</div><p class="note">예: 리튬, 반도체, 수소, 인공지능, 의료…</p></div>`}
+  else{
+    const a=new Set(tokens(t));const sim=[];for(const y of S.all){const b=tokSet(y);let n=0;for(const w of a)if(b.has(w))n++;if(n>=2||(a.size<=2&&n>=1))sim.push([n,y])}
+    sim.sort((p,q)=>q[0]-p[0]||q[1].np-p[1].np);const arr=sim.map(z=>z[1]);
+    const done=arr.filter(settled),m=median(done.map(x=>x.np)),q=done.map(x=>x.np).sort((x,y)=>x-y);
+    simHtml=`<div class="panel"><h3>비슷한 과거 보도 ${fmt(arr.length)}건</h3><div class="sub">${done.length?`집계 끝난 ${done.length}건 중앙값 ${m}곳 · 범위 ${q[0]}~${q[q.length-1]}곳`:arr.length?"모두 배포 30일 이내라 집계 중입니다":"겹치는 낱말이 있는 과거 보도가 없습니다"}</div><ul class="rank">${arr.slice(0,5).map((x,i)=>`<li><span class="i">${i+1}</span><button type="button" class="lk" data-open="${x.i}">${esc(x.t)}</button><span class="m">${x.np}곳${settled(x)?"":" · 집계 중"}</span></li>`).join("")}</ul></div>`;
+    $("#ckTitleH").textContent=done.length?`비슷한 보도는 보통 ${m}곳에 실렸습니다`:arr.length?`비슷한 보도 ${arr.length}건이 있습니다(집계 중)`:"비슷한 과거 보도가 없습니다 — 새 주제입니다";
+  }
+  if(t.length<4)$("#ckTitleH").textContent="보도자료 제목을 넣으면, 지난 기록으로 미리 봅니다";
+  $("#ckOut").innerHTML=simHtml+wdHtml+numHtml;
+  if(!CK_INIT){CK_INIT=true;let tm;inp.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(renderChecker,250)});$("#ckAi").addEventListener("click",ckAsk)}
+}
+async function ckAsk(){
+  const t=($("#ckTitle").value||"").trim(),box=$("#ckAiOut");if(t.length<4){alertBox("먼저 보도자료 제목을 넣어 주세요.");return}
+  if(!sampleFn)sampleFn=await window.claude?.use?.("sample").catch(()=>null);
+  box.hidden=false;
+  if(!sampleFn){box.innerHTML='<p class="note">이 화면에서는 Claude 연결을 쓸 수 없습니다. Claude 앱에서 열면 제목 제안을 받을 수 있습니다.</p>';return}
+  const S=ckStats(),a=new Set(tokens(t));
+  const ex=S.st.filter(y=>{const b=tokSet(y);let n=0;for(const w of a)if(b.has(w))n++;return n>=1}).sort((p,q)=>q.np-p.np).slice(0,6);
+  const exTxt=(ex.length?ex:S.st.slice().sort((p,q)=>q.np-p.np).slice(0,6)).map(x=>`- 보도자료: ${x.t} (실린 매체 ${x.np}곳)\n  기사 제목 예: ${(x.na||[]).slice(0,3).map(n=>n[1]).join(" / ")}`).join("\n");
+  box.innerHTML='<p class="note">Claude가 지난 기사 제목을 보고 제목을 다듬는 중입니다…</p>';
+  const prompt=`너는 광주과학기술원(GIST) 홍보 담당자를 돕는다. 아래 '새 보도자료 제목'을 언론이 받아쓰기 좋은 한국어 보도자료 제목 3안으로 다듬어라.\n규칙: 원래 제목에 없는 사실·수치를 지어내지 말 것(수치가 없으면 [수치]로 자리만 표시). 각 안은 45자 이내. 기자들이 실제로 쓴 기사 제목 말투를 참고. 각 안 아래에 한 줄로 왜 그렇게 바꿨는지.\n출력 형식: 1) 제목\n   - 이유\n\n새 보도자료 제목: ${t}\n\n참고(지난 GIST 보도와 실제 기사 제목):\n${exTxt}`;
+  try{const r=await sampleFn(prompt,{onText:({text})=>{box.innerHTML=`<h3>Claude 제목 제안</h3><pre class="wk" style="border:0;padding:8px 0">${esc(text)}</pre>`}});box.innerHTML=`<h3>Claude 제목 제안</h3><pre class="wk" style="border:0;padding:8px 0">${esc(r.text)}</pre><p class="note">지난 기사 제목을 참고한 초안입니다. 사실 여부는 담당자가 확인해 주세요.</p>`}
+  catch(e){box.innerHTML=`<p class="note">제안을 받지 못했습니다(${esc(e&&e.code||"")}). 잠시 뒤 다시 눌러 주세요.</p>`}
+}
+const TOPICS=[["AI·소프트웨어",/인공지능|AI|딥러닝|머신러닝|로봇|소프트웨어|알고리즘|LLM|생성형/i],["배터리·이차전지",/배터리|이차전지|전지|리튬|양극|음극|전해질/],["반도체·소자",/반도체|소자|트랜지스터|칩|메모리|디스플레이|OLED/i],["바이오·의료",/바이오|의료|암|세포|단백질|치료|뇌|질환|약물|유전/],["에너지·환경",/에너지|수소|태양|탄소|환경|촉매|미세먼지|기후|물\b|수처리/],["빛·양자",/광학|레이저|양자|빛|광자|광소자/],["협력·지역",/협약|MOU|업무협약|지역|광주|전남|기업/i]];
+let tpSel=0;
+function renderTopics(){
+  const st=ITEMS.filter(x=>PRESS.includes(x.c)&&settled(x)&&(x.na||[]).length+1);
+  $("#tpChips").innerHTML=TOPICS.map((t,i)=>`<button type="button" class="pill" data-tp="${i}" aria-pressed="${i===tpSel}">${t[0]}</button>`).join("");
+  $$("#tpChips .pill").forEach(b=>b.onclick=()=>{tpSel=+b.dataset.tp;renderTopics()});
+  const [name,re]=TOPICS[tpSel],T=st.filter(x=>re.test(x.t+" "+(x.s||"").slice(0,60)));
+  const cAll=new Map(),cT=new Map();st.forEach(x=>(x.no||[]).forEach(o=>cAll.set(o,(cAll.get(o)||0)+1)));T.forEach(x=>(x.no||[]).forEach(o=>cT.set(o,(cT.get(o)||0)+1)));
+  const rows=[...cT.entries()].map(([o,n])=>({o,n,pT:n/Math.max(1,T.length),sp:(n/Math.max(1,T.length))/((cAll.get(o)||1)/st.length)}));
+  const core=rows.filter(r=>r.pT>=.5).sort((a,b)=>b.pT-a.pT).slice(0,8),spec=rows.filter(r=>r.sp>=1.8&&r.n>=3&&r.pT<.5).sort((a,b)=>b.sp-a.sp).slice(0,8);
+  $("#tpTitle").textContent=T.length?`‘${name}’ 보도 ${fmt(T.length)}건 — ${spec[0]?`‘${spec[0].o}’이(가) 이 주제에 ${spec[0].sp.toFixed(1)}배 강합니다`:"특화 매체는 아직 뚜렷하지 않습니다"}`:`‘${name}’ 보도가 집계 범위에 없습니다`;
+  $("#tpCore").innerHTML=core.map((r,i)=>`<li><span class="i">${i+1}</span><span>${esc(r.o)}</span><span class="m">${Math.round(r.pT*100)}% · ${r.n}건</span></li>`).join("")||'<li class="empty">해당 매체가 없습니다.</li>';
+  $("#tpSpec").innerHTML=spec.map((r,i)=>`<li><span class="i">${i+1}</span><span>${esc(r.o)}</span><span class="m">${r.sp.toFixed(1)}배 · ${r.n}건</span></li>`).join("")||'<li class="empty">3건 이상 실은 특화 매체가 없습니다.</li>';
+  $("#tpCsv").onclick=()=>saveCsv(`GIST_주제별매체_${name}_${DATA.meta.basis}.csv`,["주제","매체","이 주제 보도를 실은 건수","이 주제 보도 중 비율(%)","특화도(배)","전체 보도 중 실은 건수"],rows.sort((a,b)=>b.n-a.n).map(r=>[name,r.o,r.n,Math.round(r.pT*1000)/10,Math.round(r.sp*100)/100,cAll.get(r.o)||0]));
+}
+function renderDormant(){
+  const wd=ITEMS.filter(x=>PRESS.includes(x.c)&&x.dp&&(!state.dept||x.dp===state.dept));
+  const cut=new Date(NOW);cut.setMonth(cut.getMonth()-18);const old=new Date(NOW);old.setFullYear(old.getFullYear()-6);
+  const m=new Map();wd.forEach(x=>(x.pf||[]).forEach(p=>{const k=p+"|"+x.dp;const o=m.get(k)||{p,dp:x.dp,n:0,last:null,lastT:"",lastI:null,inf:0};o.n++;if(x.dpi)o.inf++;if(!o.last||x.dt>o.last){o.last=x.dt;o.lastT=x.t;o.lastI=x.i}m.set(k,o)}));
+  const rows=[...m.values()].filter(o=>o.n>=3&&o.last&&o.last<cut&&o.last>=old).sort((a,b)=>b.n-a.n);
+  const recent=new Set([...m.values()].filter(o=>o.last&&o.last>=cut).map(o=>o.p));
+  $("#dzTitle").textContent=rows.length?`${fmt(rows.length)}명이 18개월 넘게 보도가 없습니다 (같은 기간 보도된 연구자 ${fmt(recent.size)}명)`:"18개월 넘게 보도가 끊긴 연구자가 없습니다";
+  const mon=d=>Math.round((NOW-d)/864e5/30.4);
+  $("#dzTable").innerHTML=`<thead><tr><th>연구자</th><th>학과</th><th class="n">보도자료</th><th>마지막 보도</th><th class="n">지난 개월</th></tr></thead><tbody>${rows.slice(0,40).map(o=>`<tr><td><button type="button" class="lk" data-q="${esc(o.p)}"><b>${esc(o.p)}</b> 교수</button></td><td>${esc(o.dp)}${o.inf===o.n?' <span class="tag soft">추정</span>':""}</td><td class="n">${o.n}건</td><td><button type="button" class="lk" data-open="${o.lastI}">${esc(o.last.toISOString().slice(0,10))} · ${esc(o.lastT.slice(0,28))}${o.lastT.length>28?"…":""}</button></td><td class="n">${mon(o.last)}</td></tr>`).join("")||'<tr><td colspan="5" class="empty">해당 연구자가 없습니다.</td></tr>'}</tbody>`;
+  $("#dzCsv").onclick=()=>saveCsv(`GIST_홍보휴면연구자_${state.dept||"전체"}_${DATA.meta.basis}.csv`,["연구자","학과","보도자료 수","마지막 보도일","마지막 보도 제목","지난 개월","비고"],rows.map(o=>[o.p,o.dp,o.n,o.last.toISOString().slice(0,10),o.lastT,mon(o.last),"재직·연구년 여부 확인 필요"+(o.inf===o.n?" · 학과는 교수 이름으로 추정":"")]));
+}
+function weeksBack(n){const out=[];const d=new Date(NOW);const day=(d.getDay()+6)%7;d.setDate(d.getDate()-day);d.setHours(0,0,0,0);for(let i=0;i<n;i++){const s=new Date(d);s.setDate(d.getDate()-7*i);const e=new Date(s);e.setDate(s.getDate()+6);out.push([s,e])}return out}
+const md=d=>(d.getMonth()+1)+"."+d.getDate()+".";
+function renderWeekly(){
+  const sel=$("#wkPick");const ws=weeksBack(12);
+  if(!sel.options.length){sel.innerHTML=ws.map((w,i)=>`<option value="${i}">${md(w[0])}~${md(w[1])}${i===0?" (이번 주, 진행 중)":""}</option>`).join("");sel.value=ws.length>1?"1":"0";sel.onchange=renderWeekly}
+  const [a,b]=ws[+sel.value],end=new Date(b);end.setHours(23,59,59);
+  const f=ITEMS.filter(x=>x.dt&&x.dt>=a&&x.dt<=end&&(!state.dept||x.dp===state.dept));
+  const by=c=>f.filter(x=>x.c===c).sort((p,q)=>p.dt-q.dt);
+  const L=[`□ GIST 홍보 주간 실적 (${md(a)}~${md(b)})${state.dept?" · "+state.dept:""}`,`  - 보도자료 ${by("R").length+by("E").length+by("P").length}건(연구성과 ${by("R").length}, 행사·소식 ${by("E").length}, 인물·수상 ${by("P").length}), 언론보도 게시 ${by("M").length}건, 유튜브 ${by("Y").length}편, 블로그 ${by("B").length}건`];
+  const sect=(h,arr,fn)=>{if(!arr.length)return;L.push("",h);arr.forEach(x=>L.push("  ○ "+fn(x)))};
+  sect("○ 연구성과",by("R"),x=>`${md(x.dt)} ${x.t}${x.dp?" ("+x.dp+(x.pf&&x.pf.length?" "+x.pf.join("·")+" 교수":"")+")":""}${x.np!=null&&x.np>0?` — 언론 ${x.np}곳 보도`:""}`);
+  sect("○ 행사·소식",by("E"),x=>`${md(x.dt)} ${x.t}${x.np>0?` — 언론 ${x.np}곳`:""}`);
+  sect("○ 인물·수상",by("P"),x=>`${md(x.dt)} ${x.t}`);
+  sect("○ 언론보도(대외홍보팀 게시)",by("M"),x=>`${md(x.dt)} [${x.o||"언론"}] ${x.t}`);
+  sect("○ 유튜브·블로그",[...by("Y"),...by("B")].sort((p,q)=>p.dt-q.dt),x=>`${md(x.dt)} [${CH[x.c].n}] ${x.t}`);
+  if(f.length===0)L.push("","  ※ 이 주에는 게시된 홍보가 없습니다.");
+  L.push("","※ GIST 홍보 허브 자동 집계(공개 게시판·유튜브·블로그·네이버 뉴스). 보고 전 담당자 검토 필요.");
+  const txt=L.join("\n");$("#wkOut").textContent=txt;$("#wkTitle").textContent=`${md(a)}~${md(b)} 주간 문안 — 홍보 ${fmt(f.length)}건`;
+  $("#wkTxt").onclick=()=>saveFile(`GIST_홍보주간_${a.toISOString().slice(0,10)}.txt`,txt.replace(/\n/g,"\r\n"),"text/plain;charset=utf-8");
+}
+function renderEval(){
+  const A=$("#evA"),B=$("#evB");
+  if(!A.options.length){const ys=YEARS.slice().reverse();A.innerHTML=ys.map(y=>`<option>${y}</option>`).join("");B.innerHTML=A.innerHTML;const cy=NOW.getFullYear();A.value=cy-2;B.value=cy-1;A.onchange=B.onchange=renderEval}
+  const yrs=[+A.value,+B.value];
+  const calc=y=>{const f=ITEMS.filter(x=>x.y===y&&(!state.dept||x.dp===state.dept));const pr=f.filter(x=>PRESS.includes(x.c)),st=pr.filter(settled);const outs=new Set();pr.forEach(x=>(x.no||[]).forEach(o=>outs.add(o)));const profs=new Set();pr.forEach(x=>(x.pf||[]).forEach(p=>profs.add(p+"|"+x.dp)));
+    const yt=f.filter(x=>x.c==="Y"),bl=f.filter(x=>x.c==="B");
+    return {"보도자료(건)":pr.length,"└ 연구성과(건)":pr.filter(x=>x.c==="R").length,"└ 행사·소식(건)":pr.filter(x=>x.c==="E").length,"└ 인물·수상(건)":pr.filter(x=>x.c==="P").length,
+      "실린 매체 중앙값(곳)":st.length?median(st.map(x=>x.np)):"-","실어 준 매체(곳)":pr.some(x=>x.np!=null)?outs.size:"-","찾은 기사(건)":pr.some(x=>x.np!=null)?pr.reduce((a,b)=>a+(b.np||0),0):"-",
+      "보도된 연구자(명)":profs.size,"언론보도 게시(건)":state.dept?"-":f.filter(x=>x.c==="M").length,"유튜브 영상(편)":state.dept?"-":yt.length,"유튜브 조회(누적, 회)":state.dept?"-":yt.reduce((a,b)=>a+(b.v||0),0),"블로그 글(건)":state.dept?"-":bl.length,"블로그 공감(개)":state.dept?"-":bl.reduce((a,b)=>a+(b.k||0),0),"홈페이지 보도자료 조회(누적, 회)":pr.reduce((a,b)=>a+(b.v||0),0)}};
+  const ra=calc(yrs[0]),rb=calc(yrs[1]);
+  const dl=(a,b)=>typeof a==="number"&&typeof b==="number"&&a?((b-a)/a*100).toFixed(1)+"%":"-";
+  const nf=v=>typeof v==="number"?fmt(v):v;
+  $("#evTitle").textContent=`${yrs[0]}년 대 ${yrs[1]}년 홍보 실적${state.dept?" · "+state.dept:""}`;
+  $("#evTable").innerHTML=`<thead><tr><th>항목</th><th class="n">${yrs[0]}년</th><th class="n">${yrs[1]}년</th><th class="n">증감률</th></tr></thead><tbody>${Object.keys(ra).map(k=>`<tr><td>${k}</td><td class="n">${nf(ra[k])}</td><td class="n"><b>${nf(rb[k])}</b></td><td class="n">${dl(ra[k],rb[k])}</td></tr>`).join("")}</tbody>`;
+  $("#evCsv").onclick=()=>saveCsv(`GIST_홍보실적표_${yrs.join("-")}${state.dept?"_"+state.dept:""}.csv`,["항목",yrs[0]+"년",yrs[1]+"년","증감률","근거"],Object.keys(ra).map(k=>[k,ra[k],rb[k],dl(ra[k],rb[k]),"GIST 홍보 허브 자동 집계(기준일 "+DATA.meta.basis+")"]));
+}
+
+/* ───────────── 모션: 화면에 들어올 때 차례로 ───────────── */
+const RV_SEL=".sec,.kpi,.panel,.lt,.row,.tile,.report,.facts";
+let rvIO=null;
+const RVD={};
+function armReveal(root=document){
+  if(RVD[current])return;if(!RVD["_t"+current]){RVD["_t"+current]=1;const cv=current;setTimeout(()=>RVD[cv]=true,2500)}
+  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  if(!rvIO)rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add("in");rvIO.unobserve(el);const v=el.querySelector&&el.querySelector(".kpi .v,.v");if(el.classList.contains("kpi"))countKpi(el)}}),{rootMargin:"0px 0px -8% 0px",threshold:.08});
+  root.querySelectorAll(RV_SEL).forEach((el,i)=>{if(el.dataset.rv)return;el.dataset.rv=1;el.classList.add("rv");const sib=el.parentElement?[...el.parentElement.children].indexOf(el):0;el.style.transitionDelay=Math.min(sib,6)*70+"ms";rvIO.observe(el)});
+}
+function countKpi(el){const v=el.querySelector(".v");if(!v||v.dataset.c)return;v.dataset.c=1;const tn=[...v.childNodes].find(n=>n.nodeType===3&&/[\d]/.test(n.textContent));if(!tn)return;const raw=tn.textContent,m=raw.match(/^([\d,]+)(\.\d+)?$/);if(!m)return;const to=parseFloat(raw.replace(/,/g,"")),dec=(m[2]||"").length-1>0?(m[2].length-1):0;const t0=performance.now(),D=900;const f=t=>{const p=Math.min(1,(t-t0)/D),e=1-Math.pow(1-p,3),val=to*e;tn.textContent=dec?val.toFixed(dec):Math.round(val).toLocaleString("ko-KR");if(p<1)requestAnimationFrame(f);else tn.textContent=raw};requestAnimationFrame(f)}
+function heroIntro(){const h=$("section.hero h1");if(h&&!h.dataset.w){h.dataset.w=1;let n=0;h.innerHTML=h.innerHTML.split(/(<br>)/).map(seg=>seg==="<br>"?seg:seg.split(" ").map(w=>w?`<span class="w" style="transition-delay:${(n++)*90}ms">${w}</span>`:"").join(" ")).join("")}requestAnimationFrame(()=>setTimeout(()=>$("section.hero").classList.add("in"),60))}
+new MutationObserver(()=>armReveal()).observe(document.getElementById("main")||document.body,{childList:true,subtree:true});
+/* ───────────── 상세 서랍 ───────────── */
+let dwLast=null,TOKC=null;
+function tokSet(x){if(!TOKC)TOKC=new Map();let t=TOKC.get(x.i);if(!t){t=new Set(tokens(x.t));TOKC.set(x.i,t)}return t}
+function similar(x,k=5){const a=tokSet(x);if(a.size<2)return [];const out=[];for(const y of ITEMS){if(y===x||y.c==="M"||y.c==="G")continue;const b=tokSet(y);let n=0;for(const w of a)if(b.has(w))n++;if(n>=2)out.push([n,y])}return out.sort((p,q)=>q[0]-p[0]||(q[1].d||"").localeCompare(p[1].d||"")).slice(0,k).map(z=>z[1])}
+function relLi(y){return `<li><span class="o">${esc((y.d||"").replace(/-/g,"."))}</span><span>${chTag(y.c)} <button type="button" data-open="${y.i}">${esc(y.t)}</button></span></li>`}
+function openDrawer(i){
+  const x=ITEMS[i];if(!x)return;dwLast=document.activeElement;
+  let bg=$("#dwBg"),dw=$("#drawer");
+  if(!dw){bg=document.createElement("div");bg.id="dwBg";bg.className="dw-bg";bg.addEventListener("click",closeDrawer);dw=document.createElement("aside");dw.id="drawer";dw.className="drawer";dw.setAttribute("role","dialog");dw.setAttribute("aria-modal","true");dw.setAttribute("aria-labelledby","dwTitle");document.body.append(bg,dw)}
+  const kv=[];
+  if(x.v!=null)kv.push(["조회",fmt(x.v)]);
+  if(x.np!=null)kv.push(["실린 매체",x.np+"곳"]);
+  if(x.f!=null)kv.push(["사진",x.f+"장"]);
+  if(x.c==="B"){kv.push(["공감",fmt(x.k||0)]);kv.push(["댓글",fmt(x.m||0)])}
+  if(x.c==="Y"&&x.sh)kv.push(["형식","쇼츠"]);
+  const na=x.na||[];
+  const st=settled(x);
+  const prof=(x.pf||[]).length?ITEMS.filter(y=>y!==x&&PRESS.includes(y.c)&&(y.pf||[]).some(p=>x.pf.includes(p))&&(!x.dp||y.dp===x.dp)).sort((a,b)=>(b.d||"").localeCompare(a.d||"")).slice(0,5):[];
+  const sim=similar(x).filter(y=>!prof.includes(y));
+  dw.innerHTML=`<div class="dh"><div>${chTag(x.c)} <span class="num" style="color:var(--mute);font-size:13px;margin-left:6px">${esc((x.d||"").replace(/-/g,"."))}</span></div><button type="button" class="x" id="dwX" aria-label="닫기">×</button></div>
+  <div class="db">
+   ${x.ts?`<div class="hero-im" style="${thumbHD(x)}" role="img" aria-label="대표 사진"></div>`:""}
+   <h3 id="dwTitle">${esc(x.t)}</h3>
+   ${x.s?`<p class="lead">${esc(x.s)}</p>`:""}
+   <div class="meta" style="display:flex;flex-wrap:wrap;gap:5px">${x.o?`<span class="tag soft">${esc(x.o)}</span>`:""}${x.co?`<span class="tag soft">${esc(x.co)}</span>`:""}${x.dp?`<span class="tag soft">${esc(x.dp)}${x.dpi?" (교수 이름으로 추정)":""}</span>`:""}${(x.pf||[]).length?`<span class="tag soft">${esc(x.pf.join("·"))} 교수</span>`:""}${x.rb?`<span class="tag ok">블로그·유튜브로 재가공</span>`:""}</div>
+   ${kv.length?`<div class="kv">${kv.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join("")}</div>`:""}
+   <a class="btn" style="display:inline-flex;margin-top:4px" href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">원문 열기 ↗</a>
+   ${x.np!=null?`<h4>실린 기사 <small>네이버 뉴스 · 배포 전날~30일 뒤${st?"":" · 집계 중"}</small></h4>${na.length?`<ol>${na.map(([u,t,o])=>`<li><span class="o">${esc(o)}</span><a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join("")}</ol><p class="note">매체마다 기사 1건만 보여 줍니다. 제목·요약에 보도자료 핵심어가 들어간 기사만 셌습니다.</p>`:`<p class="note">찾은 기사가 없습니다. 네이버 미제휴·지면 전용 매체는 빠지므로 실제로 안 실렸다는 뜻은 아닐 수 있습니다.</p>`}`:""}
+   ${(x.rl||[]).length?`<h4>다시 소개한 콘텐츠 <small>60일 안 블로그·유튜브</small></h4><ul class="rel">${x.rl.map(r=>`<li><span class="o">${esc((r.d||"").replace(/-/g,"."))}</span><span>${chTag(r.c)} <a href="${esc(safeUrl(r.u))}" target="_blank" rel="noopener">${esc(r.t)}</a></span></li>`).join("")}</ul>`:""}
+   ${prof.length?`<h4>같은 연구자의 다른 보도 <small>${esc(x.pf.join("·"))} 교수</small></h4><ul class="rel">${prof.map(relLi).join("")}</ul>`:""}
+   ${sim.length?`<h4>비슷한 주제 <small>제목 낱말 2개 이상 겹침</small></h4><ul class="rel">${sim.map(relLi).join("")}</ul>`:""}
+  </div>`;
+  bg.hidden=false;dw.hidden=false;requestAnimationFrame(()=>{bg.classList.add("on");dw.classList.add("on")});
+  document.documentElement.style.overflow="hidden";$$("body>*:not(#drawer):not(#dwBg):not(#toast)").forEach(el=>el.inert=true);
+  $("#dwX").addEventListener("click",closeDrawer);$("#dwX").focus();
+}
+function closeDrawer(){const bg=$("#dwBg"),dw=$("#drawer");if(!dw||!dw.classList.contains("on"))return;$$("body>*").forEach(el=>el.inert=false);bg.classList.remove("on");dw.classList.remove("on");document.documentElement.style.overflow="";setTimeout(()=>{bg.hidden=true;dw.hidden=true},260);if(dwLast&&dwLast.focus)dwLast.focus()}
+document.addEventListener("click",e=>{const q=e.target.closest(".lk[data-q]");if(q){state.q=q.dataset.q;$("#fq").value=state.q;state.arN=40;if(current==="archive")rerender();else location.hash="archive";alertBox("‘"+state.q+"’(으)로 검색했습니다. 아카이브에서 모아 봅니다.");return}const b=e.target.closest("[data-open]");if(!b)return;if(b.tagName==="A"&&(e.metaKey||e.ctrlKey||e.shiftKey))return;e.preventDefault();openDrawer(+b.dataset.open)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer();if(e.key==="/"&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();const t=$("#ftoggle");if(t&&getComputedStyle(t).display!=="none")t.setAttribute("aria-expanded","true");$("#fq").focus()}});
+function ftSummary(){const t=$("#ftSum");if(!t)return;const a=[];if(state.q)a.push("“"+state.q+"”");if(YEARS.length&&(state.y1!==YEARS[0]||state.y2!==YEARS[YEARS.length-1]))a.push(state.y1===state.y2?state.y1+"년":state.y1+"–"+state.y2);if(state.dept)a.push(state.dept);t.textContent=a.join(" · ")||"전체"}
+/* ───────────── AI에게 묻기 ───────────── */
+const EX=["올해 이차전지·배터리 관련 홍보를 채널별로 정리해 줘","환경·에너지공학과 보도자료 중 가장 많이 실린 5건은?","최근 1년 유튜브에서 반응이 좋았던 주제는 무엇이었어?","작년과 올해 연구성과 보도자료 수를 비교해 줘","AI 관련 보도는 어느 매체에 자주 실렸어?","입학 홍보 콘텐츠는 주로 언제 많이 올렸어?"];
+let sampleFn=null,askCtl=null;
+function renderAsk(){
+  if(!$("#askEx").childElementCount){$("#askEx").innerHTML=EX.map(e=>`<button type="button" class="pill">${esc(e)}</button>`).join("");$$("#askEx .pill").forEach(b=>b.addEventListener("click",()=>{$("#askQ").value=b.textContent;ask()}))}
+}
+function retrieve(q,k=45){
+  const P=parseQuery(state.q);
+  const pool=ITEMS.filter(it=>(!it.y||(it.y>=state.y1&&it.y<=state.y2))&&(!state.dept||it.dp===state.dept)&&matchQ(it,P));
+  const qt=[...new Set(tokens(q).concat((q.match(/[가-힣A-Za-z0-9]{2,}/g)||[])))].map(w=>w.toLowerCase()).filter(w=>w.length>=2&&!STOP.has(w));
+  const yrs=(q.match(/20\d\d/g)||[]).map(Number);const wantCh=CHS.filter(c=>q.includes(CH[c].n.slice(0,2)));
+  const scored=pool.map(it=>{let s=0;qt.forEach(w=>{if(it.t.toLowerCase().includes(w))s+=3;else if(it.hay.includes(w))s+=1});if(yrs.includes(it.y))s+=1.5;if(wantCh.includes(it.c))s+=1;s+=Math.max(0,1-(NOW-it.dt)/(864e5*1500))*.6;return {it,s}});
+  return scored.filter(x=>x.s>=1).sort((a,b)=>b.s-a.s).slice(0,k).map(x=>x.it);
+}
+function statsFor(arr){
+  const by={};arr.forEach(x=>{const k=(x.y||"?")+"|"+CH[x.c].n;by[k]=(by[k]||0)+1});
+  return Object.entries(by).sort().map(([k,n])=>k.replace("|","년 ")+" "+n+"건").join(", ");
+}
+async function ask(){
+  const q=$("#askQ").value.trim();if(!q)return;
+  const src=retrieve(q);
+  $("#askSrcSub").textContent=src.length?`관련도 순 ${src.length}건 · 기간·학과 필터 반영`:"관련 기록을 찾지 못했습니다.";
+  $("#askSrcs").innerHTML=src.map((x,i)=>`<li><span class="i">${i+1}</span><div><a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.t)}</a><div class="note" style="margin:2px 0 0">${esc(x.d)} · ${CH[x.c].n}${x.np!=null?" · 기사 "+x.np+"건":""}${x.v!=null?" · 조회 "+fmtK(x.v):""}</div></div></li>`).join("");
+  const out=$("#askOut");
+  if(!sampleFn)sampleFn=await window.claude?.use?.("sample").catch(()=>null);
+  if(!sampleFn){out.textContent="이 화면에서는 AI 답변을 쓸 수 없어 관련 기록만 오른쪽에 모았습니다. Claude 앱에서 열면 답을 받을 수 있습니다.";return}
+  if(!src.length){out.textContent="허브 기록에서 이 질문과 관련된 항목을 찾지 못했습니다. 낱말을 바꾸거나 기간 필터를 넓혀 보세요.";return}
+  const ctx=src.map((x,i)=>`[${i+1}] ${x.d} | ${CH[x.c].n}${x.o?" | "+x.o:""}${x.dp?" | "+x.dp:""}${x.pf&&x.pf.length?" | "+x.pf.join(",")+" 교수":""} | ${x.t}${x.s?" — "+x.s.slice(0,140):""}${x.np!=null?" | 실린 기사 "+x.np+"건":""}${x.v!=null?" | 조회 "+x.v:""}${x.k!=null?" | 공감 "+x.k:""}`).join("\n");
+  const prompt=`당신은 광주과학기술원(GIST) 대외홍보팀의 홍보 기록 도우미입니다. 아래 [기록]만 근거로 한국어로 답하세요.
+규칙: 1) 기록에 없는 사실·숫자는 만들지 말고 "기록에 없음"이라고 쓴다. 건수·비교·추이는 count_items 도구로 직접 센 값을 쓰고, 근거가 더 필요하면 search_items를 쓴다(도구로 찾은 기록은 번호 없이 날짜·제목으로 인용). 2) 문장 끝에 근거 번호를 [3]처럼 붙인다. 3) 짧은 개조식(명사형) 위주, 5~10줄. 4) 숫자는 기록에서 센 값만 쓴다. 5) 마크다운 기호(#, **)는 쓰지 않는다.
+기준일: ${DATA.meta.basis}. 적용 필터: 기간 ${state.y1}~${state.y2}년${state.dept?", 학과 "+state.dept:""}${state.q?", 검색어 "+state.q:""}.
+관련 기록의 연도·채널 분포: ${statsFor(src)}
+
+[기록]
+${ctx}
+
+[질문]
+${q}`;
+  askCtl=new AbortController();$("#askGo").disabled=true;$("#askStop").hidden=false;$("#askStop").onclick=()=>askCtl&&askCtl.abort();
+  out.textContent="기록을 읽는 중…";$("#askStatus").textContent="Claude가 답을 쓰는 중입니다.";
+  const paint=t=>{out.innerHTML=esc(t).replace(/\[(\d{1,2})\]/g,'<span class="ref">[$1]</span>')};
+  const chByName=n=>CHS.find(c=>CH[c].n===n||CH[c].n.startsWith(n||"@@"));
+  const tools=[
+    {name:"count_items",description:"허브 전체 기록에서 조건에 맞는 건수를 연도×채널로 센다. 숫자 비교·추이 질문에 쓴다.",
+     inputSchema:{type:"object",properties:{keyword:{type:"string",description:"제목·요약·학과·교수에서 찾을 낱말(없으면 전체)"},channel:{type:"string",description:"연구성과|행사·소식|인물·수상|언론보도|유튜브|블로그|갤러리·영상 중 하나, 없으면 전체"},year_from:{type:"integer"},year_to:{type:"integer"},dept:{type:"string"}}},
+     execute(i){const kw=(i.keyword||"").toLowerCase(),c=chByName(i.channel);const a=ITEMS.filter(x=>(!kw||x.hay.includes(kw))&&(!c||x.c===c)&&(!i.year_from||x.y>=i.year_from)&&(!i.year_to||x.y<=i.year_to)&&(!i.dept||x.dp===i.dept));
+       const by={};a.forEach(x=>{const k=x.y+"|"+CH[x.c].n;by[k]=(by[k]||0)+1});const np=a.filter(x=>x.np!=null);
+       return {total:a.length,by_year_channel:by,press_with_media:np.length,media_sum:np.reduce((s,x)=>s+(x.np||0),0)}}},
+    {name:"search_items",description:"조건에 맞는 기록을 최신순·조회순·매체순으로 최대 20건 돌려준다. 근거가 더 필요할 때 쓴다. 답에 인용할 때는 돌려받은 제목과 날짜를 그대로 쓴다.",
+     inputSchema:{type:"object",properties:{keyword:{type:"string"},channel:{type:"string"},year_from:{type:"integer"},year_to:{type:"integer"},dept:{type:"string"},sort:{type:"string",description:"new|view|media"}}},
+     execute(i){const kw=(i.keyword||"").toLowerCase(),c=chByName(i.channel);let a=ITEMS.filter(x=>(!kw||x.hay.includes(kw))&&(!c||x.c===c)&&(!i.year_from||x.y>=i.year_from)&&(!i.year_to||x.y<=i.year_to)&&(!i.dept||x.dp===i.dept));
+       a.sort(i.sort==="view"?(p,q)=>(reactOf(q)??-1)-(reactOf(p)??-1):i.sort==="media"?(p,q)=>(q.np??-1)-(p.np??-1):(p,q)=>(q.d||"").localeCompare(p.d||""));
+       return a.slice(0,20).map(x=>({date:x.d,channel:CH[x.c].n,title:x.t,dept:x.dp||null,media:x.np??null,views:x.v??null,likes:x.k??null,outlet:x.o||null}))}}
+  ];
+  try{const {text,truncated}=await sampleFn(prompt,{signal:askCtl.signal,cache:false,tools,onText:({text})=>paint(text)});paint(text);$("#askStatus").textContent=truncated?"답이 길어 중간에 끊겼습니다. 질문을 좁혀 보세요.":"답의 숫자는 오른쪽 근거 기록에서만 셌습니다. 중요한 숫자는 원문으로 확인하세요."}
+  catch(e){if(e&&e.text)paint(e.text);const m={not_granted:"AI 사용을 허락하지 않아 답을 만들 수 없습니다. 오른쪽 근거 기록은 그대로 볼 수 있습니다.",rate_limited:"요청이 많아 잠시 뒤 다시 시도해 주세요.",cancelled:"멈췄습니다."};$("#askStatus").textContent=m[e&&e.code]||"답을 받지 못했습니다. 잠시 뒤 다시 시도해 주세요."}
+  finally{$("#askGo").disabled=false;$("#askStop").hidden=true}
+}
+
+/* ───────────── 기획 도우미 ───────────── */
+function renderPlan(){
+  renderChecker();renderTopics();
+  // 채널 점검
+  const gaps=CHS.filter(c=>c!=="G").map(c=>{const a=ITEMS.filter(x=>x.c===c&&x.dt).sort((x,y)=>y.dt-x.dt);const last=a[0];const yr=a.filter(x=>(NOW-x.dt)/864e5<=365);
+    const iv=[];for(let i=1;i<yr.length;i++)iv.push((yr[i-1].dt-yr[i].dt)/864e5);const usual=median(iv);const since=last?Math.floor((NOW-last.dt)/864e5):null;
+    return {c,last,since,usual,n90:a.filter(x=>(NOW-x.dt)/864e5<=90).length,late:usual!=null&&since!=null&&since>Math.max(usual*2,usual+7)}});
+  const lates=gaps.filter(g=>g.late);
+  $("#plGapTitle").textContent=lates.length?`${lates.map(g=>CH[g.c].n).join("·")} 채널이 평소보다 오래 비어 있습니다`:"모든 채널이 평소 간격 안에서 올라오고 있습니다";
+  $("#plGaps").innerHTML=gaps.map(g=>kpi(CH[g.c].n,g.since!=null?g.since:"-","일 전",`최근 90일 ${g.n90}건 · 평소 간격 ${g.usual!=null?(g.usual<1?"매일":g.usual.toFixed(0)+"일"):"-"}${g.late?' · <span class="down">점검</span>':""}`,{feature:g.late})).join("");
+  // OSMU
+  const R=ITEMS.filter(x=>x.c==="R"),ys=[...new Set(R.map(x=>x.y))].filter(y=>y>=2016).sort();
+  const rate=ys.map(y=>{const a=R.filter(x=>x.y===y);return a.length?Math.round(a.filter(x=>x.rb).length/a.length*100):0});
+  const ly=ys.length?rate[rate.length-1]:0;
+  $("#plOsmuTitle").textContent=ys.length?`${ys[ys.length-1]}년 연구성과의 ${ly}%가 블로그·유튜브로 다시 소개됐습니다`:"원소스 멀티유즈";
+  chart("chOsmu",{grid:{left:36,right:10,top:20,bottom:26},xAxis:Object.assign({type:"category",data:ys.map(String)},axisStyle()),yAxis:Object.assign({type:"value",max:100,axisLabel:{formatter:"{value}%",color:css("--mute"),fontSize:11}},axisStyle()),
+    series:[{type:"line",data:rate,smooth:false,symbolSize:6,itemStyle:{color:css("--c-B")},lineStyle:{width:2.4},areaStyle:{color:css("--c-B"),opacity:.12},label:{show:true,formatter:"{c}%",color:css("--ink2"),fontSize:10}}]});
+  const cut=new Date(NOW);cut.setDate(cut.getDate()-120);
+  const cand=R.filter(x=>x.dt>=cut&&!x.rb).sort((a,b)=>(b.np??-1)-(a.np??-1)||(b.v??0)-(a.v??0)).slice(0,8);
+  $("#plCand").innerHTML=cand.map((x,i)=>`<li><span class="i">${i+1}</span><a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="m">${x.np!=null?"기사 "+x.np:"조회 "+fmtK(x.v)}</span></li>`).join("")||'<li class="empty">후보가 없습니다 — 최근 연구성과가 모두 재가공됐습니다.</li>';
+  // 작년 이맘때
+  const yrs=[1,2,3].map(n=>NOW.getFullYear()-n);
+  $("#plAgoTitle").textContent=`${NOW.getMonth()+1}월 ${NOW.getDate()}일 앞뒤 3주, 지난 3년 동안 한 일`;
+  $("#plAgo").innerHTML=yrs.map(y=>{const c=new Date(y,NOW.getMonth(),NOW.getDate());const all=ITEMS.filter(x=>x.dt&&Math.abs(x.dt-c)<=21*864e5&&["R","E","P","Y"].includes(x.c));const a=[...all].sort((p,q)=>Math.abs(p.dt-c)-Math.abs(q.dt-c)).slice(0,9).sort((p,q)=>p.dt-q.dt);a.total=all.length;
+    return `<div class="panel"><h3>${y}년</h3><div class="sub">${fmt(a.total)}건 · 오늘과 가까운 날짜 9건</div>${a.length?`<ul class="rank">${a.map((x,i)=>`<li><span class="i" style="font-size:11px">${esc(x.d.slice(5).replace("-","."))}</span><a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="m">${CH[x.c].n.slice(0,2)}</span></li>`).join("")}</ul>`:'<div class="empty">기록이 없습니다.</div>'}</div>`}).join("");
+}
+
+/* ───────────── 내려받기 ───────────── */
+let dlFn;
+async function saveFile(name,data,type){
+  if(dlFn===undefined)dlFn=await window.claude?.use?.("downloads").catch(()=>null)||null;
+  if(!dlFn){try{const u=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type}));const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}catch(e){alertBox("내려받지 못했습니다.")}return}
+  try{await dlFn.save({filename:name,data:new Blob([data],{type})})}catch(e){if(e&&e.code!=="declined")alertBox("내려받지 못했습니다: "+(e.message||e.code||""))}
+}
+function saveCsv(name,head,rows){const q=v=>{const s=String(v??"");return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};saveFile(name,"\ufeff"+[head,...rows].map(r=>r.map(q).join(",")).join("\n"),"text/csv")}
+function alertBox(msg){let b=$("#toast");if(!b){b=document.createElement("div");b.id="toast";b.setAttribute("role","status");b.style.cssText="position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:10px;font-size:13.5px;z-index:50;max-width:90vw";document.body.appendChild(b)}b.textContent=msg;b.hidden=false;clearTimeout(b._t);b._t=setTimeout(()=>b.hidden=true,4200)}
+$("#rpCard").addEventListener("click",()=>makeCard().catch(e=>alertBox("카드를 만들지 못했습니다: "+e.message)));
+$("#rpTxt").addEventListener("click",()=>{
+  const root=$("#rpBody"),out=[];const h3=root.querySelector("h3");if(h3)out.push(h3.textContent.trim(),"");
+  root.querySelectorAll(".kpi").forEach(k=>{const g=c=>(k.querySelector(c)?.textContent||"").replace(/\s+/g," ").trim();const l=g(".l"),v=g(".v"),sub=g(".s");if(l)out.push("○ "+l+": "+v+(sub?" ("+sub+")":""))});
+  root.querySelectorAll("h4, .verdict, table").forEach(el=>{
+    if(el.tagName==="H4"){out.push("",el.textContent.replace(/\s+/g," ").trim().replace(/^(\d+)\s*/,"$1. "))}
+    else if(el.tagName==="TABLE"){el.querySelectorAll("tr").forEach(tr=>out.push("  - "+[...tr.children].map(td=>td.innerText.trim()).join(" | ")))}
+    else{const b=el.querySelector("b");if(b)out.push(" □ "+b.textContent.trim());el.querySelectorAll("li").forEach(li=>out.push("  - "+li.textContent.replace(/\s+/g," ").trim()))}
+  });
+  out.push("","※ GIST 홍보 허브 자동 집계(기준일 "+DATA.meta.basis+"). 대외 사용 전 담당자 검토 필요.");
+  const name="GIST_홍보보고_"+(state.rpMode==="year"?state.rpPick+"년":state.rpPick)+".txt";
+  saveFile(name,out.filter((l,i)=>!(l===""&&out[i-1]==="")).join("\r\n"),"text/plain;charset=utf-8");
+});
+$("#rpSave").addEventListener("click",()=>{const body=$("#rpBody").innerHTML;const style=[...document.querySelectorAll("style")].map(s=>s.textContent).join("\n");
+  const name="GIST_홍보_"+(state.rpMode==="year"?"연간":"월간")+"보고서_"+state.rpPick+".html";
+  saveFile(name,`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(name)}</title><style>${style}
+/* ═════ 모션 레이어(motion-deck 문법: 감속 등장·지우개 선·흑백→컬러·숫자 올라가기) ═════ */
+:root{--ease-in:cubic-bezier(.2,.8,.2,1)}
+.rv{opacity:0;transform:translateY(28px);filter:blur(6px);transition:opacity .8s var(--ease-in),transform .8s var(--ease-in),filter .8s ease}
+.rv.in{opacity:1;transform:none;filter:none}
+.sec.rv{filter:none}
+.sec::before{content:"";display:block;height:2px;background:var(--red);width:0;margin:-15px 0 13px;transition:width 1.1s cubic-bezier(.6,0,.2,1) .15s}
+.sec.in::before{width:72px}
+.ph-reveal{filter:grayscale(1) contrast(.95);transition:filter 1.4s ease .2s}
+.in .ph-reveal,.ph-reveal.in{filter:none}
+section.hero .mosaic i{transition:transform 6s ease,filter 1.4s ease;filter:grayscale(1)}
+section.hero.in .mosaic i{filter:none}
+section.hero .mosaic i:first-child{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{background-size:100% auto}to{background-size:112% auto}}
+section.hero h1 .w{display:inline-block;opacity:0;transform:translateY(.4em);transition:opacity .7s var(--ease-in),transform .7s var(--ease-in)}
+section.hero.in h1 .w{opacity:1;transform:none}
+.lt .im{transition:transform .9s var(--ease-in)}
+.lt:hover .im{transform:scale(1.03)}
+.lt{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;filter:none!important}.sec::before{width:72px}section.hero .mosaic i,.ph-reveal{filter:none!important;animation:none!important}section.hero h1 .w{opacity:1;transform:none}}
+@media print{.rv{opacity:1!important;transform:none!important;filter:none!important}}
+</style></head><body style="padding:24px"><div class="wrap"><article class="report">${body}</article></div></body></html>`,"text/html")});
+
+/* ───────────── 이벤트 ───────────── */
+$("#themeBtn").addEventListener("click",()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=dark?"light":"dark";store.set("theme",r.dataset.theme);setTimeout(()=>{Object.values(charts).forEach(c=>c&&c.dispose());for(const k in charts)delete charts[k];renderHero();rerender()},30)});
+(()=>{const t=store.get("theme",null);if(t)document.documentElement.dataset.theme=t})();
+$$("#pfAxis button").forEach(b=>b.addEventListener("click",()=>{state.pfAxis=b.dataset.ax;renderPerf()}));
+$("#pfOpen").addEventListener("change",()=>renderPerf());
+$$("#rpMode button").forEach(b=>b.addEventListener("click",()=>{state.rpMode=b.dataset.m;state.rpPick=null;renderReport()}));
+$("#rpPick").addEventListener("change",e=>{state.rpPick=e.target.value;renderReport()});
+$("#arSort").addEventListener("change",e=>{state.arSort=e.target.value;store.set("arSort",state.arSort);renderArchive()});
+$("#arList").addEventListener("click",()=>{state.arView="list";store.set("arView","list");renderArchive()});
+$("#arTile").addEventListener("click",()=>{state.arView="tile";store.set("arView","tile");renderArchive()});
+$("#askGo").addEventListener("click",ask);
+$("#askQ").addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey))ask()});
+load();
+</script>
+</body></html>
