@@ -132,7 +132,8 @@ def details():
     todo = []
     for code in ["070102", "070103", "070104", "070305", "070304"]:
         for r in jl(f"board_{code}.json", {"rows": []})["rows"]:
-            if r["id"] in NEW_IDS.get(code, []) or (r.get("date") or "") >= cut or r["id"] not in views:
+            if r["id"] in NEW_IDS.get(code, []) or (r.get("date") or "") >= cut or r["id"] not in views \
+               or ("g_" + r["id"] in sprites and not (IMG / "sm" / f"g_{r['id']}.webp").exists()):   # 썸네일 빠진 옛 글도 채움
                 todo.append((code, r))
     upd = img_n = 0
     for code, r in todo[:400]:
