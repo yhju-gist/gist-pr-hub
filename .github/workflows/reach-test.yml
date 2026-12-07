@@ -1,0 +1,10 @@
+﻿name: reach-test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in "https://www.gist.ac.kr/kr/html/sub07/070102.html" "https://www.youtube.com/@GISTofficial/videos" "https://rss.blog.naver.com/bestgista.xml" "https://search.naver.com/search.naver?where=news&query=GIST" "https://openapi.naver.com/v1/search/news.json?query=GIST"; do
+            echo "$u -> $(curl -s -o /tmp/o -w '%{http_code} %{size_download}' -m 25 -A 'Mozilla/5.0' "$u")"
+          done
