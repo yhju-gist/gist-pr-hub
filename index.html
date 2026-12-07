@@ -2478,7 +2478,7 @@ function renderPerf(){
   const tLc=d=>d.rest?css("--ink2"):tFg(tBg(d));
   const tc=chart("chPfTree",{tooltip:{trigger:"item",formatter:p=>`${esc(p.name)}<br>매체 게재 합계 ${p.value}건 · 보도자료 ${p.data.n}건<br>평균 ${p.data.m!=null?p.data.m.toFixed(1):"-"}곳(배포 30일 지난 ${p.data.ns??0}건 기준)${p.data.rest?"<br>"+p.data.rest.map(esc).join(" · "):""}`,backgroundColor:css("--paper"),borderColor:css("--line"),textStyle:{color:css("--ink")},extraCssText:"max-width:320px;white-space:normal"},
     series:[{type:"treemap",sort:false,roam:false,nodeClick:false,breadcrumb:{show:false},width:"100%",height:"100%",top:0,left:0,
-      label:{show:true,formatter:p=>`${String(tDisp[p.name]||p.name).split("\n").map(z=>`{b|${z}}`).join("\n")}\n${tLab(p.value)}`,rich:{b:{fontWeight:700,fontSize:13}},fontSize:11},
+      label:{show:true,formatter:p=>`${String(tDisp[p.name]||p.name).split("\n").map(z=>`{b|${z}}`).join("\n")}\n${tLab(p.value)}`,rich:{b:{fontWeight:700,fontSize:13}},fontSize:11,overflow:"truncate",ellipsis:"…"},
       itemStyle:{borderColor:css("--paper"),borderWidth:2,gapWidth:2,borderRadius:0},
       data:tdata.map(d=>({...d,itemStyle:tIs(d),label:{color:tLc(d)}}))}]});
   {const hid=[];if(tc){try{const cv2=document.createElement("canvas").getContext("2d"),root=tc.getModel().getSeriesByIndex(0).getViewRoot();
