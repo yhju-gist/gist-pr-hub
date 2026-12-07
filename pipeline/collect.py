@@ -51,7 +51,8 @@ def txt(s):
 
 
 def save_webp(raw, path, width, q=76):
-    from PIL import Image, ImageOps
+    from PIL import Image, ImageOps, ImageFile
+    ImageFile.LOAD_TRUNCATED_IMAGES = True   # 홈페이지 원본 중 끝이 잘린 사진도 읽음
     im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB")
     if im.width > width:
         im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
