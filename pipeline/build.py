@@ -161,9 +161,16 @@ def toks(t):
             out.add(w.lower())
     return out
 
+_ENT = [k.rstrip(";") for k in __import__("html.entities", fromlist=["html5"]).html5]
+def _cut_ent(s):  # 홈페이지 요약이 '&middo...'처럼 글자 이름 중간에서 잘린 것 정리('AI&IoT…' 같은 본문은 그대로)
+    m = re.search(r"\s*&(#\d{0,6}\.?|[a-z]{0,8})\s*(\.\.\.|…)$", s)
+    if m and (m.group(1) == "" or m.group(1).startswith("#") or any(e.startswith(m.group(1)) for e in _ENT if e[:1].islower())):
+        return s[:m.start()].rstrip() + "…"
+    return s
+
 def clip(s, n):
-    s = re.sub(r"\s+", " ", html.unescape(s or "")).strip()
-    return s if len(s) <= n else s[:n].rstrip() + "…"
+    s = _cut_ent(re.sub(r"\s+", " ", html.unescape(s or "")).strip())
+    return s if len(s) <= n else _cut_ent(s[:n].rstrip() + "…")
 
 ART_CLAIMS = []
 items = []
@@ -376,16 +383,16 @@ depts.sort(key=lambda d: (order.index(d["co"]), d["n"]))
 meta = {
     "basis": BASIS, "built": datetime.datetime.now().isoformat(timespec="minutes"), "refresh": "매일 아침 자동 갱신",
     "counts": dict(cnt), "dpInferred": sum(1 for x in items if x.get("dpi")), "perfFrom": min((x["d"] for x in press_n), default="")[:4] + "년" if press_n else "", "perfN": len(press_n),
-    "sourceNote": "홈페이지 미디어센터(GIST Excellence·Events·People·In the Media·갤러리·영상), 유튜브 GIST 채널, 네이버 블로그(bestgista)의 공개 정보와 네이버 뉴스 검색을 모아 만든 시안입니다.",
+    "sourceNote": "홈페이지 미디어센터(GIST Excellence·Events·People·In the Media·갤러리·영상), 유튜브 GIST 채널, 네이버 블로그(bestgista)의 공개 정보와 네이버 뉴스 검색 결과를 모아 정리했습니다.",
     "perfRules": [
         "보도 매체 수: 네이버 뉴스 검색에서 배포 하루 전~30일 뒤 기사를 보도자료 제목 핵심어 3개 + 'GIST'로 찾아, 제목·요약에 핵심어가 2개 이상(또는 GIST와 1개 이상) 들어간 기사만 셌습니다. 같은 매체의 여러 기사는 1곳으로 셉니다.",
-        "검색 결과 3쪽(약 30건)까지만 보므로 아주 많이 실린 보도는 실제보다 적게 잡힐 수 있습니다(상한값 30곳 근처). 지면 전용·네이버 미제휴 매체는 빠집니다.",
-        "배포 30일이 안 된 보도자료는 '집계 중'이며, 중앙값·평균 계산에서 뺍니다.",
+        "검색 결과 3쪽(약 30건)까지만 보므로 아주 많이 실린 보도는 실제보다 적게 잡힐 수 있습니다(상한값 30곳 근처). 신문 지면에만 실린 기사와 네이버 뉴스에 기사를 올리지 않는 언론사는 빠집니다.",
+        "배포 30일이 안 된 보도자료는 '집계 중'이며, 보통 값·평균 계산에서 뺍니다.",
         "학과·교수는 홈페이지 목록 요약 첫 문단의 '○○학과 ○○○ 교수'를 읽어 붙였습니다. 옛 학과 이름은 지금 학과로 묶었고, 다른 기관 학과는 버렸습니다.",
         "학과 없이 '○○○ 교수(팀)'만 나온 보도자료는, 같은 이름이 다른 보도에서 2번 이상·70% 이상 같은 학과로 나왔고 연도가 가까울 때만 그 학과로 붙였습니다(상세 화면에 '추정' 표시).",
         "사진 수는 홈페이지 게시글에 붙은 그림·사진 파일(jpg·png) 수입니다.",
         "조회수는 기준일 누적값입니다. 블로그는 조회수가 비공개라 공감·댓글 수를 씁니다.",
-        "언론보도는 대외홍보팀이 홈페이지 「In the Media」에 직접 올린 기사로, 자동 집계와 별개입니다.",
+        "언론보도는 GIST가 홈페이지 「In the Media」에 직접 올린 기사로, 자동 집계와 별개입니다.",
     ],
 }
 data = {"meta": meta, "depts": depts, "items": items}
