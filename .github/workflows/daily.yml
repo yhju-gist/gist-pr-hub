@@ -1,7 +1,12 @@
 name: 매일 자동 갱신
 on:
   schedule:
-    - cron: "17 21 * * *"   # 매일 06:17(한국 시각)
+    # 깃허브 예약은 늦거나 빠질 때가 있어 네 번 걸어 둠(한국 시각 06:17·07:47·09:17·11:17).
+    # 그날 이미 갱신했으면 뒤 차례는 바로 끝남.
+    - cron: "17 21 * * *"
+    - cron: "47 22 * * *"
+    - cron: "17 0 * * *"
+    - cron: "17 2 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -15,13 +20,26 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+        with:
+          fetch-depth: 50
+      - name: 오늘 이미 갱신했는지 보기
+        id: guard
+        run: |
+          today=$(TZ=Asia/Seoul date '+%Y-%m-%d')
+          if [ "${{ github.event_name }}" = "schedule" ] && git log -50 --format=%s | grep -q "^자동 갱신 $today"; then
+            echo "오늘($today) 이미 갱신함 - 건너뜀"; echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.guard.outputs.skip != '1'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pillow fonttools brotli
+      - if: steps.guard.outputs.skip != '1'
+        run: pip install pillow fonttools brotli
       - name: 수집·만들기·점검
+        if: steps.guard.outputs.skip != '1'
         run: bash pipeline/run.sh
       - name: 바뀐 것 올리기
+        if: steps.guard.outputs.skip != '1'
         run: |
           git config user.name "gist-pr-hub 자동 갱신"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
