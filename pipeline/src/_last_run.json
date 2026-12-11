@@ -1,9 +1,9 @@
 {
- "started": "2026-12-11T01:55+09:00",
+ "started": "2026-12-12T00:16+09:00",
  "steps": {
   "게시판": {
    "ok": true,
-   "sec": 16,
+   "sec": 18,
    "새 글": {
     "070102": 0,
     "070103": 0,
@@ -15,29 +15,30 @@
   },
   "게시글 상세": {
    "ok": true,
-   "sec": 162,
-   "상세 갱신": 68,
+   "sec": 163,
+   "상세 갱신": 67,
    "새 사진": 0
   },
   "유튜브": {
    "ok": true,
-   "sec": 12,
-   "새 영상": 0,
-   "조회수 갱신": 0
+   "sec": 20,
+   "새 영상": 2,
+   "조회수 갱신": 15
   },
   "블로그": {
-   "ok": true,
-   "sec": 3,
-   "새 글": 0,
-   "공감·댓글 갱신": 60
+   "ok": false,
+   "sec": 7,
+   "error": "HTTP Error 403: Forbidden"
   },
   "네이버 뉴스": {
    "ok": true,
-   "sec": 280,
-   "다시 센 보도자료": 32
+   "sec": 109,
+   "다시 센 보도자료": 31
   }
  },
- "errors": [],
- "finished": "2026-12-11T02:03+09:00",
- "basis": "2026-12-11"
+ "errors": [
+  "블로그: f.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n"
+ ],
+ "finished": "2026-12-12T00:22+09:00",
+ "basis": "2026-12-12"
 }
