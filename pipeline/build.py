@@ -381,7 +381,7 @@ depts = [{"n": n, "co": c} for n, c in COLLEGE.items()]
 order = ["공과대학", "AI대학", "자연과학대학", "생명·의과학융합대학", "융합·기타", "연구소·센터"]
 depts.sort(key=lambda d: (order.index(d["co"]), d["n"]))
 meta = {
-    "basis": BASIS, "built": datetime.datetime.now().isoformat(timespec="minutes"), "refresh": "매일 아침 자동 갱신",
+    "basis": BASIS, "built": datetime.datetime.now().isoformat(timespec="minutes"), "refresh": "하루 여러 번 자동 갱신",
     "counts": dict(cnt), "dpInferred": sum(1 for x in items if x.get("dpi")), "perfFrom": min((x["d"] for x in press_n), default="")[:4] + "년" if press_n else "", "perfN": len(press_n),
     "sourceNote": "홈페이지 미디어센터(GIST Excellence·Events·People·In the Media·갤러리·영상), 유튜브 GIST 채널, 네이버 블로그(bestgista)의 공개 정보와 네이버 뉴스 검색 결과를 모아 정리했습니다.",
     "perfRules": [
