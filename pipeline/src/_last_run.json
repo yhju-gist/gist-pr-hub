@@ -1,27 +1,20 @@
 {
- "started": "2026-12-22T09:35+09:00",
+ "started": "2026-12-22T19:13+09:00",
  "steps": {
   "게시판": {
-   "ok": true,
-   "sec": 26,
-   "새 글": {
-    "070102": 0,
-    "070103": 2,
-    "070104": 0,
-    "070105": 0,
-    "070305": 0,
-    "070304": 0
-   }
+   "ok": false,
+   "sec": 99,
+   "error": "<urlopen error timed out>"
   },
   "게시글 상세": {
    "ok": true,
-   "sec": 187,
-   "상세 갱신": 64,
-   "새 사진": 2
+   "sec": 2740,
+   "상세 갱신": 43,
+   "새 사진": 0
   },
   "유튜브": {
    "ok": true,
-   "sec": 9,
+   "sec": 10,
    "새 영상": 0,
    "조회수 갱신": 0
   },
@@ -33,11 +26,13 @@
   },
   "네이버 뉴스": {
    "ok": true,
-   "sec": 122,
+   "sec": 113,
    "다시 센 보도자료": 27
   }
  },
- "errors": [],
- "finished": "2026-12-22T09:41+09:00",
+ "errors": [
+  "게시판: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1405, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error timed out>\n"
+ ],
+ "finished": "2026-12-22T20:02+09:00",
  "basis": "2026-12-22"
 }
